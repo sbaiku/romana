@@ -1410,5 +1410,2253 @@
   "n": 34,
   "ro": "pește",
   "ru": "рыба"
+ },
+ {
+  "id": "studenta",
+  "ro": "studentă",
+  "ru": "студентка",
+  "lesson": "Знакомство · стр. 30–36",
+  "n": 1,
+  "ex": "Ana este ___ la Universitatea din Craiova.",
+  "exRu": "Ана — студентка Университета Крайовы."
+ },
+ {
+  "id": "colega",
+  "ro": "colegă",
+  "ru": "коллега, однокурсница",
+  "lesson": "Знакомство · стр. 30–36",
+  "n": 2,
+  "ex": "Maria este o ___ de grupă din Spania.",
+  "exRu": "Мария — однокурсница из Испании."
+ },
+ {
+  "id": "prieten",
+  "ro": "prieten",
+  "ru": "друг",
+  "lesson": "Знакомство · стр. 30–36",
+  "n": 3,
+  "ex": "Andrei este un ___ bun, vorbim în fiecare zi.",
+  "exRu": "Андрей — хороший друг, мы говорим каждый день."
+ },
+ {
+  "id": "prietena",
+  "ro": "prietenă",
+  "ru": "подруга",
+  "lesson": "Знакомство · стр. 30–36",
+  "n": 4,
+  "ex": "Elena are o ___ bună la Iași.",
+  "exRu": "У Елены есть хорошая подруга в Яссах."
+ },
+ {
+  "id": "saptamana",
+  "ro": "săptămână",
+  "ru": "неделя",
+  "lesson": "Знакомство · стр. 30–36",
+  "n": 5,
+  "ex": "O ___ are șapte zile.",
+  "exRu": "В неделе семь дней."
+ },
+ {
+  "id": "secretariat",
+  "ro": "secretariat",
+  "ru": "секретариат, деканат",
+  "lesson": "Знакомство · стр. 30–36",
+  "n": 6,
+  "ex": "___ este lângă sala de curs.",
+  "exRu": "Секретариат рядом с аудиторией.",
+  "exForm": "Secretariatul"
+ },
+ {
+  "id": "sala",
+  "ro": "sală",
+  "ru": "зал, аудитория",
+  "lesson": "Знакомство · стр. 30–36",
+  "n": 7,
+  "ex": "Studenții sunt în ___ de curs.",
+  "exRu": "Студенты в аудитории.",
+  "exForm": "sala"
+ },
+ {
+  "id": "strain",
+  "ro": "străin",
+  "ru": "иностранный; иностранец",
+  "lesson": "Знакомство · стр. 30–36",
+  "n": 8,
+  "ex": "La facultate sunt mulți studenți ___.",
+  "exRu": "На факультете много иностранных студентов.",
+  "exForm": "străini"
+ },
+ {
+  "id": "langa",
+  "ro": "lângă",
+  "ru": "рядом с",
+  "lesson": "Знакомство · стр. 30–36",
+  "n": 9,
+  "ex": "Noptiera este ___ pat.",
+  "exRu": "Тумбочка рядом с кроватью."
+ },
+ {
+  "id": "nume",
+  "ro": "nume",
+  "ru": "фамилия; имя",
+  "lesson": "Знакомство · стр. 30–36",
+  "n": 10,
+  "ex": "___ meu este Popescu, prenumele este Ana.",
+  "exRu": "Моя фамилия Попеску, имя — Ана.",
+  "exForm": "Numele"
+ },
+ {
+  "id": "prenume",
+  "ro": "prenume",
+  "ru": "имя (личное)",
+  "lesson": "Знакомство · стр. 30–36",
+  "n": 11,
+  "ex": "Numele meu este Popescu, ___ este Ana.",
+  "exRu": "Моя фамилия Попеску, имя — Ана.",
+  "exForm": "prenumele"
+ },
+ {
+  "id": "nationalitate",
+  "ro": "naționalitate",
+  "ru": "национальность",
+  "lesson": "Знакомство · стр. 30–36",
+  "n": 12,
+  "ex": "Sunt din Italia, am ___ italiană.",
+  "exRu": "Я из Италии, у меня итальянская национальность."
+ },
+ {
+  "id": "roman",
+  "ro": "român",
+  "ru": "румын",
+  "lesson": "Знакомство · стр. 30–36",
+  "n": 13,
+  "ex": "Mihai este ___, este din București.",
+  "exRu": "Михай — румын, он из Бухареста."
+ },
+ {
+  "id": "romanca",
+  "ro": "româncă",
+  "ru": "румынка",
+  "lesson": "Знакомство · стр. 30–36",
+  "n": 14,
+  "ex": "Alina este ___, este din Craiova.",
+  "exRu": "Алина — румынка, она из Крайовы."
+ },
+ {
+  "id": "acasa",
+  "ro": "acasă",
+  "ru": "дома; домой",
+  "lesson": "Знакомство · стр. 30–36",
+  "n": 15,
+  "ex": "Mihai nu este la facultate, este ___.",
+  "exRu": "Михая нет на факультете, он дома."
+ },
+ {
+  "id": "teatru",
+  "ro": "teatru",
+  "ru": "театр",
+  "lesson": "Знакомство · стр. 30–36",
+  "n": 16,
+  "ex": "Diseară mergem la ___ să vedem o piesă.",
+  "exRu": "Сегодня вечером идём в театр смотреть спектакль."
+ },
+ {
+  "id": "incantata-de-cunostinta",
+  "ro": "încântată de cunoștință",
+  "ru": "очень приятно (ж.)",
+  "lesson": "Знакомство · стр. 30–36",
+  "n": 17,
+  "ex": "— Eu sunt Omar. — Eu sunt Mia. ___!",
+  "exRu": "— Я Омар. — Я Мия. Очень приятно!"
+ },
+ {
+  "id": "la-fel",
+  "ro": "la fel",
+  "ru": "взаимно, так же",
+  "lesson": "Знакомство · стр. 30–36",
+  "n": 18,
+  "ex": "— O zi bună! — ___! Pa!",
+  "exRu": "— Хорошего дня! — И тебе! Пока!"
+ },
+ {
+  "id": "specialist",
+  "ro": "specialist",
+  "ru": "специалист",
+  "lesson": "Знакомство · стр. 30–36",
+  "n": 19,
+  "ex": "El este ___ în chimie.",
+  "exRu": "Он специалист по химии."
+ },
+ {
+  "id": "cine",
+  "ro": "cine",
+  "ru": "кто",
+  "lesson": "Знакомство · стр. 30–36",
+  "n": 20,
+  "ex": "___ este el? — El este Fadi.",
+  "exRu": "Кто он? — Он Фади."
+ },
+ {
+  "id": "unde",
+  "ro": "unde",
+  "ru": "где",
+  "lesson": "Знакомство · стр. 30–36",
+  "n": 21,
+  "ex": "___ este secretariatul? — Lângă sala de curs.",
+  "exRu": "Где секретариат? — Рядом с аудиторией."
+ },
+ {
+  "id": "unu",
+  "ro": "unu",
+  "ru": "один",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 1,
+  "ex": "Trei minus doi egal ___.",
+  "exRu": "Три минус два равно одному."
+ },
+ {
+  "id": "patru",
+  "ro": "patru",
+  "ru": "четыре",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 2,
+  "ex": "Doi plus doi egal ___.",
+  "exRu": "Два плюс два — четыре."
+ },
+ {
+  "id": "sapte",
+  "ro": "șapte",
+  "ru": "семь",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 3,
+  "ex": "O săptămână are ___ zile.",
+  "exRu": "В неделе семь дней."
+ },
+ {
+  "id": "opt",
+  "ro": "opt",
+  "ru": "восемь",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 4,
+  "ex": "La ora ___ iau micul dejun.",
+  "exRu": "В восемь часов я завтракаю."
+ },
+ {
+  "id": "noua",
+  "ro": "nouă",
+  "ru": "девять",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 5,
+  "ex": "Zece minus unu egal ___.",
+  "exRu": "Десять минус один — девять."
+ },
+ {
+  "id": "unsprezece",
+  "ro": "unsprezece",
+  "ru": "одиннадцать",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 6,
+  "ex": "Zece plus unu egal ___.",
+  "exRu": "Десять плюс один — одиннадцать."
+ },
+ {
+  "id": "doisprezece",
+  "ro": "doisprezece",
+  "ru": "двенадцать (с м. р.)",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 7,
+  "ex": "În grupă sunt ___ studenți și zece studente.",
+  "exRu": "В группе двенадцать студентов и десять студенток."
+ },
+ {
+  "id": "douasprezece",
+  "ro": "douăsprezece",
+  "ru": "двенадцать (с ж. и ср. р.)",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 8,
+  "ex": "Un an are ___ luni.",
+  "exRu": "В году двенадцать месяцев."
+ },
+ {
+  "id": "douazeci",
+  "ro": "douăzeci",
+  "ru": "двадцать",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 9,
+  "ex": "Zece plus zece egal ___.",
+  "exRu": "Десять плюс десять — двадцать."
+ },
+ {
+  "id": "suta",
+  "ro": "sută",
+  "ru": "сто, сотня",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 10,
+  "ex": "Un secol are o ___ de ani.",
+  "exRu": "В веке сто лет."
+ },
+ {
+  "id": "mie",
+  "ro": "mie",
+  "ru": "тысяча",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 11,
+  "ex": "Un mileniu are o ___ de ani.",
+  "exRu": "В тысячелетии тысяча лет."
+ },
+ {
+  "id": "milion",
+  "ro": "milion",
+  "ru": "миллион",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 12,
+  "ex": "În București sunt aproape două ___ de oameni.",
+  "exRu": "В Бухаресте почти два миллиона человек.",
+  "exForm": "milioane"
+ },
+ {
+  "id": "luni",
+  "ro": "luni",
+  "ru": "понедельник",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 13,
+  "ex": "Azi este duminică, mâine este ___.",
+  "exRu": "Сегодня воскресенье, завтра понедельник."
+ },
+ {
+  "id": "marti",
+  "ro": "marți",
+  "ru": "вторник",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 14,
+  "ex": "Ieri a fost luni, azi este ___.",
+  "exRu": "Вчера был понедельник, сегодня вторник."
+ },
+ {
+  "id": "miercuri",
+  "ro": "miercuri",
+  "ru": "среда",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 15,
+  "ex": "După marți vine ___.",
+  "exRu": "После вторника идёт среда."
+ },
+ {
+  "id": "joi",
+  "ro": "joi",
+  "ru": "четверг",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 16,
+  "ex": "După miercuri vine ___.",
+  "exRu": "После среды идёт четверг."
+ },
+ {
+  "id": "vineri",
+  "ro": "vineri",
+  "ru": "пятница",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 17,
+  "ex": "După joi vine ___.",
+  "exRu": "После четверга идёт пятница."
+ },
+ {
+  "id": "sambata",
+  "ro": "sâmbătă",
+  "ru": "суббота",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 18,
+  "ex": "După vineri vine ___.",
+  "exRu": "После пятницы идёт суббота."
+ },
+ {
+  "id": "duminica",
+  "ro": "duminică",
+  "ru": "воскресенье",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 19,
+  "ex": "După sâmbătă vine ___.",
+  "exRu": "После субботы идёт воскресенье."
+ },
+ {
+  "id": "sfarsit-de-saptamana",
+  "ro": "sfârșit de săptămână",
+  "ru": "выходные",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 20,
+  "ex": "Sâmbăta și duminica sunt ___.",
+  "exRu": "Суббота и воскресенье — выходные.",
+  "exForm": "sfârșitul de săptămână"
+ },
+ {
+  "id": "ianuarie",
+  "ro": "ianuarie",
+  "ru": "январь",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 21,
+  "ex": "Anul începe în luna ___.",
+  "exRu": "Год начинается в январе."
+ },
+ {
+  "id": "februarie",
+  "ro": "februarie",
+  "ru": "февраль",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 22,
+  "ex": "După ianuarie vine ___.",
+  "exRu": "После января идёт февраль."
+ },
+ {
+  "id": "martie",
+  "ro": "martie",
+  "ru": "март",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 23,
+  "ex": "Primăvara începe în ___.",
+  "exRu": "Весна начинается в марте."
+ },
+ {
+  "id": "aprilie",
+  "ro": "aprilie",
+  "ru": "апрель",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 24,
+  "ex": "După martie vine ___.",
+  "exRu": "После марта идёт апрель."
+ },
+ {
+  "id": "mai",
+  "ro": "mai",
+  "ru": "май",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 25,
+  "ex": "După aprilie vine luna ___.",
+  "exRu": "После апреля идёт май."
+ },
+ {
+  "id": "iunie",
+  "ro": "iunie",
+  "ru": "июнь",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 26,
+  "ex": "Vara începe în ___.",
+  "exRu": "Лето начинается в июне."
+ },
+ {
+  "id": "iulie",
+  "ro": "iulie",
+  "ru": "июль",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 27,
+  "ex": "După iunie vine ___.",
+  "exRu": "После июня идёт июль."
+ },
+ {
+  "id": "august",
+  "ro": "august",
+  "ru": "август",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 28,
+  "ex": "După iulie vine ___.",
+  "exRu": "После июля идёт август."
+ },
+ {
+  "id": "septembrie",
+  "ro": "septembrie",
+  "ru": "сентябрь",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 29,
+  "ex": "Toamna începe în ___.",
+  "exRu": "Осень начинается в сентябре."
+ },
+ {
+  "id": "octombrie",
+  "ro": "octombrie",
+  "ru": "октябрь",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 30,
+  "ex": "După septembrie vine ___.",
+  "exRu": "После сентября идёт октябрь."
+ },
+ {
+  "id": "noiembrie",
+  "ro": "noiembrie",
+  "ru": "ноябрь",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 31,
+  "ex": "După octombrie vine ___.",
+  "exRu": "После октября идёт ноябрь."
+ },
+ {
+  "id": "decembrie",
+  "ro": "decembrie",
+  "ru": "декабрь",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 32,
+  "ex": "Iarna începe în ___.",
+  "exRu": "Зима начинается в декабре."
+ },
+ {
+  "id": "primavara",
+  "ro": "primăvară",
+  "ru": "весна",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 33,
+  "ex": "În martie, aprilie și mai este ___.",
+  "exRu": "В марте, апреле и мае — весна."
+ },
+ {
+  "id": "an",
+  "ro": "an",
+  "ru": "год",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 34,
+  "ex": "Un ___ are douăsprezece luni.",
+  "exRu": "В году двенадцать месяцев."
+ },
+ {
+  "id": "luna",
+  "ro": "lună",
+  "ru": "месяц; луна",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 35,
+  "ex": "O ___ are patru săptămâni.",
+  "exRu": "В месяце четыре недели."
+ },
+ {
+  "id": "zi",
+  "ro": "zi",
+  "ru": "день",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 36,
+  "ex": "O ___ are douăzeci și patru de ore.",
+  "exRu": "В сутках двадцать четыре часа."
+ },
+ {
+  "id": "ora",
+  "ro": "oră",
+  "ru": "час",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 37,
+  "ex": "O ___ are șaizeci de minute.",
+  "exRu": "В часе шестьдесят минут."
+ },
+ {
+  "id": "minut",
+  "ro": "minut",
+  "ru": "минута",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 38,
+  "ex": "Un ___ are șaizeci de secunde.",
+  "exRu": "В минуте шестьдесят секунд."
+ },
+ {
+  "id": "secunda",
+  "ro": "secundă",
+  "ru": "секунда",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 39,
+  "ex": "Un minut are șaizeci de ___.",
+  "exRu": "В минуте шестьдесят секунд.",
+  "exForm": "secunde"
+ },
+ {
+  "id": "sfert",
+  "ro": "sfert",
+  "ru": "четверть",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 40,
+  "ex": "Este ora trei și un ___.",
+  "exRu": "Сейчас четверть четвёртого (3:15)."
+ },
+ {
+  "id": "jumatate",
+  "ro": "jumătate",
+  "ru": "половина",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 41,
+  "ex": "Este ora două și ___.",
+  "exRu": "Сейчас половина третьего (2:30)."
+ },
+ {
+  "id": "fix",
+  "ro": "fix",
+  "ru": "ровно",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 42,
+  "ex": "Cursul începe la ora zece ___.",
+  "exRu": "Занятие начинается ровно в десять."
+ },
+ {
+  "id": "fara",
+  "ro": "fără",
+  "ru": "без",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 43,
+  "ex": "Este ora unu ___ un sfert.",
+  "exRu": "Сейчас без четверти час."
+ },
+ {
+  "id": "ieri",
+  "ro": "ieri",
+  "ru": "вчера",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 44,
+  "ex": "___ a fost luni, azi este marți.",
+  "exRu": "Вчера был понедельник, сегодня вторник."
+ },
+ {
+  "id": "azi",
+  "ro": "azi",
+  "ru": "сегодня",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 45,
+  "ex": "Ieri a fost luni, ___ este marți.",
+  "exRu": "Вчера был понедельник, сегодня вторник."
+ },
+ {
+  "id": "maine",
+  "ro": "mâine",
+  "ru": "завтра",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 46,
+  "ex": "Azi este marți, ___ este miercuri.",
+  "exRu": "Сегодня вторник, завтра среда."
+ },
+ {
+  "id": "mic-dejun",
+  "ro": "mic dejun",
+  "ru": "завтрак",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 47,
+  "ex": "La ora opt iau ___.",
+  "exRu": "В восемь я завтракаю.",
+  "exForm": "micul dejun"
+ },
+ {
+  "id": "pranz",
+  "ro": "prânz",
+  "ru": "обед",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 48,
+  "ex": "La ora unu iau masa de ___.",
+  "exRu": "В час я обедаю."
+ },
+ {
+  "id": "cina",
+  "ro": "cină",
+  "ru": "ужин",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 49,
+  "ex": "Seara, la ora șapte, iau ___.",
+  "exRu": "Вечером, в семь, я ужинаю.",
+  "exForm": "cina"
+ },
+ {
+  "id": "vreme",
+  "ro": "vreme",
+  "ru": "погода",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 50,
+  "ex": "Cum este ___ azi? — E soare și cald.",
+  "exRu": "Какая сегодня погода? — Солнечно и тепло.",
+  "exForm": "vremea"
+ },
+ {
+  "id": "ceata",
+  "ro": "ceață",
+  "ru": "туман",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 51,
+  "ex": "Dimineața nu vedem strada, este ___.",
+  "exRu": "Утром не видно улицы, туман."
+ },
+ {
+  "id": "vant",
+  "ro": "vânt",
+  "ru": "ветер",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 52,
+  "ex": "Afară bate un ___ puternic.",
+  "exRu": "На улице дует сильный ветер."
+ },
+ {
+  "id": "ninsoare",
+  "ro": "ninsoare",
+  "ru": "снегопад",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 53,
+  "ex": "În decembrie este ___ și totul este alb.",
+  "exRu": "В декабре идёт снег, и всё белое."
+ },
+ {
+  "id": "cald",
+  "ro": "cald",
+  "ru": "тепло, жарко; тёплый",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 54,
+  "ex": "Vara este foarte ___.",
+  "exRu": "Летом очень жарко."
+ },
+ {
+  "id": "frig",
+  "ro": "frig",
+  "ru": "холод; холодно",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 55,
+  "ex": "Iarna este ___ și ninge.",
+  "exRu": "Зимой холодно и идёт снег."
+ },
+ {
+  "id": "liber",
+  "ro": "liber",
+  "ru": "свободный",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 56,
+  "ex": "Sâmbăta nu am cursuri, sunt ___.",
+  "exRu": "В субботу у меня нет занятий, я свободен."
+ },
+ {
+  "id": "ocupat",
+  "ro": "ocupat",
+  "ru": "занятый",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 57,
+  "ex": "Nu pot vorbi acum, sunt ___.",
+  "exRu": "Не могу сейчас говорить, я занят."
+ },
+ {
+  "id": "pana",
+  "ro": "până",
+  "ru": "до",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 58,
+  "ex": "Sunt la universitate de luni ___ vineri.",
+  "exRu": "Я в университете с понедельника до пятницы."
+ },
+ {
+  "id": "nevoie",
+  "ro": "nevoie",
+  "ru": "нужда (am nevoie de — мне нужно)",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 59,
+  "ex": "Am ___ de un dicționar.",
+  "exRu": "Мне нужен словарь."
+ },
+ {
+  "id": "chef",
+  "ro": "chef",
+  "ru": "желание (am chef de — мне хочется)",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 60,
+  "ex": "Am ___ de o cafea.",
+  "exRu": "Мне хочется кофе."
+ },
+ {
+  "id": "varsta",
+  "ro": "vârstă",
+  "ru": "возраст",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 61,
+  "ex": "Ce ___ ai? — Am douăzeci de ani.",
+  "exRu": "Сколько тебе лет? — Мне двадцать."
+ },
+ {
+  "id": "adresa",
+  "ro": "adresă",
+  "ru": "адрес",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 62,
+  "ex": "Ce ___ ai? — Strada Rovine, numărul 26.",
+  "exRu": "Какой у тебя адрес? — Улица Ровине, дом 26."
+ },
+ {
+  "id": "numar",
+  "ro": "număr",
+  "ru": "номер; число",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 63,
+  "ex": "Ce ___ de telefon ai?",
+  "exRu": "Какой у тебя номер телефона?"
+ },
+ {
+  "id": "telefon",
+  "ro": "telefon",
+  "ru": "телефон",
+  "lesson": "Числа и время · стр. 37–42",
+  "n": 64,
+  "ex": "Ce număr de ___ ai?",
+  "exRu": "Какой у тебя номер телефона?"
+ },
+ {
+  "id": "apartament",
+  "ro": "apartament",
+  "ru": "квартира",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 1,
+  "ex": "Am un ___ mic în centru, cu chirie.",
+  "exRu": "У меня маленькая съёмная квартира в центре."
+ },
+ {
+  "id": "chirie",
+  "ro": "chirie",
+  "ru": "аренда, плата за жильё",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 2,
+  "ex": "Plătesc ___ pentru apartament în fiecare lună.",
+  "exRu": "Я плачу за квартиру каждый месяц."
+ },
+ {
+  "id": "dormitor",
+  "ro": "dormitor",
+  "ru": "спальня",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 3,
+  "ex": "Patul și dulapul sunt în ___.",
+  "exRu": "Кровать и шкаф — в спальне."
+ },
+ {
+  "id": "baie",
+  "ro": "baie",
+  "ru": "ванная (комната)",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 4,
+  "ex": "Dușul și chiuveta sunt în ___.",
+  "exRu": "Душ и раковина в ванной."
+ },
+ {
+  "id": "sufragerie",
+  "ro": "sufragerie",
+  "ru": "гостиная",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 5,
+  "ex": "Canapeaua și televizorul sunt în ___.",
+  "exRu": "Диван и телевизор в гостиной."
+ },
+ {
+  "id": "pat",
+  "ro": "pat",
+  "ru": "кровать",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 6,
+  "ex": "Dorm într-un ___ dublu.",
+  "exRu": "Я сплю на двуспальной кровати."
+ },
+ {
+  "id": "noptiera",
+  "ro": "noptieră",
+  "ru": "тумбочка",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 7,
+  "ex": "Lângă pat este o ___ cu o lampă.",
+  "exRu": "Рядом с кроватью тумбочка с лампой."
+ },
+ {
+  "id": "dulap",
+  "ro": "dulap",
+  "ru": "шкаф",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 8,
+  "ex": "Hainele sunt în ___.",
+  "exRu": "Одежда в шкафу."
+ },
+ {
+  "id": "covor",
+  "ro": "covor",
+  "ru": "ковёр",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 9,
+  "ex": "Pe podea este un ___ moale.",
+  "exRu": "На полу мягкий ковёр."
+ },
+ {
+  "id": "birou",
+  "ro": "birou",
+  "ru": "письменный стол; офис",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 10,
+  "ex": "Calculatorul este pe ___.",
+  "exRu": "Компьютер на письменном столе."
+ },
+ {
+  "id": "televizor",
+  "ro": "televizor",
+  "ru": "телевизор",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 11,
+  "ex": "Seara mă uit la ___.",
+  "exRu": "Вечером я смотрю телевизор."
+ },
+ {
+  "id": "frigider",
+  "ro": "frigider",
+  "ru": "холодильник",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 12,
+  "ex": "Laptele este în ___.",
+  "exRu": "Молоко в холодильнике."
+ },
+ {
+  "id": "aragaz",
+  "ro": "aragaz",
+  "ru": "газовая плита",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 13,
+  "ex": "Mama gătește la ___.",
+  "exRu": "Мама готовит на плите."
+ },
+ {
+  "id": "balcon",
+  "ro": "balcon",
+  "ru": "балкон",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 14,
+  "ex": "Apartamentul are un ___ cu flori.",
+  "exRu": "В квартире есть балкон с цветами."
+ },
+ {
+  "id": "etaj",
+  "ro": "etaj",
+  "ru": "этаж",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 15,
+  "ex": "Locuiesc la ___ trei.",
+  "exRu": "Я живу на третьем этаже.",
+  "exForm": "etajul"
+ },
+ {
+  "id": "centru",
+  "ro": "centru",
+  "ru": "центр",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 16,
+  "ex": "Apartamentul este în ___ orașului.",
+  "exRu": "Квартира в центре города.",
+  "exForm": "centrul"
+ },
+ {
+  "id": "raft",
+  "ro": "raft",
+  "ru": "полка",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 17,
+  "ex": "Cărțile sunt pe ___.",
+  "exRu": "Книги на полке."
+ },
+ {
+  "id": "tablou",
+  "ro": "tablou",
+  "ru": "картина",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 18,
+  "ex": "Pe perete este un ___ frumos.",
+  "exRu": "На стене красивая картина."
+ },
+ {
+  "id": "canapea",
+  "ro": "canapea",
+  "ru": "диван",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 19,
+  "ex": "Stăm pe ___ și ne uităm la un film.",
+  "exRu": "Мы сидим на диване и смотрим фильм."
+ },
+ {
+  "id": "fotoliu",
+  "ro": "fotoliu",
+  "ru": "кресло",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 20,
+  "ex": "Bunicul citește în ___.",
+  "exRu": "Дедушка читает в кресле."
+ },
+ {
+  "id": "scaun",
+  "ro": "scaun",
+  "ru": "стул",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 21,
+  "ex": "Masa are patru ___.",
+  "exRu": "У стола четыре стула.",
+  "exForm": "scaune"
+ },
+ {
+  "id": "masa",
+  "ro": "masă",
+  "ru": "стол; еда",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 22,
+  "ex": "Farfuriile sunt pe ___.",
+  "exRu": "Тарелки на столе."
+ },
+ {
+  "id": "lampa",
+  "ro": "lampă",
+  "ru": "лампа",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 23,
+  "ex": "Pe birou este o ___.",
+  "exRu": "На письменном столе лампа."
+ },
+ {
+  "id": "perdea",
+  "ro": "perdea",
+  "ru": "занавеска, штора",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 24,
+  "ex": "La fereastră este o ___ albă.",
+  "exRu": "На окне белая занавеска."
+ },
+ {
+  "id": "perna",
+  "ro": "pernă",
+  "ru": "подушка",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 25,
+  "ex": "Pe pat sunt două ___.",
+  "exRu": "На кровати две подушки.",
+  "exForm": "perne"
+ },
+ {
+  "id": "patura",
+  "ro": "pătură",
+  "ru": "одеяло, плед",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 26,
+  "ex": "Iarna dorm cu o ___ groasă.",
+  "exRu": "Зимой я сплю под толстым одеялом."
+ },
+ {
+  "id": "cada",
+  "ro": "cadă",
+  "ru": "ванна",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 27,
+  "ex": "În baie este o ___ mare.",
+  "exRu": "В ванной большая ванна."
+ },
+ {
+  "id": "dus",
+  "ro": "duș",
+  "ru": "душ",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 28,
+  "ex": "Dimineața fac ___.",
+  "exRu": "Утром я принимаю душ."
+ },
+ {
+  "id": "hol",
+  "ro": "hol",
+  "ru": "прихожая, коридор",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 29,
+  "ex": "Cuierul este în ___.",
+  "exRu": "Вешалка в прихожей."
+ },
+ {
+  "id": "cuier",
+  "ro": "cuier",
+  "ru": "вешалка",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 30,
+  "ex": "Pun haina în ___.",
+  "exRu": "Я вешаю куртку на вешалку."
+ },
+ {
+  "id": "fereastra",
+  "ro": "fereastră",
+  "ru": "окно",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 31,
+  "ex": "E cald, deschid ___.",
+  "exRu": "Жарко, я открываю окно.",
+  "exForm": "fereastra"
+ },
+ {
+  "id": "perete",
+  "ro": "perete",
+  "ru": "стена",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 32,
+  "ex": "Tabloul este pe ___.",
+  "exRu": "Картина на стене."
+ },
+ {
+  "id": "carte",
+  "ro": "carte",
+  "ru": "книга",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 33,
+  "ex": "Citesc o ___ interesantă.",
+  "exRu": "Я читаю интересную книгу."
+ },
+ {
+  "id": "caiet",
+  "ro": "caiet",
+  "ru": "тетрадь",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 34,
+  "ex": "Scriu exercițiile în ___.",
+  "exRu": "Я пишу упражнения в тетради."
+ },
+ {
+  "id": "dictionar",
+  "ro": "dicționar",
+  "ru": "словарь",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 35,
+  "ex": "Caut cuvântul în ___.",
+  "exRu": "Я ищу слово в словаре."
+ },
+ {
+  "id": "manual",
+  "ro": "manual",
+  "ru": "учебник",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 36,
+  "ex": "Avem un ___ de limba română.",
+  "exRu": "У нас есть учебник румынского."
+ },
+ {
+  "id": "stilou",
+  "ro": "stilou",
+  "ru": "перьевая ручка",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 37,
+  "ex": "Scriu cu un ___ cu cerneală albastră.",
+  "exRu": "Я пишу перьевой ручкой с синими чернилами."
+ },
+ {
+  "id": "radiera",
+  "ro": "radieră",
+  "ru": "ластик",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 38,
+  "ex": "Șterg greșeala cu ___.",
+  "exRu": "Я стираю ошибку ластиком.",
+  "exForm": "radiera"
+ },
+ {
+  "id": "rigla",
+  "ro": "riglă",
+  "ru": "линейка",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 39,
+  "ex": "Trag o linie dreaptă cu ___.",
+  "exRu": "Я провожу прямую линию линейкой.",
+  "exForm": "rigla"
+ },
+ {
+  "id": "calculator",
+  "ro": "calculator",
+  "ru": "компьютер; калькулятор",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 40,
+  "ex": "Lucrez la ___ toată ziua.",
+  "exRu": "Я весь день работаю за компьютером."
+ },
+ {
+  "id": "caciula",
+  "ro": "căciulă",
+  "ru": "(зимняя) шапка",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 41,
+  "ex": "Iarna port o ___ pe cap.",
+  "exRu": "Зимой я ношу шапку."
+ },
+ {
+  "id": "fular",
+  "ro": "fular",
+  "ru": "шарф",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 42,
+  "ex": "E frig, port un ___ la gât.",
+  "exRu": "Холодно, я ношу шарф на шее."
+ },
+ {
+  "id": "tabla",
+  "ro": "tablă",
+  "ru": "(школьная) доска",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 43,
+  "ex": "Profesoara scrie pe ___.",
+  "exRu": "Учительница пишет на доске."
+ },
+ {
+  "id": "catedra",
+  "ro": "catedră",
+  "ru": "учительский стол",
+  "lesson": "Camera mea · стр. 46–50, 70",
+  "n": 44,
+  "ex": "Profesoara pune cărțile pe ___.",
+  "exRu": "Учительница кладёт книги на свой стол."
+ },
+ {
+  "id": "pruna",
+  "ro": "prună",
+  "ru": "слива",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 1,
+  "ex": "Din ___ facem gem.",
+  "exRu": "Из слив делаем варенье.",
+  "exForm": "prune"
+ },
+ {
+  "id": "capsuna",
+  "ro": "căpșună",
+  "ru": "клубника",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 2,
+  "ex": "Căpșunile sunt roșii și dulci. Îmi plac ___.",
+  "exRu": "Клубника красная и сладкая. Я люблю клубнику.",
+  "exForm": "căpșunile"
+ },
+ {
+  "id": "zmeura",
+  "ro": "zmeură",
+  "ru": "малина",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 3,
+  "ex": "___ crește în pădure.",
+  "exRu": "Малина растёт в лесу.",
+  "exForm": "Zmeura"
+ },
+ {
+  "id": "afina",
+  "ro": "afină",
+  "ru": "черника",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 4,
+  "ex": "Am o plăcintă cu ___.",
+  "exRu": "У меня пирог с черникой.",
+  "exForm": "afine"
+ },
+ {
+  "id": "caisa",
+  "ro": "caisă",
+  "ru": "абрикос",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 5,
+  "ex": "Vara mănânc o ___ portocalie.",
+  "exRu": "Летом я ем оранжевый абрикос."
+ },
+ {
+  "id": "piersica",
+  "ro": "piersică",
+  "ru": "персик",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 6,
+  "ex": "___ este moale și dulce.",
+  "exRu": "Персик мягкий и сладкий.",
+  "exForm": "Piersica"
+ },
+ {
+  "id": "portocala",
+  "ro": "portocală",
+  "ru": "апельсин",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 7,
+  "ex": "Beau un suc de ___.",
+  "exRu": "Я пью апельсиновый сок.",
+  "exForm": "portocale"
+ },
+ {
+  "id": "lamaie",
+  "ro": "lămâie",
+  "ru": "лимон",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 8,
+  "ex": "Beau ceai cu ___.",
+  "exRu": "Я пью чай с лимоном."
+ },
+ {
+  "id": "banana",
+  "ro": "banană",
+  "ru": "банан",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 9,
+  "ex": "Maimuța mănâncă o ___ galbenă.",
+  "exRu": "Обезьяна ест жёлтый банан."
+ },
+ {
+  "id": "pepene",
+  "ro": "pepene",
+  "ru": "арбуз; дыня",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 10,
+  "ex": "Vara mâncăm ___ verde.",
+  "exRu": "Летом мы едим арбуз."
+ },
+ {
+  "id": "ananas",
+  "ro": "ananas",
+  "ru": "ананас",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 11,
+  "ex": "___ are frunze verzi pe cap.",
+  "exRu": "У ананаса зелёные листья наверху.",
+  "exForm": "Ananasul"
+ },
+ {
+  "id": "fruct",
+  "ro": "fruct",
+  "ru": "фрукт",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 12,
+  "ex": "Mărul este un ___.",
+  "exRu": "Яблоко — это фрукт."
+ },
+ {
+  "id": "leguma",
+  "ro": "legumă",
+  "ru": "овощ",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 13,
+  "ex": "Morcovul este o ___.",
+  "exRu": "Морковь — это овощ."
+ },
+ {
+  "id": "rosie",
+  "ro": "roșie",
+  "ru": "помидор",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 14,
+  "ex": "În salată pun ___ și castraveți.",
+  "exRu": "В салат я кладу помидоры и огурцы.",
+  "exForm": "roșii"
+ },
+ {
+  "id": "castravete",
+  "ro": "castravete",
+  "ru": "огурец",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 15,
+  "ex": "În salată pun roșii și ___.",
+  "exRu": "В салат я кладу помидоры и огурцы.",
+  "exForm": "castraveți"
+ },
+ {
+  "id": "ardei",
+  "ro": "ardei",
+  "ru": "(сладкий) перец",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 16,
+  "ex": "___ gras este roșu sau galben.",
+  "exRu": "Сладкий перец красный или жёлтый.",
+  "exForm": "Ardeiul"
+ },
+ {
+  "id": "ciuperca",
+  "ro": "ciupercă",
+  "ru": "гриб",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 17,
+  "ex": "În pădure sunt multe ___.",
+  "exRu": "В лесу много грибов.",
+  "exForm": "ciuperci"
+ },
+ {
+  "id": "usturoi",
+  "ro": "usturoi",
+  "ru": "чеснок",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 18,
+  "ex": "Supa are ___ și ceapă.",
+  "exRu": "В супе чеснок и лук."
+ },
+ {
+  "id": "salata",
+  "ro": "salată",
+  "ru": "салат",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 19,
+  "ex": "La prânz mănânc o ___ verde.",
+  "exRu": "На обед я ем зелёный салат."
+ },
+ {
+  "id": "conopida",
+  "ro": "conopidă",
+  "ru": "цветная капуста",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 20,
+  "ex": "___ este o legumă albă.",
+  "exRu": "Цветная капуста — белый овощ.",
+  "exForm": "Conopida"
+ },
+ {
+  "id": "vanata",
+  "ro": "vânătă",
+  "ru": "баклажан",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 21,
+  "ex": "Din ___ facem salată de vinete.",
+  "exRu": "Из баклажанов делаем салат из баклажанов.",
+  "exForm": "vinete"
+ },
+ {
+  "id": "mazare",
+  "ro": "mazăre",
+  "ru": "горох; зелёный горошек",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 22,
+  "ex": "Mâncarea de ___ este verde.",
+  "exRu": "Блюдо из горошка зелёное."
+ },
+ {
+  "id": "pieptene",
+  "ro": "pieptene",
+  "ru": "расчёска",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 23,
+  "ex": "Îmi aranjez părul cu un ___.",
+  "exRu": "Я поправляю волосы расчёской."
+ },
+ {
+  "id": "sapun",
+  "ro": "săpun",
+  "ru": "мыло",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 24,
+  "ex": "Mă spăl pe mâini cu apă și ___.",
+  "exRu": "Я мою руки водой с мылом."
+ },
+ {
+  "id": "sampon",
+  "ro": "șampon",
+  "ru": "шампунь",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 25,
+  "ex": "Îmi spăl părul cu ___.",
+  "exRu": "Я мою голову шампунем."
+ },
+ {
+  "id": "periuta-de-dinti",
+  "ro": "periuță de dinți",
+  "ru": "зубная щётка",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 26,
+  "ex": "Mă spăl pe dinți cu o ___.",
+  "exRu": "Я чищу зубы зубной щёткой."
+ },
+ {
+  "id": "pasta-de-dinti",
+  "ro": "pastă de dinți",
+  "ru": "зубная паста",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 27,
+  "ex": "Pe periuță pun ___.",
+  "exRu": "На щётку я кладу зубную пасту."
+ },
+ {
+  "id": "servetel",
+  "ro": "șervețel",
+  "ru": "салфетка",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 28,
+  "ex": "Pe masă sunt farfurii și ___.",
+  "exRu": "На столе тарелки и салфетки.",
+  "exForm": "șervețele"
+ },
+ {
+  "id": "tata",
+  "ro": "tată",
+  "ru": "отец",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 29,
+  "ex": "Mama și ___ sunt părinții mei.",
+  "exRu": "Мама и папа — мои родители."
+ },
+ {
+  "id": "matusa",
+  "ro": "mătușă",
+  "ru": "тётя",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 30,
+  "ex": "Sora mamei este ___ mea.",
+  "exRu": "Сестра мамы — моя тётя."
+ },
+ {
+  "id": "unchi",
+  "ro": "unchi",
+  "ru": "дядя",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 31,
+  "ex": "Fratele tatei este ___ meu.",
+  "exRu": "Брат папы — мой дядя."
+ },
+ {
+  "id": "fiu",
+  "ro": "fiu",
+  "ru": "сын",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 32,
+  "ex": "Ei au un ___ și o fiică.",
+  "exRu": "У них сын и дочь."
+ },
+ {
+  "id": "om",
+  "ro": "om",
+  "ru": "человек",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 33,
+  "ex": "Un ___, doi oameni.",
+  "exRu": "Один человек, два человека."
+ },
+ {
+  "id": "femeie",
+  "ro": "femeie",
+  "ru": "женщина",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 34,
+  "ex": "Doamna Popa este o ___ elegantă.",
+  "exRu": "Госпожа Попа — элегантная женщина."
+ },
+ {
+  "id": "parinte",
+  "ro": "părinte",
+  "ru": "родитель",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 35,
+  "ex": "Mama și tata sunt ___ mei.",
+  "exRu": "Мама и папа — мои родители.",
+  "exForm": "părinții"
+ },
+ {
+  "id": "cuvant",
+  "ro": "cuvânt",
+  "ru": "слово",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 36,
+  "ex": "Pe tablă sunt nouă ___ noi.",
+  "exRu": "На доске девять новых слов.",
+  "exForm": "cuvinte"
+ },
+ {
+  "id": "camasa",
+  "ro": "cămașă",
+  "ru": "рубашка",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 37,
+  "ex": "Tata poartă o ___ albă și o cravată.",
+  "exRu": "Папа носит белую рубашку и галстук."
+ },
+ {
+  "id": "tricou",
+  "ro": "tricou",
+  "ru": "футболка",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 38,
+  "ex": "Vara port un ___ și pantaloni scurți.",
+  "exRu": "Летом я ношу футболку и шорты."
+ },
+ {
+  "id": "rochie",
+  "ro": "rochie",
+  "ru": "платье",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 39,
+  "ex": "Mama are o ___ nouă.",
+  "exRu": "У мамы новое платье."
+ },
+ {
+  "id": "pantaloni",
+  "ro": "pantaloni",
+  "ru": "брюки",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 40,
+  "ex": "Port ___ negri și o cămașă.",
+  "exRu": "Я ношу чёрные брюки и рубашку."
+ },
+ {
+  "id": "tren",
+  "ro": "tren",
+  "ru": "поезд",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 41,
+  "ex": "Merg la București cu ___.",
+  "exRu": "Я еду в Бухарест на поезде.",
+  "exForm": "trenul"
+ },
+ {
+  "id": "autobuz",
+  "ro": "autobuz",
+  "ru": "автобус",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 42,
+  "ex": "Merg la facultate cu ___ 9.",
+  "exRu": "Я езжу на факультет на 9-м автобусе.",
+  "exForm": "autobuzul"
+ },
+ {
+  "id": "tramvai",
+  "ro": "tramvai",
+  "ru": "трамвай",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 43,
+  "ex": "___ oprește în stație.",
+  "exRu": "Трамвай останавливается на остановке.",
+  "exForm": "Tramvaiul"
+ },
+ {
+  "id": "taxi",
+  "ro": "taxi",
+  "ru": "такси",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 44,
+  "ex": "E târziu, chem un ___.",
+  "exRu": "Поздно, я вызываю такси."
+ },
+ {
+  "id": "magazin",
+  "ro": "magazin",
+  "ru": "магазин",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 45,
+  "ex": "Cumpăr pâine de la ___.",
+  "exRu": "Я покупаю хлеб в магазине."
+ },
+ {
+  "id": "farmacie",
+  "ro": "farmacie",
+  "ru": "аптека",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 46,
+  "ex": "Cumpăr medicamente de la ___.",
+  "exRu": "Я покупаю лекарства в аптеке."
+ },
+ {
+  "id": "ziar",
+  "ro": "ziar",
+  "ru": "газета",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 47,
+  "ex": "Bunicul citește ___ dimineața.",
+  "exRu": "Дедушка читает газету по утрам.",
+  "exForm": "ziarul"
+ },
+ {
+  "id": "scrisoare",
+  "ro": "scrisoare",
+  "ru": "письмо",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 48,
+  "ex": "Scriu o ___ bunicii.",
+  "exRu": "Я пишу письмо бабушке."
+ },
+ {
+  "id": "timbru",
+  "ro": "timbru",
+  "ru": "(почтовая) марка",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 49,
+  "ex": "Pe plic pun un ___.",
+  "exRu": "На конверт я клею марку."
+ },
+ {
+  "id": "biblioteca",
+  "ro": "bibliotecă",
+  "ru": "библиотека",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 50,
+  "ex": "Împrumut cărți de la ___.",
+  "exRu": "Я беру книги в библиотеке."
+ },
+ {
+  "id": "muzeu",
+  "ro": "muzeu",
+  "ru": "музей",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 51,
+  "ex": "Duminică vizităm un ___ de artă.",
+  "exRu": "В воскресенье мы посещаем художественный музей."
+ },
+ {
+  "id": "gara",
+  "ro": "gară",
+  "ru": "вокзал",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 52,
+  "ex": "Trenul pleacă de la ___ la ora opt.",
+  "exRu": "Поезд отправляется с вокзала в восемь."
+ },
+ {
+  "id": "lucru",
+  "ro": "lucru",
+  "ru": "вещь; работа",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 53,
+  "ex": "Am câteva ___ în geantă.",
+  "exRu": "У меня в сумке несколько вещей.",
+  "exForm": "lucruri"
+ },
+ {
+  "id": "bani",
+  "ro": "bani",
+  "ru": "деньги",
+  "lesson": "Множественное число · стр. 57–72",
+  "n": 54,
+  "ex": "Nu am ___ la mine, plătesc cu cardul.",
+  "exRu": "У меня нет с собой денег, плачу картой."
+ },
+ {
+  "id": "bun",
+  "ro": "bun",
+  "ru": "хороший",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 1,
+  "ex": "El este un profesor ___.",
+  "exRu": "Он хороший учитель."
+ },
+ {
+  "id": "frumos",
+  "ro": "frumos",
+  "ru": "красивый",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 2,
+  "ex": "Ana este o fată ___.",
+  "exRu": "Ана — красивая девушка.",
+  "exForm": "frumoasă"
+ },
+ {
+  "id": "urat",
+  "ro": "urât",
+  "ru": "некрасивый, плохой",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 3,
+  "ex": "Vremea este ___, plouă toată ziua.",
+  "exRu": "Погода плохая, весь день идёт дождь.",
+  "exForm": "urâtă"
+ },
+ {
+  "id": "mic",
+  "ro": "mic",
+  "ru": "маленький",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 4,
+  "ex": "Am un apartament ___ în centru.",
+  "exRu": "У меня маленькая квартира в центре."
+ },
+ {
+  "id": "inalt",
+  "ro": "înalt",
+  "ru": "высокий",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 5,
+  "ex": "Andrei are 1,90 m, este foarte ___.",
+  "exRu": "Андрей ростом 1,90, он очень высокий."
+ },
+ {
+  "id": "scund",
+  "ro": "scund",
+  "ru": "низкий (о человеке)",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 6,
+  "ex": "Dana are 1,55 m, este ___.",
+  "exRu": "Дана ростом 1,55, она невысокая.",
+  "exForm": "scundă"
+ },
+ {
+  "id": "slab",
+  "ro": "slab",
+  "ru": "худой; слабый",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 7,
+  "ex": "Anca are doar 53 de kilograme, este ___.",
+  "exRu": "Анка весит всего 53 кг, она худая.",
+  "exForm": "slabă"
+ },
+ {
+  "id": "gras",
+  "ro": "gras",
+  "ru": "толстый; жирный",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 8,
+  "ex": "Pisica mănâncă mult și este ___.",
+  "exRu": "Кошка много ест и толстая.",
+  "exForm": "grasă"
+ },
+ {
+  "id": "nou",
+  "ro": "nou",
+  "ru": "новый",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 9,
+  "ex": "Am un telefon ___, nu este vechi.",
+  "exRu": "У меня новый телефон, не старый."
+ },
+ {
+  "id": "vechi",
+  "ro": "vechi",
+  "ru": "старый",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 10,
+  "ex": "Clădirea universității este ___ și frumoasă.",
+  "exRu": "Здание университета старое и красивое.",
+  "exForm": "veche"
+ },
+ {
+  "id": "ieftin",
+  "ro": "ieftin",
+  "ru": "дешёвый",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 11,
+  "ex": "Biletul costă doar cinci lei, este ___.",
+  "exRu": "Билет стоит всего пять лей, он дешёвый."
+ },
+ {
+  "id": "scump",
+  "ro": "scump",
+  "ru": "дорогой",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 12,
+  "ex": "Mașina costă o sută de mii de euro, este foarte ___.",
+  "exRu": "Машина стоит сто тысяч евро, она очень дорогая.",
+  "exForm": "scumpă"
+ },
+ {
+  "id": "rece",
+  "ro": "rece",
+  "ru": "холодный",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 13,
+  "ex": "Vara beau apă ___.",
+  "exRu": "Летом я пью холодную воду."
+ },
+ {
+  "id": "alb",
+  "ro": "alb",
+  "ru": "белый",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 14,
+  "ex": "Zăpada este ___.",
+  "exRu": "Снег белый.",
+  "exForm": "albă"
+ },
+ {
+  "id": "negru",
+  "ro": "negru",
+  "ru": "чёрный",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 15,
+  "ex": "Cafeaua fără lapte este ___.",
+  "exRu": "Кофе без молока чёрный.",
+  "exForm": "neagră"
+ },
+ {
+  "id": "rosu",
+  "ro": "roșu",
+  "ru": "красный",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 16,
+  "ex": "Mărul este ___ și dulce.",
+  "exRu": "Яблоко красное и сладкое."
+ },
+ {
+  "id": "galben",
+  "ro": "galben",
+  "ru": "жёлтый",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 17,
+  "ex": "Banana este ___.",
+  "exRu": "Банан жёлтый.",
+  "exForm": "galbenă"
+ },
+ {
+  "id": "albastru",
+  "ro": "albastru",
+  "ru": "синий, голубой",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 18,
+  "ex": "Cerul este ___.",
+  "exRu": "Небо голубое."
+ },
+ {
+  "id": "gri",
+  "ro": "gri",
+  "ru": "серый",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 19,
+  "ex": "Norii sunt ___, va ploua.",
+  "exRu": "Облака серые, будет дождь."
+ },
+ {
+  "id": "maro",
+  "ro": "maro",
+  "ru": "коричневый",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 20,
+  "ex": "Ciocolata este ___.",
+  "exRu": "Шоколад коричневый."
+ },
+ {
+  "id": "roz",
+  "ro": "roz",
+  "ru": "розовый",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 21,
+  "ex": "Fetița are o rochie ___.",
+  "exRu": "У девочки розовое платье."
+ },
+ {
+  "id": "mov",
+  "ro": "mov",
+  "ru": "фиолетовый",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 22,
+  "ex": "Florile de liliac sunt ___.",
+  "exRu": "Цветы сирени фиолетовые."
+ },
+ {
+  "id": "fericit",
+  "ro": "fericit",
+  "ru": "счастливый",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 23,
+  "ex": "Maria este foarte ___ pentru că azi este ziua ei.",
+  "exRu": "Мария очень счастлива, потому что сегодня её день рождения.",
+  "exForm": "fericită"
+ },
+ {
+  "id": "trist",
+  "ro": "trist",
+  "ru": "грустный",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 24,
+  "ex": "Alina este ___ pentru că a pierdut cartea.",
+  "exRu": "Алина грустная, потому что потеряла книгу.",
+  "exForm": "tristă"
+ },
+ {
+  "id": "obosit",
+  "ro": "obosit",
+  "ru": "уставший",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 25,
+  "ex": "Noi suntem ___ pentru că muncim mult.",
+  "exRu": "Мы устали, потому что много работаем.",
+  "exForm": "obosiți"
+ },
+ {
+  "id": "suparat",
+  "ro": "supărat",
+  "ru": "расстроенный, сердитый",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 26,
+  "ex": "Andreea este ___ pentru că are prea multe ore.",
+  "exRu": "Андрея расстроена, потому что у неё слишком много занятий.",
+  "exForm": "supărată"
+ },
+ {
+  "id": "multumit",
+  "ro": "mulțumit",
+  "ru": "довольный",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 27,
+  "ex": "Ioana este ___ de notele ei.",
+  "exRu": "Иоана довольна своими оценками.",
+  "exForm": "mulțumită"
+ },
+ {
+  "id": "bucuros",
+  "ro": "bucuros",
+  "ru": "радостный",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 28,
+  "ex": "Copiii sunt ___ pentru că merg în vacanță.",
+  "exRu": "Дети радуются, потому что едут на каникулы.",
+  "exForm": "bucuroși"
+ },
+ {
+  "id": "nervos",
+  "ro": "nervos",
+  "ru": "нервный, раздражённый",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 29,
+  "ex": "Anca este ___ pentru că are probleme la serviciu.",
+  "exRu": "Анка раздражена, потому что у неё проблемы на работе.",
+  "exForm": "nervoasă"
+ },
+ {
+  "id": "curat",
+  "ro": "curat",
+  "ru": "чистый",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 30,
+  "ex": "Camera este ___ după curățenie.",
+  "exRu": "После уборки комната чистая.",
+  "exForm": "curată"
+ },
+ {
+  "id": "murdar",
+  "ro": "murdar",
+  "ru": "грязный",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 31,
+  "ex": "După ploaie, pantofii sunt ___.",
+  "exRu": "После дождя ботинки грязные.",
+  "exForm": "murdari"
+ },
+ {
+  "id": "usor",
+  "ro": "ușor",
+  "ru": "лёгкий",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 32,
+  "ex": "Exercițiul este ___, îl fac în două minute.",
+  "exRu": "Упражнение лёгкое, делаю его за две минуты."
+ },
+ {
+  "id": "greu",
+  "ro": "greu",
+  "ru": "трудный; тяжёлый",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 33,
+  "ex": "Examenul este ___, avem nevoie de mult timp.",
+  "exRu": "Экзамен трудный, нужно много времени."
+ },
+ {
+  "id": "amar",
+  "ro": "amar",
+  "ru": "горький",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 34,
+  "ex": "Cafeaua fără zahăr este ___.",
+  "exRu": "Кофе без сахара горький.",
+  "exForm": "amară"
+ },
+ {
+  "id": "interesant",
+  "ro": "interesant",
+  "ru": "интересный",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 35,
+  "ex": "Am o carte ___.",
+  "exRu": "У меня интересная книга.",
+  "exForm": "interesantă"
+ },
+ {
+  "id": "atent",
+  "ro": "atent",
+  "ru": "внимательный",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 36,
+  "ex": "Studenții sunt ___ la lecție.",
+  "exRu": "Студенты внимательны на уроке.",
+  "exForm": "atenți"
+ },
+ {
+  "id": "blond",
+  "ro": "blond",
+  "ru": "светловолосый",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 37,
+  "ex": "Dana are părul deschis la culoare, este ___.",
+  "exRu": "У Даны светлые волосы, она блондинка.",
+  "exForm": "blondă"
+ },
+ {
+  "id": "brunet",
+  "ro": "brunet",
+  "ru": "брюнет",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 38,
+  "ex": "Andrei are părul negru, este ___.",
+  "exRu": "У Андрея чёрные волосы, он брюнет."
+ },
+ {
+  "id": "par",
+  "ro": "păr",
+  "ru": "волосы",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 39,
+  "ex": "Dana are ___ lung și drept.",
+  "exRu": "У Даны длинные прямые волосы.",
+  "exForm": "părul"
+ },
+ {
+  "id": "cap",
+  "ro": "cap",
+  "ru": "голова",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 40,
+  "ex": "Iarna port căciulă pe ___.",
+  "exRu": "Зимой я ношу шапку на голове."
+ },
+ {
+  "id": "picior",
+  "ro": "picior",
+  "ru": "нога",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 41,
+  "ex": "Mă doare ___ după alergare.",
+  "exRu": "После бега у меня болит нога.",
+  "exForm": "piciorul"
+ },
+ {
+  "id": "brat",
+  "ro": "braț",
+  "ru": "рука (от плеча до кисти)",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 42,
+  "ex": "Copilul doarme în ___ mamei.",
+  "exRu": "Ребёнок спит на руках у мамы.",
+  "exForm": "brațele"
+ },
+ {
+  "id": "umar",
+  "ro": "umăr",
+  "ru": "плечо",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 43,
+  "ex": "Port geanta pe ___.",
+  "exRu": "Я ношу сумку на плече."
+ },
+ {
+  "id": "gat",
+  "ro": "gât",
+  "ru": "шея; горло",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 44,
+  "ex": "Port un fular la ___.",
+  "exRu": "Я ношу шарф на шее."
+ },
+ {
+  "id": "deget",
+  "ro": "deget",
+  "ru": "палец",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 45,
+  "ex": "O mână are cinci ___.",
+  "exRu": "На руке пять пальцев.",
+  "exForm": "degete"
+ },
+ {
+  "id": "genunchi",
+  "ro": "genunchi",
+  "ru": "колено",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 46,
+  "ex": "Copilul cade și se lovește la ___.",
+  "exRu": "Ребёнок падает и ударяется коленом."
+ },
+ {
+  "id": "fata-2",
+  "ro": "față",
+  "ru": "лицо",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 47,
+  "ex": "Mă spăl pe ___ dimineața.",
+  "exRu": "Утром я умываю лицо."
+ },
+ {
+  "id": "gura",
+  "ro": "gură",
+  "ru": "рот",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 48,
+  "ex": "Mâncăm cu ___.",
+  "exRu": "Мы едим ртом."
+ },
+ {
+  "id": "frunte",
+  "ro": "frunte",
+  "ru": "лоб",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 49,
+  "ex": "Copilul are febră, are ___ fierbinte.",
+  "exRu": "У ребёнка температура, у него горячий лоб.",
+  "exForm": "fruntea"
+ },
+ {
+  "id": "barba",
+  "ro": "barbă",
+  "ru": "борода",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 50,
+  "ex": "Bunicul are o ___ albă.",
+  "exRu": "У дедушки белая борода."
+ },
+ {
+  "id": "mult",
+  "ro": "mult",
+  "ru": "много",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 51,
+  "ex": "Am ___ prieteni în România.",
+  "exRu": "У меня много друзей в Румынии.",
+  "exForm": "mulți"
+ },
+ {
+  "id": "putin",
+  "ro": "puțin",
+  "ru": "мало; немного",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 52,
+  "ex": "E ___ zahăr în cafea.",
+  "exRu": "В кофе мало сахара."
+ },
+ {
+  "id": "cativa",
+  "ro": "câțiva",
+  "ru": "несколько (м. р.)",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 53,
+  "ex": "Sunt ___ colegi aici, nu mulți.",
+  "exRu": "Здесь несколько однокурсников, не много."
+ },
+ {
+  "id": "fiecare",
+  "ro": "fiecare",
+  "ru": "каждый",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 54,
+  "ex": "___ student are un manual.",
+  "exRu": "У каждого студента есть учебник.",
+  "exForm": "Fiecare"
+ },
+ {
+  "id": "nimeni",
+  "ro": "nimeni",
+  "ru": "никто",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 55,
+  "ex": "Nu este ___ în clasă, toți sunt în pauză.",
+  "exRu": "В классе никого нет, все на перемене."
+ },
+ {
+  "id": "nimic",
+  "ro": "nimic",
+  "ru": "ничего",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 56,
+  "ex": "Frigiderul este gol, nu am ___ în el.",
+  "exRu": "Холодильник пустой, в нём ничего нет."
+ },
+ {
+  "id": "amandoi",
+  "ro": "amândoi",
+  "ru": "оба",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 57,
+  "ex": "___ băieții sunt mari.",
+  "exRu": "Оба мальчика большие.",
+  "exForm": "Amândoi"
+ },
+ {
+  "id": "poezie",
+  "ro": "poezie",
+  "ru": "стихотворение; поэзия",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 58,
+  "ex": "Elevii citesc o ___ de Mihai Eminescu.",
+  "exRu": "Ученики читают стихотворение Михая Эминеску."
+ },
+ {
+  "id": "roman-2",
+  "ro": "roman",
+  "ru": "роман",
+  "lesson": "Прилагательные · стр. 73–90",
+  "n": 59,
+  "ex": "Citesc un ___ de trei sute de pagini.",
+  "exRu": "Я читаю роман на триста страниц."
  }
 ]

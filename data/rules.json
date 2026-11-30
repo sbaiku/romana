@@ -4367,5 +4367,2218 @@
   "summary": "a cânta → cânt, a lucra → lucrez, a dormi → dorm, a citi → citesc.",
   "task": "Поставь глагол в нужную форму",
   "title": "Настоящее время: глаголы на -a и -i"
+ },
+ {
+  "id": "numerale",
+  "n": 13,
+  "level": "A1",
+  "title": "Числа и «de»: trei studenți, douăzeci de studenți",
+  "summary": "Числа от 0 до миллиона, un/o и doi/două, когда после числа нужен de.",
+  "task": "Выбери или напиши правильную форму",
+  "body": [
+   {
+    "p": "Учебник, стр. 37–39. Числа от 0 до 10: **zero, unu, doi, trei, patru, cinci, șase, șapte, opt, nouă, zece**."
+   },
+   {
+    "table": {
+     "head": [
+      "",
+      "Как образуется",
+      "Примеры"
+     ],
+     "rows": [
+      [
+       "11–19",
+       "число + **sprezece**",
+       "unsprezece, doisprezece, treisprezece, paisprezece, cincisprezece, șaisprezece, șaptesprezece, optsprezece, nouăsprezece"
+      ],
+      [
+       "20–90",
+       "число + **zeci**",
+       "douăzeci, treizeci, patruzeci, cincizeci, șaizeci, șaptezeci, optzeci, nouăzeci"
+      ],
+      [
+       "21, 35…",
+       "десятки + **și** + единицы",
+       "douăzeci **și** unu, treizeci **și** cinci, patruzeci **și** șase"
+      ],
+      [
+       "100, 200…",
+       "o **sută**, două **sute**",
+       "o sută doi (102), trei sute (300)"
+      ],
+      [
+       "1000, 2000…",
+       "o **mie**, două **mii**",
+       "o mie unsprezece (1011), două mii patru sute (2400)"
+      ],
+      [
+       "миллион",
+       "un **milion**, două **milioane**",
+       "un miliard, două miliarde"
+      ]
+     ]
+    }
+   },
+   {
+    "note": "Обрати внимание: **paisprezece** (14) и **șaisprezece** (16), **șaizeci** (60) — с изменённой основой."
+   },
+   {
+    "h": "Когда нужен de"
+   },
+   {
+    "list": [
+     "**1–19** + существительное — без de: **trei** studenți, **nouă** cărți, **unsprezece** caiete.",
+     "**20 и больше** + **de** + существительное: **douăzeci de** studenți, **o sută de** lei, **două mii de** cărți.",
+     "Смотри на **последние две цифры** числа: 105 → o sută cinci studenți (05 — без de), 120 → o sută douăzeci **de** studenți."
+    ]
+   },
+   {
+    "h": "Один и два меняются по роду"
+   },
+   {
+    "table": {
+     "head": [
+      "",
+      "Мужской",
+      "Женский",
+      "Средний"
+     ],
+     "rows": [
+      [
+       "1",
+       "**un** student",
+       "**o** studentă",
+       "**un** caiet"
+      ],
+      [
+       "2",
+       "**doi** studenți",
+       "**două** studente",
+       "**două** caiete"
+      ],
+      [
+       "12",
+       "**doisprezece** studenți",
+       "**douăsprezece** studente",
+       "**douăsprezece** caiete"
+      ],
+      [
+       "21",
+       "douăzeci și **unu** de studenți",
+       "douăzeci și **una** de studente",
+       "douăzeci și **unu** de caiete"
+      ],
+      [
+       "22",
+       "douăzeci și **doi** de studenți",
+       "douăzeci și **două** de studente",
+       "douăzeci și **două** de caiete"
+      ]
+     ]
+    }
+   },
+   {
+    "note": "Средний род в единственном числе ведёт себя как мужской (**un** caiet), а во множественном — как женский (**două** caiete)."
+   },
+   {
+    "h": "Арифметика"
+   },
+   {
+    "list": [
+     "7 + 11 = 18 — șapte **plus** unsprezece **egal** optsprezece (adunare — сложение)",
+     "36 − 10 = 26 — treizeci și șase **minus** zece egal douăzeci și șase (scădere — вычитание)",
+     "9 × 10 = 90 — nouă **înmulțit cu** zece egal nouăzeci (înmulțire — умножение)",
+     "70 : 2 = 35 — șaptezeci **împărțit la** doi egal treizeci și cinci (împărțire — деление)"
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "q": "20 студентов: ___",
+    "a": "douăzeci de studenți",
+    "opts": [
+     "douăzeci de studenți",
+     "douăzeci studenți"
+    ],
+    "why": "от 20 и больше нужен **de**",
+    "task": "Как сказать по-румынски?"
+   },
+   {
+    "q": "3 книги: ___",
+    "a": "trei cărți",
+    "opts": [
+     "trei cărți",
+     "trei de cărți"
+    ],
+    "why": "до 19 — без **de**",
+    "task": "Как сказать по-румынски?"
+   },
+   {
+    "q": "11 тетрадей: ___",
+    "a": "unsprezece caiete",
+    "opts": [
+     "unsprezece caiete",
+     "unsprezece de caiete"
+    ],
+    "why": "до 19 — без **de**",
+    "task": "Как сказать по-румынски?"
+   },
+   {
+    "q": "100 лей: ___",
+    "a": "o sută de lei",
+    "opts": [
+     "o sută de lei",
+     "o sută lei"
+    ],
+    "why": "sută — это 100, нужен **de**",
+    "task": "Как сказать по-румынски?"
+   },
+   {
+    "q": "15 девушек: ___",
+    "a": "cincisprezece fete",
+    "opts": [
+     "cincisprezece fete",
+     "cincisprezece de fete"
+    ],
+    "why": "до 19 — без **de**",
+    "task": "Как сказать по-румынски?"
+   },
+   {
+    "q": "Maria are 19 ani — Марии 19 лет: Maria are ___",
+    "a": "nouăsprezece ani",
+    "opts": [
+     "nouăsprezece ani",
+     "nouăsprezece de ani"
+    ],
+    "why": "до 19 — без **de**"
+   },
+   {
+    "q": "Mama are 46 de ani — маме 46: Mama are ___",
+    "a": "patruzeci și șase de ani",
+    "opts": [
+     "patruzeci și șase de ani",
+     "patruzeci și șase ani"
+    ],
+    "why": "от 20 — с **de**"
+   },
+   {
+    "q": "105 студентов: o sută cinci ___",
+    "a": "studenți",
+    "opts": [
+     "studenți",
+     "de studenți"
+    ],
+    "why": "последние две цифры 05 — без **de**"
+   },
+   {
+    "q": "___ studente (2 студентки)",
+    "a": "două",
+    "opts": [
+     "doi",
+     "două"
+    ],
+    "why": "studentă — женский род: **două**"
+   },
+   {
+    "q": "___ băieți (2 мальчика)",
+    "a": "doi",
+    "opts": [
+     "doi",
+     "două"
+    ],
+    "why": "băiat — мужской род: **doi**"
+   },
+   {
+    "q": "___ caiete (2 тетради)",
+    "a": "două",
+    "opts": [
+     "doi",
+     "două"
+    ],
+    "why": "caiet — средний род, во мн. ч. как женский: **două**"
+   },
+   {
+    "q": "___ caiet (1 тетрадь)",
+    "a": "un",
+    "opts": [
+     "un",
+     "o"
+    ],
+    "why": "средний род в ед. ч. как мужской: **un**"
+   },
+   {
+    "q": "___ băieți (12 мальчиков)",
+    "a": "doisprezece",
+    "opts": [
+     "doisprezece",
+     "douăsprezece"
+    ],
+    "why": "мужской род: **doisprezece**"
+   },
+   {
+    "q": "___ fete (12 девочек)",
+    "a": "douăsprezece",
+    "opts": [
+     "doisprezece",
+     "douăsprezece"
+    ],
+    "why": "женский род: **douăsprezece**"
+   },
+   {
+    "q": "Un an are ___ luni.",
+    "a": "douăsprezece",
+    "opts": [
+     "doisprezece",
+     "douăsprezece"
+    ],
+    "why": "lună — женский род",
+    "ru": "В году двенадцать месяцев."
+   },
+   {
+    "q": "douăzeci și ___ de fete (21)",
+    "a": "una",
+    "opts": [
+     "unu",
+     "una"
+    ],
+    "why": "в составе числа с женским родом — **una**"
+   },
+   {
+    "q": "douăzeci și ___ de cărți (22)",
+    "a": "două",
+    "opts": [
+     "doi",
+     "două"
+    ],
+    "why": "carte — женский род: **două**"
+   },
+   {
+    "q": "**7** — ___",
+    "a": "șapte",
+    "why": "7 — șapte",
+    "alt": [
+     "sapte"
+    ]
+   },
+   {
+    "q": "**14** — ___",
+    "a": "paisprezece",
+    "why": "14 — **pai**sprezece (а не patrusprezece)",
+    "alt": [
+     "patrusprezece"
+    ]
+   },
+   {
+    "q": "**16** — ___",
+    "a": "șaisprezece",
+    "why": "16 — **șai**sprezece",
+    "alt": [
+     "saisprezece"
+    ]
+   },
+   {
+    "q": "**18** — ___",
+    "a": "optsprezece"
+   },
+   {
+    "q": "**30** — ___",
+    "a": "treizeci"
+   },
+   {
+    "q": "**40** — ___",
+    "a": "patruzeci"
+   },
+   {
+    "q": "**60** — ___",
+    "a": "șaizeci",
+    "why": "60 — **șai**zeci",
+    "alt": [
+     "saizeci"
+    ]
+   },
+   {
+    "q": "**45** — ___",
+    "a": "patruzeci și cinci",
+    "why": "десятки + **și** + единицы"
+   },
+   {
+    "q": "**99** — ___",
+    "a": "nouăzeci și nouă"
+   },
+   {
+    "q": "**200** — ___",
+    "a": "două sute",
+    "why": "sută — женский род: **două** sute"
+   },
+   {
+    "q": "**2000** — ___",
+    "a": "două mii",
+    "why": "mie — женский род: **două** mii"
+   },
+   {
+    "q": "Șapte plus unsprezece egal ___.",
+    "a": "optsprezece",
+    "why": "7 + 11 = 18",
+    "ru": "Семь плюс одиннадцать равно…",
+    "alt": [
+     "18"
+    ]
+   },
+   {
+    "q": "Nouă înmulțit cu zece egal ___.",
+    "a": "nouăzeci",
+    "why": "9 × 10 = 90",
+    "ru": "Девять умножить на десять равно…",
+    "alt": [
+     "90"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "timp",
+  "n": 14,
+  "level": "A1",
+  "title": "Время: дни, месяцы, часы и «de la … până la»",
+  "summary": "Дни недели, месяцы и времена года, который час, дата, погода и границы времени.",
+  "task": "Выбери или напиши правильный ответ",
+  "body": [
+   {
+    "p": "Учебник, стр. 40–42."
+   },
+   {
+    "h": "Дни недели — zilele săptămânii"
+   },
+   {
+    "table": {
+     "head": [
+      "Săptămâna de lucru — рабочая неделя",
+      "Sfârșit de săptămână — выходные"
+     ],
+     "rows": [
+      [
+       "luni, marți, miercuri, joi, vineri",
+       "sâmbătă, duminică"
+      ]
+     ]
+    }
+   },
+   {
+    "note": "Дни и месяцы пишутся с маленькой буквы. «В понедельник» — просто **luni**, без предлога: **Luni** am curs. «По понедельникам» — **lunea**: **Lunea** am curs."
+   },
+   {
+    "h": "Времена года и месяцы — anotimpurile și lunile"
+   },
+   {
+    "table": {
+     "head": [
+      "Anotimp",
+      "Luni"
+     ],
+     "rows": [
+      [
+       "**iarnă** — зима",
+       "decembrie, ianuarie, februarie"
+      ],
+      [
+       "**primăvară** — весна",
+       "martie, aprilie, mai"
+      ],
+      [
+       "**vară** — лето",
+       "iunie, iulie, august"
+      ],
+      [
+       "**toamnă** — осень",
+       "septembrie, octombrie, noiembrie"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "«В мае» — **în mai** или **în luna mai**. 1 minut = 60 de secunde, o oră = 60 de minute, o zi = 24 de ore, o săptămână = 7 zile, un an = 12 luni."
+   },
+   {
+    "h": "Который час? — Cât este ceasul? / Cât e ora? / Ce oră este?"
+   },
+   {
+    "table": {
+     "head": [
+      "Время",
+      "По-румынски"
+     ],
+     "rows": [
+      [
+       "12:00",
+       "douăsprezece **fix**"
+      ],
+      [
+       "12:15",
+       "douăsprezece **și un sfert** (și cincisprezece minute)"
+      ],
+      [
+       "12:30",
+       "douăsprezece **și jumătate** (și treizeci de minute)"
+      ],
+      [
+       "12:45",
+       "unu **fără un sfert** (douăsprezece și patruzeci și cinci de minute)"
+      ],
+      [
+       "8:05",
+       "opt și cinci (minute)"
+      ],
+      [
+       "8:50",
+       "nouă fără zece"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "Ответ начинается с **Este ora…**: Este ora trei. «В три часа» — **la ora trei**."
+   },
+   {
+    "h": "Дата"
+   },
+   {
+    "list": [
+     "**Ieri a fost** 3 noiembrie. — Вчера было 3 ноября.",
+     "**Azi este** 4 noiembrie. — Сегодня 4 ноября.",
+     "**Mâine este** 5 noiembrie. — Завтра 5 ноября."
+    ]
+   },
+   {
+    "h": "С … до … — limite de timp"
+   },
+   {
+    "table": {
+     "head": [
+      "С чем",
+      "Конструкция",
+      "Пример"
+     ],
+     "rows": [
+      [
+       "часы",
+       "**de la** … (până) **la**",
+       "Sunt liber **de la** ora 10 **până la** ora 18. Sunt ocupat **de la** 12 **la** 14."
+      ],
+      [
+       "части дня, дни",
+       "**de** … **până**",
+       "Am cursuri **de** dimineața **până** seara. **De** luni **până** vineri."
+      ],
+      [
+       "месяцы, годы",
+       "**din** … **până în**",
+       "**Din** mai **până în** iunie. **Din** 2023 **până în** 2027."
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Еда по часам — programul de masă"
+   },
+   {
+    "list": [
+     "8:00 — **micul dejun** (завтрак)",
+     "13:00 — **masa de prânz** (обед)",
+     "19:00 — **cina** (ужин)"
+    ]
+   },
+   {
+    "h": "Погода — vremea"
+   },
+   {
+    "list": [
+     "E soare. — Солнечно.",
+     "Plouă. — Идёт дождь.",
+     "Ninge. — Идёт снег.",
+     "E ceață. — Туман.",
+     "Bate vântul. — Дует ветер.",
+     "E cald. / E frig. — Тепло. / Холодно.",
+     "Sunt nori. — Облачно."
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "q": "Azi este luni, mâine este ___.",
+    "a": "marți",
+    "opts": [
+     "marți",
+     "miercuri",
+     "duminică"
+    ],
+    "ru": "Сегодня понедельник, завтра…"
+   },
+   {
+    "q": "Ieri a fost vineri, azi este ___.",
+    "a": "sâmbătă",
+    "opts": [
+     "joi",
+     "sâmbătă",
+     "duminică"
+    ],
+    "ru": "Вчера была пятница, сегодня…"
+   },
+   {
+    "q": "După miercuri vine ___.",
+    "a": "joi",
+    "opts": [
+     "marți",
+     "joi",
+     "vineri"
+    ],
+    "ru": "После среды идёт…"
+   },
+   {
+    "q": "Sâmbăta și duminica sunt ___.",
+    "a": "sfârșit de săptămână",
+    "opts": [
+     "sfârșit de săptămână",
+     "săptămâna de lucru"
+    ],
+    "ru": "Суббота и воскресенье — это…"
+   },
+   {
+    "q": "Primăvara: martie, aprilie și ___.",
+    "a": "mai",
+    "opts": [
+     "mai",
+     "iunie",
+     "februarie"
+    ],
+    "ru": "Весна: март, апрель и…"
+   },
+   {
+    "q": "Vara: iunie, iulie și ___.",
+    "a": "august",
+    "opts": [
+     "mai",
+     "august",
+     "septembrie"
+    ],
+    "ru": "Лето: июнь, июль и…"
+   },
+   {
+    "q": "Toamna: septembrie, ___ și noiembrie.",
+    "a": "octombrie",
+    "opts": [
+     "august",
+     "octombrie",
+     "decembrie"
+    ],
+    "ru": "Осень: сентябрь, октябрь и ноябрь."
+   },
+   {
+    "q": "Iarna: decembrie, ___ și februarie.",
+    "a": "ianuarie",
+    "opts": [
+     "ianuarie",
+     "martie",
+     "noiembrie"
+    ],
+    "ru": "Зима: декабрь, январь и февраль."
+   },
+   {
+    "q": "**12:00** — Este ora ___.",
+    "a": "douăsprezece fix",
+    "opts": [
+     "douăsprezece fix",
+     "douăsprezece și jumătate",
+     "unu fără un sfert"
+    ]
+   },
+   {
+    "q": "**12:15** — Este ora ___.",
+    "a": "douăsprezece și un sfert",
+    "opts": [
+     "douăsprezece și un sfert",
+     "douăsprezece și jumătate",
+     "unu fără un sfert"
+    ]
+   },
+   {
+    "q": "**12:30** — Este ora ___.",
+    "a": "douăsprezece și jumătate",
+    "opts": [
+     "douăsprezece fix",
+     "douăsprezece și jumătate",
+     "douăsprezece și un sfert"
+    ]
+   },
+   {
+    "q": "**12:45** — Este ora ___.",
+    "a": "unu fără un sfert",
+    "opts": [
+     "douăsprezece și un sfert",
+     "unu și un sfert",
+     "unu fără un sfert"
+    ],
+    "why": "без четверти час: **unu fără un sfert**"
+   },
+   {
+    "q": "**9:30** — Este ora ___.",
+    "a": "nouă și jumătate",
+    "alt": [
+     "noua si jumatate",
+     "nouă și treizeci",
+     "nouă și treizeci de minute"
+    ]
+   },
+   {
+    "q": "**3:15** — Este ora ___.",
+    "a": "trei și un sfert",
+    "alt": [
+     "trei și cincisprezece",
+     "trei și cincisprezece minute"
+    ]
+   },
+   {
+    "q": "**7:45** — Este ora ___.",
+    "a": "opt fără un sfert",
+    "why": "без четверти восемь",
+    "alt": [
+     "șapte și patruzeci și cinci",
+     "șapte și patruzeci și cinci de minute"
+    ]
+   },
+   {
+    "q": "**11:10** — Este ora ___.",
+    "a": "unsprezece și zece",
+    "alt": [
+     "unsprezece și zece minute"
+    ]
+   },
+   {
+    "q": "**8:50** — Este ora ___.",
+    "a": "nouă fără zece",
+    "why": "без десяти девять",
+    "alt": [
+     "nouă fără zece minute",
+     "opt și cincizeci",
+     "opt și cincizeci de minute"
+    ]
+   },
+   {
+    "q": "Sunt liber ___ ora 10 până la ora 18.",
+    "a": "de la",
+    "opts": [
+     "de la",
+     "din",
+     "de"
+    ],
+    "why": "с часами — **de la … până la**",
+    "ru": "Я свободен с 10 до 18."
+   },
+   {
+    "q": "Am cursuri ___ dimineața până seara.",
+    "a": "de",
+    "opts": [
+     "de la",
+     "din",
+     "de"
+    ],
+    "why": "с частями дня — **de … până**",
+    "ru": "У меня занятия с утра до вечера."
+   },
+   {
+    "q": "Sunt la universitate de luni ___ vineri.",
+    "a": "până",
+    "opts": [
+     "până",
+     "până în",
+     "până la"
+    ],
+    "why": "с днями — **de … până**",
+    "ru": "Я в университете с понедельника до пятницы."
+   },
+   {
+    "q": "Sunt în Craiova ___ mai până în iunie.",
+    "a": "din",
+    "opts": [
+     "din",
+     "de la",
+     "de"
+    ],
+    "why": "с месяцами — **din … până în**",
+    "ru": "Я в Крайове с мая по июнь."
+   },
+   {
+    "q": "Sunt studentă din 2023 până ___ 2027.",
+    "a": "în",
+    "opts": [
+     "în",
+     "la",
+     "de"
+    ],
+    "why": "с годами — **din … până în**",
+    "ru": "Я студентка с 2023 по 2027 год."
+   },
+   {
+    "q": "Sunt ocupat de la 12 ___ 14.",
+    "a": "la",
+    "opts": [
+     "la",
+     "în",
+     "de"
+    ],
+    "why": "с часами — **de la … la**",
+    "ru": "Я занят с 12 до 14."
+   },
+   {
+    "q": "La ora opt iau ___.",
+    "a": "micul dejun",
+    "opts": [
+     "micul dejun",
+     "cina",
+     "masa de prânz"
+    ],
+    "ru": "В восемь утра я…"
+   },
+   {
+    "q": "Seara, la ora 19, iau ___.",
+    "a": "cina",
+    "opts": [
+     "micul dejun",
+     "cina",
+     "masa de prânz"
+    ],
+    "ru": "Вечером, в 19 часов, я…"
+   },
+   {
+    "q": "Iarna ___ și e frig.",
+    "a": "ninge",
+    "opts": [
+     "ninge",
+     "e cald",
+     "e soare"
+    ],
+    "ru": "Зимой идёт снег и холодно."
+   },
+   {
+    "q": "Vara este foarte ___.",
+    "a": "cald",
+    "opts": [
+     "cald",
+     "frig",
+     "ceață"
+    ],
+    "ru": "Летом очень жарко."
+   },
+   {
+    "q": "Ieri a fost 3 noiembrie, azi este ___ noiembrie.",
+    "a": "4",
+    "why": "вчера 3-е — значит, сегодня 4-е",
+    "alt": [
+     "patru"
+    ]
+   },
+   {
+    "q": "O oră are ___ de minute.",
+    "a": "șaizeci",
+    "ru": "В часе шестьдесят минут.",
+    "alt": [
+     "60",
+     "saizeci"
+    ]
+   },
+   {
+    "q": "O săptămână are ___ zile.",
+    "a": "șapte",
+    "ru": "В неделе семь дней.",
+    "alt": [
+     "7",
+     "sapte"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "plural",
+  "n": 15,
+  "level": "A1",
+  "title": "Множественное число существительных",
+  "summary": "student → studenți, casă → case, tren → trenuri: окончания по родам и чередования.",
+  "task": "Напиши форму множественного числа",
+  "body": [
+   {
+    "p": "Учебник, стр. 57–61. Множественное число проверяем так же, как род: **un** → **doi** (мужской), **o** → **două** (женский), **un** → **două** (средний)."
+   },
+   {
+    "h": "Мужской род: почти всегда -i"
+   },
+   {
+    "table": {
+     "head": [
+      "Ед. ч.",
+      "Мн. ч.",
+      "Правило"
+     ],
+     "rows": [
+      [
+       "un student, un profesor, un pantof",
+       "doi studen**ți**, profesor**i**, pantof**i**",
+       "согласная + **i**"
+      ],
+      [
+       "un metru, un leu, un membru",
+       "doi metr**i**, le**i**, membr**i**",
+       "-u → **-i**"
+      ],
+      [
+       "un frate, un câine, un perete",
+       "doi fraț**i**, câin**i**, pereț**i**",
+       "-e → **-i**"
+      ],
+      [
+       "un tată",
+       "doi taț**i**",
+       "-ă → **-i**"
+      ],
+      [
+       "un unchi, un ochi, un pui",
+       "doi unchi, ochi, pui",
+       "-i не меняется"
+      ],
+      [
+       "un euro",
+       "doi euro",
+       "-o не меняется"
+      ]
+     ]
+    }
+   },
+   {
+    "note": "Исключения: un **om** → doi **oameni**, un **copil** → doi **copii**, un **fiu** → doi **fii**."
+   },
+   {
+    "h": "Женский род: -e, -i или -uri"
+   },
+   {
+    "table": {
+     "head": [
+      "Ед. ч.",
+      "Мн. ч.",
+      "Правило"
+     ],
+     "rows": [
+      [
+       "o studentă, o casă, o masă",
+       "două student**e**, cas**e**, mes**e**",
+       "-ă → **-e**"
+      ],
+      [
+       "o ușă, o mașină, o stradă, o țară",
+       "două uș**i**, mașin**i**, străz**i**, țăr**i**",
+       "-ă → **-i**"
+      ],
+      [
+       "o carte, o noapte, o pâine",
+       "două cărț**i**, nopț**i**, pâin**i**",
+       "-e → **-i**"
+      ],
+      [
+       "o cheie, o femeie, o baie",
+       "două che**i**, feme**i**, bă**i**",
+       "-ie после гласной → **-i**"
+      ],
+      [
+       "o bucătărie, o farmacie",
+       "două bucătări**i**, farmaci**i**",
+       "-ie после согласной → **-ii**"
+      ],
+      [
+       "o cafea, o perdea",
+       "două cafe**le**, perde**le**",
+       "-ea → **-ele**"
+      ],
+      [
+       "o pijama, o sofa",
+       "două pijama**le**, sofa**le**",
+       "-a → **-ale**"
+      ],
+      [
+       "o zi",
+       "două zi**le**",
+       "особое слово"
+      ],
+      [
+       "o marfă, o blană",
+       "două mărf**uri**, blăn**uri**",
+       "-ă → **-uri** (редко)"
+      ]
+     ]
+    }
+   },
+   {
+    "note": "Исключения: o **soră** → două **surori**, o **mână** → două **mâini**, o **zi** → două **zile**."
+   },
+   {
+    "h": "Средний род: -uri, -e или -i"
+   },
+   {
+    "table": {
+     "head": [
+      "Ед. ч.",
+      "Мн. ч.",
+      "Правило"
+     ],
+     "rows": [
+      [
+       "un tren, un pat, un pix, un dulap",
+       "două tren**uri**, pat**uri**, pix**uri**, dulap**uri**",
+       "согласная + **uri**"
+      ],
+      [
+       "un apartament, un oraș, un scaun",
+       "două apartament**e**, oraș**e**, scaun**e**",
+       "согласная + **e**"
+      ],
+      [
+       "un lucru, un tablou, un birou",
+       "două lucr**uri**, tablo**uri**, biro**uri**",
+       "-u → **-uri**"
+      ],
+      [
+       "un muzeu, un liceu",
+       "două muze**e**, lice**e**",
+       "-eu → **-ee**"
+      ],
+      [
+       "un fotoliu, un exercițiu",
+       "două fotoli**i**, exerciți**i**",
+       "-iu → **-ii**"
+      ],
+      [
+       "un tramvai, un taxi",
+       "două tramvai**e**, taxi**uri**",
+       "-i + **e** / **uri**"
+      ],
+      [
+       "un nume, un prenume",
+       "două nume, prenume",
+       "не меняется"
+      ]
+     ]
+    }
+   },
+   {
+    "note": "Исключения: un **ou** → două **ouă**, un **cap** → două **capete**."
+   },
+   {
+    "h": "Чередования в основе"
+   },
+   {
+    "list": [
+     "**a → ă**: carte → cărți, țară → țări",
+     "**a → e**: masă → mese, fată → fete",
+     "**ea → e**: seară → seri, dimineață → dimineți",
+     "**oa → o**: școală → școli, noapte → nopți",
+     "**d → z**: stradă → străzi",
+     "**t → ț, s → ș, st → șt**: student → studenți, specialist → specialiști",
+     "**ă → e**: măr → mere, număr → numere"
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "q": "un **student** → doi ___",
+    "a": "studenți",
+    "why": "-t → -ți"
+   },
+   {
+    "q": "un **profesor** → doi ___",
+    "a": "profesori"
+   },
+   {
+    "q": "un **coleg** → doi ___",
+    "a": "colegi"
+   },
+   {
+    "q": "un **băiat** → doi ___",
+    "a": "băieți",
+    "why": "чередование **a → e** и t → ț"
+   },
+   {
+    "q": "un **frate** → doi ___",
+    "a": "frați",
+    "why": "-e → -i, t → ț"
+   },
+   {
+    "q": "un **câine** → doi ___",
+    "a": "câini"
+   },
+   {
+    "q": "un **unchi** → doi ___",
+    "a": "unchi",
+    "why": "на -i не меняется"
+   },
+   {
+    "q": "un **tată** → doi ___",
+    "a": "tați",
+    "why": "мужской на -ă → -i"
+   },
+   {
+    "q": "un **om** → doi ___",
+    "a": "oameni",
+    "why": "исключение"
+   },
+   {
+    "q": "un **copil** → doi ___",
+    "a": "copii",
+    "why": "исключение"
+   },
+   {
+    "q": "o **studentă** → două ___",
+    "a": "studente",
+    "why": "-ă → -e"
+   },
+   {
+    "q": "o **fată** → două ___",
+    "a": "fete",
+    "why": "a → e"
+   },
+   {
+    "q": "o **masă** → două ___",
+    "a": "mese",
+    "why": "a → e"
+   },
+   {
+    "q": "o **mașină** → două ___",
+    "a": "mașini",
+    "why": "-ă → -i"
+   },
+   {
+    "q": "o **stradă** → două ___",
+    "a": "străzi",
+    "why": "a → ă, d → z"
+   },
+   {
+    "q": "o **carte** → două ___",
+    "a": "cărți",
+    "why": "a → ă, t → ț"
+   },
+   {
+    "q": "o **noapte** → două ___",
+    "a": "nopți",
+    "why": "oa → o, t → ț"
+   },
+   {
+    "q": "o **cheie** → două ___",
+    "a": "chei",
+    "why": "-ie после гласной → -i"
+   },
+   {
+    "q": "o **bucătărie** → două ___",
+    "a": "bucătării",
+    "why": "-ie после согласной → -ii"
+   },
+   {
+    "q": "o **cafea** → două ___",
+    "a": "cafele",
+    "why": "-ea → -ele"
+   },
+   {
+    "q": "o **soră** → două ___",
+    "a": "surori",
+    "why": "исключение"
+   },
+   {
+    "q": "o **zi** → două ___",
+    "a": "zile",
+    "why": "особое слово"
+   },
+   {
+    "q": "un **tren** → două ___",
+    "a": "trenuri",
+    "why": "средний род: + uri"
+   },
+   {
+    "q": "un **pix** → două ___",
+    "a": "pixuri"
+   },
+   {
+    "q": "un **oraș** → două ___",
+    "a": "orașe",
+    "why": "средний род: + e"
+   },
+   {
+    "q": "un **muzeu** → două ___",
+    "a": "muzee",
+    "why": "-eu → -ee"
+   },
+   {
+    "q": "un **tablou** → două ___",
+    "a": "tablouri",
+    "why": "-ou → -ouri"
+   },
+   {
+    "q": "un **scaun** → două ___",
+    "a": "scaune"
+   },
+   {
+    "q": "un **ou** → două ___",
+    "a": "ouă",
+    "why": "исключение"
+   },
+   {
+    "q": "Какие слова — женского рода во множественном числе? ___",
+    "a": "pâini, nopți, cărți",
+    "opts": [
+     "pâini, nopți, cărți",
+     "câini, tați, ingineri",
+     "tablouri, metrouri, birouri"
+    ],
+    "why": "o pâine — două pâini, o noapte — două nopți, o carte — două cărți",
+    "task": "Выбери вариант"
+   }
+  ]
+ },
+ {
+  "id": "prepozitii",
+  "n": 16,
+  "level": "A1",
+  "title": "Где? Предлоги pe, în, lângă, sub, între, la",
+  "summary": "На столе, в шкафу, под кроватью, рядом с окном, между креслами, у доски.",
+  "task": "Выбери предлог",
+  "body": [
+   {
+    "p": "Учебник, стр. 63 и 70."
+   },
+   {
+    "table": {
+     "head": [
+      "Предлог",
+      "Значение",
+      "Пример"
+     ],
+     "rows": [
+      [
+       "**pe**",
+       "на (на поверхности)",
+       "Mingea este **pe** cutie. — Мяч на коробке."
+      ],
+      [
+       "**în**",
+       "в (внутри)",
+       "Mingea este **în** cutie. — Мяч в коробке."
+      ],
+      [
+       "**lângă**",
+       "рядом с",
+       "Mingea este **lângă** cutie. — Мяч рядом с коробкой."
+      ],
+      [
+       "**sub**",
+       "под",
+       "Mingea este **sub** cutie. — Мяч под коробкой."
+      ],
+      [
+       "**între**",
+       "между",
+       "Mingea este **între** cutii. — Мяч между коробками."
+      ],
+      [
+       "**la**",
+       "у, за, в (место, учреждение, событие)",
+       "Mihai este **la** masă. Copiii sunt **la** tablă. Sunt **la** facultate."
+      ]
+     ]
+    }
+   },
+   {
+    "note": "После этих предлогов существительное обычно **без артикля**: pe masă, în dulap, sub pat. Если есть уточнение — с артиклем: pe masa **mare**, în camera **mea**."
+   },
+   {
+    "h": "În или la?"
+   },
+   {
+    "list": [
+     "**în** + город, страна, помещение изнутри: **în** Craiova, **în** România, **în** clasă",
+     "**la** + учреждение, событие, «у кого-то/чего-то»: **la** universitate, **la** teatru, **la** magazin, **la** masă, **la** tablă",
+     "Откуда? — **din**: Sunt **din** Craiova."
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "q": "Cărțile sunt ___ masă.",
+    "a": "pe",
+    "opts": [
+     "pe",
+     "în",
+     "sub"
+    ],
+    "ru": "Книги на столе."
+   },
+   {
+    "q": "Laptele este ___ frigider.",
+    "a": "în",
+    "opts": [
+     "pe",
+     "în",
+     "lângă"
+    ],
+    "ru": "Молоко в холодильнике."
+   },
+   {
+    "q": "Pisica doarme ___ pat.",
+    "a": "sub",
+    "opts": [
+     "sub",
+     "între",
+     "la"
+    ],
+    "ru": "Кошка спит под кроватью."
+   },
+   {
+    "q": "Banca este ___ fereastră.",
+    "a": "lângă",
+    "opts": [
+     "lângă",
+     "în",
+     "între"
+    ],
+    "ru": "Парта рядом с окном."
+   },
+   {
+    "q": "Canapeaua este ___ fotolii.",
+    "a": "între",
+    "opts": [
+     "între",
+     "sub",
+     "pe"
+    ],
+    "ru": "Диван между креслами."
+   },
+   {
+    "q": "Profesoara este ___ tablă.",
+    "a": "la",
+    "opts": [
+     "la",
+     "în",
+     "sub"
+    ],
+    "ru": "Учительница у доски."
+   },
+   {
+    "q": "Hainele sunt ___ dulap.",
+    "a": "în",
+    "opts": [
+     "pe",
+     "în",
+     "între"
+    ],
+    "ru": "Одежда в шкафу."
+   },
+   {
+    "q": "Tabloul este ___ perete.",
+    "a": "pe",
+    "opts": [
+     "pe",
+     "sub",
+     "între"
+    ],
+    "ru": "Картина на стене."
+   },
+   {
+    "q": "Copilul este ___ umbrelă.",
+    "a": "sub",
+    "opts": [
+     "sub",
+     "pe",
+     "la"
+    ],
+    "ru": "Ребёнок под зонтом."
+   },
+   {
+    "q": "Mihai este ___ masă și mănâncă.",
+    "a": "la",
+    "opts": [
+     "la",
+     "sub",
+     "între"
+    ],
+    "ru": "Михай за столом и ест."
+   },
+   {
+    "q": "Florile sunt ___ vază.",
+    "a": "în",
+    "opts": [
+     "în",
+     "sub",
+     "lângă"
+    ],
+    "ru": "Цветы в вазе."
+   },
+   {
+    "q": "Noptiera este ___ pat.",
+    "a": "lângă",
+    "opts": [
+     "lângă",
+     "în",
+     "între"
+    ],
+    "ru": "Тумбочка рядом с кроватью."
+   },
+   {
+    "q": "Craiova este ___ București și Timișoara.",
+    "a": "între",
+    "opts": [
+     "între",
+     "în",
+     "pe"
+    ],
+    "ru": "Крайова между Бухарестом и Тимишоарой."
+   },
+   {
+    "q": "Sunt ___ facultate de la ora opt.",
+    "a": "la",
+    "opts": [
+     "la",
+     "în",
+     "pe"
+    ],
+    "why": "учреждение — **la**",
+    "ru": "Я на факультете с восьми."
+   },
+   {
+    "q": "Locuiesc ___ Craiova.",
+    "a": "în",
+    "opts": [
+     "în",
+     "la",
+     "pe"
+    ],
+    "why": "город — **în**",
+    "ru": "Я живу в Крайове."
+   },
+   {
+    "q": "Diseară mergem ___ teatru.",
+    "a": "la",
+    "opts": [
+     "la",
+     "în",
+     "pe"
+    ],
+    "why": "событие, учреждение — **la**",
+    "ru": "Вечером идём в театр."
+   },
+   {
+    "q": "Pixul este ___ caiet.",
+    "a": "pe",
+    "opts": [
+     "pe",
+     "între",
+     "la"
+    ],
+    "ru": "Ручка лежит на тетради."
+   },
+   {
+    "q": "Pantofii sunt ___ pat.",
+    "a": "sub",
+    "opts": [
+     "sub",
+     "pe",
+     "între"
+    ],
+    "ru": "Туфли под кроватью."
+   },
+   {
+    "q": "Studentul stă ___ colega lui.",
+    "a": "lângă",
+    "opts": [
+     "lângă",
+     "sub",
+     "în"
+    ],
+    "ru": "Студент сидит рядом со своей однокурсницей."
+   },
+   {
+    "q": "Maria este ___ mașină.",
+    "a": "în",
+    "opts": [
+     "în",
+     "sub",
+     "între"
+    ],
+    "ru": "Мария в машине."
+   },
+   {
+    "q": "Sunt ___ România din luna mai.",
+    "a": "în",
+    "opts": [
+     "în",
+     "la",
+     "pe"
+    ],
+    "why": "страна — **în**",
+    "ru": "Я в Румынии с мая."
+   },
+   {
+    "q": "Ana este ___ magazin și cumpără pâine.",
+    "a": "la",
+    "opts": [
+     "la",
+     "pe",
+     "sub"
+    ],
+    "ru": "Ана в магазине и покупает хлеб."
+   },
+   {
+    "q": "Secretariatul este ___ sala de curs.",
+    "a": "lângă",
+    "opts": [
+     "lângă",
+     "sub",
+     "pe"
+    ],
+    "ru": "Секретариат рядом с аудиторией."
+   },
+   {
+    "q": "Cheile sunt ___ geantă.",
+    "a": "în",
+    "opts": [
+     "în",
+     "între",
+     "sub"
+    ],
+    "ru": "Ключи в сумке."
+   },
+   {
+    "q": "Calculatorul este ___ birou.",
+    "a": "pe",
+    "opts": [
+     "pe",
+     "în",
+     "între"
+    ],
+    "ru": "Компьютер на письменном столе."
+   },
+   {
+    "q": "Câinele doarme ___ masă, nu pe masă.",
+    "a": "sub",
+    "opts": [
+     "sub",
+     "în",
+     "la"
+    ],
+    "ru": "Собака спит под столом, а не на столе."
+   },
+   {
+    "q": "Mingea este ___ două cutii.",
+    "a": "între",
+    "opts": [
+     "între",
+     "pe",
+     "lângă"
+    ],
+    "ru": "Мяч между двумя коробками."
+   },
+   {
+    "q": "Мяч НА коробке: Mingea este ___ cutie.",
+    "a": "pe",
+    "task": "Напиши предлог"
+   },
+   {
+    "q": "Кошка ПОД столом: Pisica este ___ masă.",
+    "a": "sub",
+    "task": "Напиши предлог"
+   },
+   {
+    "q": "Стул МЕЖДУ столом и окном: Scaunul este ___ masă și fereastră.",
+    "a": "între",
+    "alt": [
+     "intre"
+    ],
+    "task": "Напиши предлог"
+   }
+  ]
+ },
+ {
+  "id": "cantitate",
+  "n": 17,
+  "level": "A1",
+  "title": "Câți? Câte? Mulți, puțini, câțiva, fiecare, nimeni, nimic",
+  "summary": "Сколько, много, мало, несколько, каждый, никто, ничего, оба.",
+  "task": "Выбери правильное слово",
+  "body": [
+   {
+    "p": "Учебник, стр. 62, 74–75."
+   },
+   {
+    "h": "Câți? Câte? — Сколько?"
+   },
+   {
+    "p": "Употребляется **только со множественным числом**. **Câți** — с мужским родом, **câte** — с женским и средним."
+   },
+   {
+    "table": {
+     "head": [
+      "Мужской",
+      "Женский / средний"
+     ],
+     "rows": [
+      [
+       "**Câți** studenți sunt?",
+       "**Câte** studente? **Câte** caiete?"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Много, мало, несколько"
+   },
+   {
+    "table": {
+     "head": [
+      "",
+      "м./ср. ед. ч.",
+      "ж. ед. ч.",
+      "м. мн. ч.",
+      "ж./ср. мн. ч."
+     ],
+     "rows": [
+      [
+       "много",
+       "mult",
+       "multă",
+       "mulți",
+       "multe"
+      ],
+      [
+       "мало",
+       "puțin",
+       "puțină",
+       "puțini",
+       "puține"
+      ],
+      [
+       "несколько",
+       "—",
+       "—",
+       "câțiva",
+       "câteva"
+      ]
+     ]
+    }
+   },
+   {
+    "list": [
+     "E **mult** zahăr în ceai. — В чае много сахара.",
+     "E **multă** lume în piață. — На рынке много народу.",
+     "Am **mulți** colegi din Bulgaria. — У меня много однокурсников из Болгарии.",
+     "Ana are **puține** cărți. — У Аны мало книг.",
+     "Sunt **câțiva** colegi aici. Am **câteva** lucruri în geantă."
+    ]
+   },
+   {
+    "p": "Эти слова могут стоять и без существительного: — Câți studenți sunt din Bulgaria? — Sunt **mulți** / **puțini** / **câțiva**."
+   },
+   {
+    "h": "Fiecare — каждый"
+   },
+   {
+    "p": "Не меняется и стоит с **единственным числом** любого рода: **fiecare** student, **fiecare** zi, **fiecare** curs."
+   },
+   {
+    "h": "Nimeni, nimic — никто, ничего"
+   },
+   {
+    "p": "**Nimeni** — о людях, **nimic** — о вещах. Глагол стоит с **nu**: **Nu** este **nimeni** în clasă. **Nu** am **nimic** în frigider. В коротком ответе — одно слово: — Cine are ore sâmbătă? — **Nimeni.**"
+   },
+   {
+    "h": "Amândoi, amândouă — оба, обе"
+   },
+   {
+    "p": "Ставятся перед существительным с определённым артиклем: **amândoi** băieții (м.), **amândouă** fetele (ж.), **amândouă** caietele (ср. — как женский)."
+   }
+  ],
+  "exercises": [
+   {
+    "q": "___ studenți sunt în clasă?",
+    "a": "Câți",
+    "opts": [
+     "Câți",
+     "Câte"
+    ],
+    "why": "studenți — мужской род"
+   },
+   {
+    "q": "___ studente sunt în clasă?",
+    "a": "Câte",
+    "opts": [
+     "Câți",
+     "Câte"
+    ],
+    "why": "studente — женский род"
+   },
+   {
+    "q": "___ caiete ai?",
+    "a": "Câte",
+    "opts": [
+     "Câți",
+     "Câte"
+    ],
+    "why": "caiete — средний род, во мн. ч. как женский"
+   },
+   {
+    "q": "___ frați ai?",
+    "a": "Câți",
+    "opts": [
+     "Câți",
+     "Câte"
+    ]
+   },
+   {
+    "q": "___ surori ai?",
+    "a": "Câte",
+    "opts": [
+     "Câți",
+     "Câte"
+    ]
+   },
+   {
+    "q": "___ muzee sunt în orașul tău?",
+    "a": "Câte",
+    "opts": [
+     "Câți",
+     "Câte"
+    ],
+    "why": "muzee — средний род"
+   },
+   {
+    "q": "___ bani ai?",
+    "a": "Câți",
+    "opts": [
+     "Câți",
+     "Câte"
+    ],
+    "why": "bani — мужской род"
+   },
+   {
+    "q": "___ flori ai?",
+    "a": "Câte",
+    "opts": [
+     "Câți",
+     "Câte"
+    ]
+   },
+   {
+    "q": "___ unchi ai?",
+    "a": "Câți",
+    "opts": [
+     "Câți",
+     "Câte"
+    ]
+   },
+   {
+    "q": "Am ___ prieteni în România.",
+    "a": "mulți",
+    "opts": [
+     "mult",
+     "multă",
+     "mulți",
+     "multe"
+    ],
+    "why": "prieteni — м. р., мн. ч."
+   },
+   {
+    "q": "Am ___ colege de grupă.",
+    "a": "multe",
+    "opts": [
+     "mult",
+     "multă",
+     "mulți",
+     "multe"
+    ],
+    "why": "colege — ж. р., мн. ч."
+   },
+   {
+    "q": "E ___ zahăr în cafea. (мало)",
+    "a": "puțin",
+    "opts": [
+     "puțin",
+     "puțină",
+     "puțini",
+     "puține"
+    ],
+    "why": "zahăr — м. р., ед. ч."
+   },
+   {
+    "q": "E ___ lume în piață. (много)",
+    "a": "multă",
+    "opts": [
+     "mult",
+     "multă",
+     "mulți",
+     "multe"
+    ],
+    "why": "lume — ж. р., ед. ч."
+   },
+   {
+    "q": "Ana are ___ cărți. (мало)",
+    "a": "puține",
+    "opts": [
+     "puțin",
+     "puțină",
+     "puțini",
+     "puține"
+    ],
+    "why": "cărți — ж. р., мн. ч."
+   },
+   {
+    "q": "Sunt ___ studenți azi la curs. (мало)",
+    "a": "puțini",
+    "opts": [
+     "puțin",
+     "puțină",
+     "puțini",
+     "puține"
+    ]
+   },
+   {
+    "q": "Am ___ cursuri în fiecare după-amiază. (много)",
+    "a": "multe",
+    "opts": [
+     "mult",
+     "multă",
+     "mulți",
+     "multe"
+    ],
+    "why": "cursuri — средний род, мн. ч."
+   },
+   {
+    "q": "Sunt ___ colegi aici. (несколько)",
+    "a": "câțiva",
+    "opts": [
+     "câțiva",
+     "câteva"
+    ]
+   },
+   {
+    "q": "Am ___ lucruri în geantă. (несколько)",
+    "a": "câteva",
+    "opts": [
+     "câțiva",
+     "câteva"
+    ],
+    "why": "lucruri — средний род, мн. ч."
+   },
+   {
+    "q": "___ fete sunt în clasă.",
+    "a": "Câteva",
+    "opts": [
+     "Câțiva",
+     "Câteva"
+    ]
+   },
+   {
+    "q": "___ băieți sunt la universitate.",
+    "a": "Câțiva",
+    "opts": [
+     "Câțiva",
+     "Câteva"
+    ]
+   },
+   {
+    "q": "___ student are un manual de limba română.",
+    "a": "Fiecare",
+    "opts": [
+     "Fiecare",
+     "Mulți",
+     "Câțiva"
+    ],
+    "why": "student — ед. ч.: **fiecare**"
+   },
+   {
+    "q": "Avem cursuri în ___ zi.",
+    "a": "fiecare",
+    "opts": [
+     "fiecare",
+     "multe",
+     "câteva"
+    ]
+   },
+   {
+    "q": "— Cine are ore sâmbătă? — ___.",
+    "a": "Nimeni",
+    "opts": [
+     "Nimeni",
+     "Nimic"
+    ],
+    "why": "о людях — **nimeni**"
+   },
+   {
+    "q": "Nu am ___ în frigider.",
+    "a": "nimic",
+    "opts": [
+     "nimeni",
+     "nimic"
+    ],
+    "why": "о вещах — **nimic**"
+   },
+   {
+    "q": "Nu este ___ în clasă.",
+    "a": "nimeni",
+    "opts": [
+     "nimeni",
+     "nimic"
+    ]
+   },
+   {
+    "q": "— Ce este în sertar? — ___.",
+    "a": "Nimic",
+    "opts": [
+     "Nimeni",
+     "Nimic"
+    ]
+   },
+   {
+    "q": "___ băieții sunt mari.",
+    "a": "Amândoi",
+    "opts": [
+     "Amândoi",
+     "Amândouă"
+    ]
+   },
+   {
+    "q": "___ fetele sunt din Craiova.",
+    "a": "Amândouă",
+    "opts": [
+     "Amândoi",
+     "Amândouă"
+    ]
+   },
+   {
+    "q": "Iau ___ caietele.",
+    "a": "amândouă",
+    "opts": [
+     "amândoi",
+     "amândouă"
+    ],
+    "why": "caiete — средний род, во мн. ч. как женский"
+   },
+   {
+    "q": "___ doctorii sunt în cabinet.",
+    "a": "Amândoi",
+    "opts": [
+     "Amândoi",
+     "Amândouă"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "adjectiv",
+  "n": 18,
+  "level": "A1–A2",
+  "title": "Прилагательное: un profesor bun, o profesoară bună",
+  "summary": "Прилагательное согласуется с существительным: 4, 3, 2 или 1 форма.",
+  "task": "Поставь прилагательное в нужную форму",
+  "body": [
+   {
+    "p": "Учебник, стр. 76–79. Прилагательное обычно стоит **после** существительного и меняется по роду и числу: El este un profesor **bun**. Ea este o profesoară **bună**. Ei sunt niște elevi **buni**. Ele sunt niște dansatoare **bune**."
+   },
+   {
+    "note": "Средний род: в единственном числе — как мужской (un măr **roșu**), во множественном — как женский (trei mere **roșii**, caiete **albastre**)."
+   },
+   {
+    "h": "Четыре формы"
+   },
+   {
+    "table": {
+     "head": [
+      "м./ср. ед.",
+      "ж. ед.",
+      "м. мн.",
+      "ж./ср. мн."
+     ],
+     "rows": [
+      [
+       "bun",
+       "bună",
+       "buni",
+       "bune"
+      ],
+      [
+       "frumos",
+       "frumoasă",
+       "frumoși",
+       "frumoase"
+      ],
+      [
+       "înalt",
+       "înaltă",
+       "înalți",
+       "înalte"
+      ],
+      [
+       "albastru",
+       "albastră",
+       "albaștri",
+       "albastre"
+      ],
+      [
+       "negru",
+       "neagră",
+       "negri",
+       "negre"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "Чередования: **e → ea** (deștept → deșteaptă, negru → neagră), **o → oa** (frumos → frumoasă, ușor → ușoară), **s → ș** (frumos → frumoși), **t → ț** (înalt → înalți), **st → șt** (trist → triști, albastru → albaștri), **d → z** (blond → blonzi)."
+   },
+   {
+    "h": "Три формы — во мн. ч. одна форма на -i"
+   },
+   {
+    "table": {
+     "head": [
+      "м./ср. ед.",
+      "ж. ед.",
+      "мн. ч. (все роды)"
+     ],
+     "rows": [
+      [
+       "mic",
+       "mică",
+       "mici"
+      ],
+      [
+       "larg",
+       "largă",
+       "largi"
+      ],
+      [
+       "românesc",
+       "românească",
+       "românești"
+      ],
+      [
+       "roșu",
+       "roșie",
+       "roșii"
+      ],
+      [
+       "nou",
+       "nouă",
+       "noi"
+      ]
+     ]
+    }
+   },
+   {
+    "h": "Две формы"
+   },
+   {
+    "table": {
+     "head": [
+      "ед. ч. (все роды)",
+      "мн. ч. (все роды)"
+     ],
+     "rows": [
+      [
+       "mare",
+       "mari"
+      ],
+      [
+       "verde",
+       "verzi"
+      ],
+      [
+       "dulce",
+       "dulci"
+      ],
+      [
+       "rece",
+       "reci"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "**vechi** — особый случай: vechi (м. ед.), **veche** (ж. ед.), vechi (мн. ч.)."
+   },
+   {
+    "h": "Одна форма — не меняется"
+   },
+   {
+    "p": "В основном цвета-заимствования: **gri, maro, mov, roz, bleu, kaki, crem**: un perete **mov**, o carte **mov**, două fotolii **mov**."
+   },
+   {
+    "h": "Противоположности"
+   },
+   {
+    "list": [
+     "mare ≠ mic, înalt ≠ scund, gras ≠ slab",
+     "nou ≠ vechi, ieftin ≠ scump, curat ≠ murdar",
+     "ușor ≠ greu, cald ≠ rece, dulce ≠ amar",
+     "frumos ≠ urât, fericit ≠ trist"
+    ]
+   }
+  ],
+  "exercises": [
+   {
+    "q": "o fată ___ (frumos)",
+    "a": "frumoasă",
+    "why": "ж. ед.: o → **oa** + ă"
+   },
+   {
+    "q": "un băiat ___ (înalt)",
+    "a": "înalt",
+    "why": "м. ед. — исходная форма"
+   },
+   {
+    "q": "niște elevi ___ (bun)",
+    "a": "buni",
+    "why": "м. мн.: + i"
+   },
+   {
+    "q": "niște dansatoare ___ (bun)",
+    "a": "bune",
+    "why": "ж. мн.: + e"
+   },
+   {
+    "q": "o carte ___ (interesant)",
+    "a": "interesantă"
+   },
+   {
+    "q": "niște cărți ___ (interesant)",
+    "a": "interesante"
+   },
+   {
+    "q": "doi munți ___ (înalt)",
+    "a": "înalți",
+    "why": "t → **ț**"
+   },
+   {
+    "q": "o cafea ___ (negru)",
+    "a": "neagră",
+    "why": "e → **ea**"
+   },
+   {
+    "q": "niște pixuri ___ (albastru)",
+    "a": "albastre",
+    "why": "средний род во мн. ч. — как женский"
+   },
+   {
+    "q": "doi frați ___ (blond)",
+    "a": "blonzi",
+    "why": "d → **z**"
+   },
+   {
+    "q": "o lecție ___ (ușor)",
+    "a": "ușoară",
+    "why": "o → **oa**"
+   },
+   {
+    "q": "niște studenți ___ (atent)",
+    "a": "atenți",
+    "why": "t → **ț**"
+   },
+   {
+    "q": "o cameră ___ (verde)",
+    "a": "verde",
+    "why": "две формы: в ед. ч. не меняется"
+   },
+   {
+    "q": "doi pereți ___ (verde)",
+    "a": "verzi",
+    "why": "мн. ч.: d → **z** + i"
+   },
+   {
+    "q": "un măr ___ (roșu)",
+    "a": "roșu"
+   },
+   {
+    "q": "o carte ___ (roșu)",
+    "a": "roșie"
+   },
+   {
+    "q": "trei mere ___ (roșu)",
+    "a": "roșii"
+   },
+   {
+    "q": "o clădire ___ (vechi)",
+    "a": "veche",
+    "why": "ж. ед. — **veche**"
+   },
+   {
+    "q": "o rochie ___ (mov)",
+    "a": "mov",
+    "why": "не меняется"
+   },
+   {
+    "q": "două fotolii ___ (maro)",
+    "a": "maro",
+    "why": "не меняется"
+   },
+   {
+    "q": "o casă ___ (mare)",
+    "a": "mare"
+   },
+   {
+    "q": "două case ___ (mare)",
+    "a": "mari"
+   },
+   {
+    "q": "un apartament ___ (mic)",
+    "a": "mic"
+   },
+   {
+    "q": "două camere ___ (mic)",
+    "a": "mici"
+   },
+   {
+    "q": "niște fete ___ (trist)",
+    "a": "triste"
+   },
+   {
+    "q": "doi băieți ___ (trist)",
+    "a": "triști",
+    "why": "st → **șt**"
+   },
+   {
+    "q": "o femeie ___ (fericit)",
+    "a": "fericită"
+   },
+   {
+    "q": "Noi suntem ___ (obosit), muncim mult.",
+    "a": "obosiți",
+    "why": "noi — м. мн. (или смешанная группа)",
+    "alt": [
+     "obosite"
+    ]
+   },
+   {
+    "q": "Cafeaua fără zahăr este ___.",
+    "a": "amară",
+    "opts": [
+     "amar",
+     "amară",
+     "amari"
+    ],
+    "why": "cafea — женский род",
+    "task": "Выбери форму"
+   },
+   {
+    "q": "După ploaie, pantofii sunt ___.",
+    "a": "murdari",
+    "opts": [
+     "murdar",
+     "murdară",
+     "murdari"
+    ],
+    "why": "pantofi — м. р., мн. ч.",
+    "task": "Выбери форму"
+   }
+  ]
  }
 ]

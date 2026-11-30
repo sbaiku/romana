@@ -1793,5 +1793,844 @@
   ],
   "summary": "Распорядок дня: время, глаголы в настоящем времени",
   "title": "O zi obișnuită"
+ },
+ {
+  "id": "prima-zi",
+  "n": 7,
+  "level": "A1",
+  "title": "Prima zi la facultate",
+  "summary": "По мотивам диалога учебника, стр. 30: знакомство, откуда ты, где секретариат",
+  "paragraphs": [
+   [
+    {
+     "ro": "Este luni dimineața și este prima zi de curs la Universitatea din Craiova.",
+     "ru": "Утро понедельника — первый день занятий в Университете Крайовы."
+    },
+    {
+     "ro": "Studenții străini sunt în sala de curs și așteaptă profesoara.",
+     "ru": "Иностранные студенты в аудитории и ждут преподавательницу."
+    },
+    {
+     "ro": "Doamna profesoară intră și spune: „Bună dimineața! Eu sunt Anca Popescu și sunt profesoară de limba română.”",
+     "ru": "Преподавательница входит и говорит: «Доброе утро! Я Анка Попеску, преподаватель румынского языка.»"
+    },
+    {
+     "ro": "Apoi întreabă: „Cine sunteți voi și de unde sunteți?”",
+     "ru": "Потом спрашивает: «Кто вы и откуда?»"
+    }
+   ],
+   [
+    {
+     "ro": "O studentă răspunde: „Eu sunt Amina, iar el este Karim. Suntem din Maroc, din Fès.”",
+     "ru": "Одна студентка отвечает: «Я Амина, а это Карим. Мы из Марокко, из Феса.»"
+    },
+    {
+     "ro": "Kristina este din Bulgaria, iar colega ei, Isidora, este din Spania, din Madrid.",
+     "ru": "Кристина из Болгарии, а её однокурсница Исидора — из Испании, из Мадрида."
+    },
+    {
+     "ro": "Mai este un student din Maroc, Omar, dar el nu este din Fès, este din Rabat.",
+     "ru": "Есть ещё один студент из Марокко, Омар, но он не из Феса, а из Рабата."
+    },
+    {
+     "ro": "Profesoara este din Craiova.",
+     "ru": "Преподавательница из Крайовы."
+    },
+    {
+     "ro": "Ea zâmbește și spune: „Bine ați venit la facultate!”",
+     "ru": "Она улыбается и говорит: «Добро пожаловать на факультет!»"
+    },
+    {
+     "ro": "Studenții răspund: „Bine v-am găsit!”",
+     "ru": "Студенты отвечают: «Рады вас видеть!»"
+    }
+   ],
+   [
+    {
+     "ro": "În pauză, Omar vorbește cu o colegă nouă.",
+     "ru": "На перемене Омар разговаривает с новой однокурсницей."
+    },
+    {
+     "ro": "„Salut! Eu sunt Omar. Tu cine ești?”",
+     "ru": "«Привет! Я Омар. А ты кто?»"
+    },
+    {
+     "ro": "„Bună! Eu sunt Mia. Îmi pare bine!”",
+     "ru": "«Привет! Я Мия. Рада познакомиться!»"
+    },
+    {
+     "ro": "„Încântat de cunoștință! Unde este secretariatul?”",
+     "ru": "«Очень приятно! Где секретариат?»"
+    },
+    {
+     "ro": "„Secretariatul este lângă sala de curs, la etajul unu.”",
+     "ru": "«Секретариат рядом с аудиторией, на первом этаже.»"
+    },
+    {
+     "ro": "„Mulțumesc!” „Cu plăcere!”",
+     "ru": "«Спасибо!» «Пожалуйста!»"
+    }
+   ],
+   [
+    {
+     "ro": "La secretariat, Omar are nevoie de un formular.",
+     "ru": "В секретариате Омару нужен бланк."
+    },
+    {
+     "ro": "Secretara îi dă un formular și un pix.",
+     "ru": "Секретарь даёт ему бланк и ручку."
+    },
+    {
+     "ro": "Omar scrie numele, prenumele, naționalitatea, adresa și numărul de telefon.",
+     "ru": "Омар пишет фамилию, имя, национальность, адрес и номер телефона."
+    },
+    {
+     "ro": "El are douăzeci și doi de ani.",
+     "ru": "Ему двадцать два года."
+    },
+    {
+     "ro": "Apoi se întoarce în sală, pentru că la ora zece începe cursul de limba română.",
+     "ru": "Потом он возвращается в аудиторию, потому что в десять начинается занятие по румынскому."
+    },
+    {
+     "ro": "Este o zi bună și Omar este foarte mulțumit.",
+     "ru": "Хороший день, и Омар очень доволен."
+    },
+    {
+     "ro": "Seara, Omar spune: „Pa, Mia! Pe mâine!”, iar Mia răspunde: „La fel! Pa!”",
+     "ru": "Вечером Омар говорит: «Пока, Мия! До завтра!», а Мия отвечает: «И тебе! Пока!»"
+    }
+   ]
+  ],
+  "glossary": [
+   {
+    "ro": "prima zi",
+    "ru": "первый день"
+   },
+   {
+    "ro": "a aștepta (așteaptă)",
+    "ru": "ждать (ждёт)"
+   },
+   {
+    "ro": "a intra (intră)",
+    "ru": "входить (входит)"
+   },
+   {
+    "ro": "a întreba (întreabă)",
+    "ru": "спрашивать (спрашивает)"
+   },
+   {
+    "ro": "a răspunde (răspunde, răspund)",
+    "ru": "отвечать"
+   },
+   {
+    "ro": "a zâmbi (zâmbește)",
+    "ru": "улыбаться (улыбается)"
+   },
+   {
+    "ro": "Bine v-am găsit!",
+    "ru": "рады вас видеть (ответ на «Bine ați venit!»)"
+   },
+   {
+    "ro": "pauză",
+    "ru": "перемена, перерыв"
+   },
+   {
+    "ro": "formular",
+    "ru": "бланк, анкета"
+   },
+   {
+    "ro": "secretară",
+    "ru": "секретарь (ж.)"
+   },
+   {
+    "ro": "îi dă",
+    "ru": "даёт ему"
+   },
+   {
+    "ro": "a se întoarce (se întoarce)",
+    "ru": "возвращаться (возвращается)"
+   },
+   {
+    "ro": "a începe (începe)",
+    "ru": "начинаться (начинается)"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ce zi este?",
+    "a": "Luni",
+    "opts": [
+     "Luni",
+     "Marți",
+     "Vineri"
+    ],
+    "ru": "Какой сегодня день?"
+   },
+   {
+    "q": "Cine este Anca Popescu?",
+    "a": "Profesoară de limba română",
+    "opts": [
+     "Profesoară de limba română",
+     "Studentă din Spania",
+     "Secretară"
+    ],
+    "ru": "Кто такая Анка Попеску?"
+   },
+   {
+    "q": "De unde sunt Amina și Karim?",
+    "a": "Din Maroc",
+    "opts": [
+     "Din Maroc",
+     "Din Spania",
+     "Din Bulgaria"
+    ],
+    "ru": "Откуда Амина и Карим?"
+   },
+   {
+    "q": "De unde este Isidora?",
+    "a": "Din Spania",
+    "opts": [
+     "Din Spania",
+     "Din Maroc",
+     "Din România"
+    ],
+    "ru": "Откуда Исидора?"
+   },
+   {
+    "q": "Ce răspund studenții la „Bine ați venit!”?",
+    "a": "Bine v-am găsit!",
+    "opts": [
+     "Bine v-am găsit!",
+     "Cu plăcere!",
+     "Pe mâine!"
+    ],
+    "ru": "Что отвечают студенты на «Добро пожаловать»?"
+   },
+   {
+    "q": "Unde este secretariatul?",
+    "a": "Lângă sala de curs",
+    "opts": [
+     "Lângă sala de curs",
+     "În bibliotecă",
+     "La etajul trei"
+    ],
+    "ru": "Где секретариат?"
+   },
+   {
+    "q": "De ce are nevoie Omar la secretariat?",
+    "a": "De un formular",
+    "opts": [
+     "De un formular",
+     "De un dicționar",
+     "De o cafea"
+    ],
+    "ru": "Что нужно Омару в секретариате?"
+   },
+   {
+    "q": "Câți ani are Omar?",
+    "a": "Douăzeci și doi",
+    "opts": [
+     "Douăzeci și doi",
+     "Douăzeci",
+     "Doisprezece"
+    ],
+    "ru": "Сколько лет Омару?"
+   },
+   {
+    "q": "La ce oră începe cursul de limba română?",
+    "a": "La ora zece",
+    "opts": [
+     "La ora zece",
+     "La ora opt",
+     "La ora douăsprezece"
+    ],
+    "ru": "Во сколько начинается занятие по румынскому?"
+   },
+   {
+    "q": "Cum este Omar la sfârșitul zilei?",
+    "a": "Mulțumit",
+    "opts": [
+     "Mulțumit",
+     "Trist",
+     "Supărat"
+    ],
+    "ru": "Какой Омар в конце дня?"
+   }
+  ]
+ },
+ {
+  "id": "saptamana",
+  "n": 8,
+  "level": "A1",
+  "title": "Săptămâna mea",
+  "summary": "Дни недели, часы, еда и погода — по темам учебника, стр. 40–42",
+  "paragraphs": [
+   [
+    {
+     "ro": "Mă numesc Elena și sunt studentă la Facultatea de Litere.",
+     "ru": "Меня зовут Елена, я студентка филологического факультета."
+    },
+    {
+     "ro": "Am cursuri de luni până vineri, de la ora nouă până la ora două.",
+     "ru": "У меня занятия с понедельника по пятницу, с девяти до двух."
+    },
+    {
+     "ro": "Luni și miercuri am curs de limba română, iar marți și joi am curs de literatură.",
+     "ru": "В понедельник и среду у меня румынский язык, а во вторник и четверг — литература."
+    },
+    {
+     "ro": "Vinerea am doar două ore, așa că după-amiaza sunt liberă.",
+     "ru": "По пятницам у меня только две пары, поэтому после обеда я свободна."
+    }
+   ],
+   [
+    {
+     "ro": "Dimineața mă trezesc la ora șapte și un sfert.",
+     "ru": "Утром я просыпаюсь в четверть восьмого."
+    },
+    {
+     "ro": "La ora opt iau micul dejun: o cafea, pâine și brânză.",
+     "ru": "В восемь я завтракаю: кофе, хлеб и сыр."
+    },
+    {
+     "ro": "Masa de prânz este la ora unu și jumătate, la cantina facultății.",
+     "ru": "Обед в половине второго, в столовой факультета."
+    },
+    {
+     "ro": "Seara, la ora șapte, iau cina acasă cu colega mea de apartament.",
+     "ru": "Вечером, в семь, я ужинаю дома с соседкой по квартире."
+    },
+    {
+     "ro": "Merg la culcare la ora unsprezece fără un sfert.",
+     "ru": "Я ложусь спать без четверти одиннадцать."
+    }
+   ],
+   [
+    {
+     "ro": "Sâmbăta și duminica nu am cursuri.",
+     "ru": "По субботам и воскресеньям у меня нет занятий."
+    },
+    {
+     "ro": "Sâmbătă dimineața fac curățenie și merg la piață.",
+     "ru": "В субботу утром я убираюсь и хожу на рынок."
+    },
+    {
+     "ro": "Duminică merg la teatru sau la muzeu cu prietenii.",
+     "ru": "В воскресенье я хожу в театр или в музей с друзьями."
+    }
+   ],
+   [
+    {
+     "ro": "Acum este noiembrie și este toamnă.",
+     "ru": "Сейчас ноябрь, осень."
+    },
+    {
+     "ro": "Vremea nu este frumoasă: e frig, bate vântul și plouă des.",
+     "ru": "Погода некрасивая: холодно, дует ветер и часто идёт дождь."
+    },
+    {
+     "ro": "Dimineața este ceață și nu vedem bine strada.",
+     "ru": "По утрам туман, и улицу плохо видно."
+    },
+    {
+     "ro": "Eu iubesc primăvara, mai ales luna mai, când e cald și soare.",
+     "ru": "Я люблю весну, особенно май, когда тепло и солнечно."
+    },
+    {
+     "ro": "Vara, în iulie și august, este foarte cald în Craiova.",
+     "ru": "Летом, в июле и августе, в Крайове очень жарко."
+    },
+    {
+     "ro": "Iarna, în decembrie și ianuarie, ninge și copiii se joacă în parc.",
+     "ru": "Зимой, в декабре и январе, идёт снег, и дети играют в парке."
+    }
+   ],
+   [
+    {
+     "ro": "Azi este marți, 14 noiembrie.",
+     "ru": "Сегодня вторник, 14 ноября."
+    },
+    {
+     "ro": "Ieri a fost luni, iar mâine este miercuri.",
+     "ru": "Вчера был понедельник, а завтра среда."
+    },
+    {
+     "ro": "Mâine am un examen important de la ora zece până la ora douăsprezece.",
+     "ru": "Завтра у меня важный экзамен с десяти до двенадцати."
+    },
+    {
+     "ro": "Sunt puțin îngrijorată, dar sunt și optimistă.",
+     "ru": "Я немного волнуюсь, но настроена оптимистично."
+    },
+    {
+     "ro": "În seara asta am timp să învăț.",
+     "ru": "Сегодня вечером у меня есть время поучиться."
+    }
+   ]
+  ],
+  "glossary": [
+   {
+    "ro": "Facultatea de Litere",
+    "ru": "филологический факультет"
+   },
+   {
+    "ro": "vinerea",
+    "ru": "по пятницам"
+   },
+   {
+    "ro": "după-amiaza",
+    "ru": "после обеда, днём"
+   },
+   {
+    "ro": "a se trezi (mă trezesc)",
+    "ru": "просыпаться (я просыпаюсь)"
+   },
+   {
+    "ro": "brânză",
+    "ru": "сыр, брынза"
+   },
+   {
+    "ro": "cantină",
+    "ru": "столовая"
+   },
+   {
+    "ro": "colegă de apartament",
+    "ru": "соседка по квартире"
+   },
+   {
+    "ro": "a merge la culcare",
+    "ru": "ложиться спать"
+   },
+   {
+    "ro": "a face curățenie",
+    "ru": "убираться"
+   },
+   {
+    "ro": "piață",
+    "ru": "рынок"
+   },
+   {
+    "ro": "des",
+    "ru": "часто"
+   },
+   {
+    "ro": "mai ales",
+    "ru": "особенно"
+   },
+   {
+    "ro": "a se juca (se joacă)",
+    "ru": "играть (играют)"
+   },
+   {
+    "ro": "examen",
+    "ru": "экзамен"
+   },
+   {
+    "ro": "îngrijorat, îngrijorată",
+    "ru": "обеспокоенный, обеспокоенная"
+   },
+   {
+    "ro": "a învăța (să învăț)",
+    "ru": "учиться, учить"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Unde studiază Elena?",
+    "a": "La Facultatea de Litere",
+    "opts": [
+     "La Facultatea de Litere",
+     "La Facultatea de Drept",
+     "La Facultatea de Medicină"
+    ],
+    "ru": "Где учится Елена?"
+   },
+   {
+    "q": "În ce zile are Elena cursuri?",
+    "a": "De luni până vineri",
+    "opts": [
+     "De luni până vineri",
+     "Sâmbăta și duminica",
+     "Numai luni și miercuri"
+    ],
+    "ru": "В какие дни у Елены занятия?"
+   },
+   {
+    "q": "Când are curs de limba română?",
+    "a": "Luni și miercuri",
+    "opts": [
+     "Luni și miercuri",
+     "Marți și joi",
+     "Vinerea"
+    ],
+    "ru": "Когда у неё румынский язык?"
+   },
+   {
+    "q": "La ce oră se trezește Elena?",
+    "a": "La șapte și un sfert",
+    "opts": [
+     "La șapte și un sfert",
+     "La opt fix",
+     "La șapte fără un sfert"
+    ],
+    "ru": "Во сколько Елена просыпается?"
+   },
+   {
+    "q": "Unde ia Elena masa de prânz?",
+    "a": "La cantina facultății",
+    "opts": [
+     "La cantina facultății",
+     "Acasă",
+     "La restaurant"
+    ],
+    "ru": "Где Елена обедает?"
+   },
+   {
+    "q": "Ce face Elena sâmbătă dimineața?",
+    "a": "Face curățenie și merge la piață",
+    "opts": [
+     "Face curățenie și merge la piață",
+     "Merge la teatru",
+     "Are cursuri"
+    ],
+    "ru": "Что Елена делает в субботу утром?"
+   },
+   {
+    "q": "Ce anotimp este acum?",
+    "a": "Toamnă",
+    "opts": [
+     "Toamnă",
+     "Iarnă",
+     "Primăvară"
+    ],
+    "ru": "Какое сейчас время года?"
+   },
+   {
+    "q": "Ce lună iubește Elena?",
+    "a": "Mai",
+    "opts": [
+     "Mai",
+     "Noiembrie",
+     "Iulie"
+    ],
+    "ru": "Какой месяц любит Елена?"
+   },
+   {
+    "q": "Ce zi a fost ieri?",
+    "a": "Luni",
+    "opts": [
+     "Luni",
+     "Marți",
+     "Miercuri"
+    ],
+    "ru": "Какой день был вчера?"
+   },
+   {
+    "q": "Când are Elena examenul?",
+    "a": "Mâine, de la zece până la douăsprezece",
+    "opts": [
+     "Mâine, de la zece până la douăsprezece",
+     "Azi, la ora două",
+     "Vineri dimineața"
+    ],
+    "ru": "Когда у Елены экзамен?"
+   }
+  ]
+ },
+ {
+  "id": "prietenii",
+  "n": 9,
+  "level": "A1–A2",
+  "title": "Prietenii mei",
+  "summary": "Внешность и характер: прилагательные и части тела — по темам учебника, стр. 76–90",
+  "paragraphs": [
+   [
+    {
+     "ro": "Am trei prieteni buni la Craiova: Dana, Andrei și Ștefan.",
+     "ru": "У меня трое хороших друзей в Крайове: Дана, Андрей и Штефан."
+    },
+    {
+     "ro": "Ei sunt foarte diferiți, dar toți sunt simpatici.",
+     "ru": "Они очень разные, но все симпатичные."
+    }
+   ],
+   [
+    {
+     "ro": "Dana este blondă și are ochii albaștri.",
+     "ru": "Дана — блондинка с голубыми глазами."
+    },
+    {
+     "ro": "Ea are părul lung și drept.",
+     "ru": "У неё длинные прямые волосы."
+    },
+    {
+     "ro": "Este scundă și slabă, dar este foarte sportivă.",
+     "ru": "Она невысокая и худая, но очень спортивная."
+    },
+    {
+     "ro": "Dana este studentă la medicină și este mereu ocupată.",
+     "ru": "Дана учится на медицинском и всегда занята."
+    },
+    {
+     "ro": "Este o fată deșteaptă, atentă și foarte politicoasă.",
+     "ru": "Она умная, внимательная и очень вежливая девушка."
+    }
+   ],
+   [
+    {
+     "ro": "Andrei este brunet, are ochii căprui și are barbă.",
+     "ru": "Андрей — брюнет с карими глазами и бородой."
+    },
+    {
+     "ro": "El este înalt și are optzeci de kilograme.",
+     "ru": "Он высокий и весит восемьдесят килограммов."
+    },
+    {
+     "ro": "Andrei este inginer și lucrează într-o firmă mare.",
+     "ru": "Андрей инженер и работает в большой фирме."
+    },
+    {
+     "ro": "Este un om calm și răbdător, dar uneori este obosit, pentru că lucrează mult.",
+     "ru": "Он спокойный и терпеливый человек, но иногда устаёт, потому что много работает."
+    }
+   ],
+   [
+    {
+     "ro": "Ștefan are părul grizonat și ochii negri.",
+     "ru": "У Штефана седеющие волосы и чёрные глаза."
+    },
+    {
+     "ro": "El poartă ochelari și are mereu o cravată elegantă.",
+     "ru": "Он носит очки и всегда в элегантном галстуке."
+    },
+    {
+     "ro": "Ștefan este profesor de matematică la un liceu.",
+     "ru": "Штефан — учитель математики в лицее."
+    },
+    {
+     "ro": "Este un om vesel și optimist, iar elevii lui sunt mulțumiți.",
+     "ru": "Он весёлый оптимист, и его ученики довольны."
+    }
+   ],
+   [
+    {
+     "ro": "Sâmbăta mergem împreună în parc sau la o cafenea.",
+     "ru": "По субботам мы вместе ходим в парк или в кафе."
+    },
+    {
+     "ro": "Dana bea un ceai verde, Andrei bea o cafea neagră și amară, iar Ștefan comandă o prăjitură dulce.",
+     "ru": "Дана пьёт зелёный чай, Андрей — чёрный горький кофе, а Штефан заказывает сладкое пирожное."
+    },
+    {
+     "ro": "Vorbim mult și râdem mult.",
+     "ru": "Мы много разговариваем и много смеёмся."
+    },
+    {
+     "ro": "Când sunt tristă sau supărată, prietenii mei sunt mereu lângă mine.",
+     "ru": "Когда мне грустно или я расстроена, мои друзья всегда рядом."
+    },
+    {
+     "ro": "Cu ei sunt fericită.",
+     "ru": "С ними я счастлива."
+    },
+    {
+     "ro": "Un proverb românesc spune: „Prietenul adevărat este o avere neprețuită.”",
+     "ru": "Румынская пословица говорит: «Настоящий друг — бесценное богатство.»"
+    }
+   ]
+  ],
+  "glossary": [
+   {
+    "ro": "diferit",
+    "ru": "разный"
+   },
+   {
+    "ro": "simpatic",
+    "ru": "симпатичный, приятный"
+   },
+   {
+    "ro": "drept",
+    "ru": "прямой"
+   },
+   {
+    "ro": "sportiv, sportivă",
+    "ru": "спортивный, спортивная"
+   },
+   {
+    "ro": "mereu",
+    "ru": "всегда"
+   },
+   {
+    "ro": "deștept, deșteaptă",
+    "ru": "умный, умная"
+   },
+   {
+    "ro": "politicos, politicoasă",
+    "ru": "вежливый, вежливая"
+   },
+   {
+    "ro": "căprui",
+    "ru": "карие (о глазах)"
+   },
+   {
+    "ro": "inginer",
+    "ru": "инженер"
+   },
+   {
+    "ro": "firmă",
+    "ru": "фирма, компания"
+   },
+   {
+    "ro": "răbdător",
+    "ru": "терпеливый"
+   },
+   {
+    "ro": "uneori",
+    "ru": "иногда"
+   },
+   {
+    "ro": "grizonat",
+    "ru": "седеющий (о волосах)"
+   },
+   {
+    "ro": "a purta (poartă)",
+    "ru": "носить (носит)"
+   },
+   {
+    "ro": "liceu",
+    "ru": "лицей, старшая школа"
+   },
+   {
+    "ro": "vesel",
+    "ru": "весёлый"
+   },
+   {
+    "ro": "cafenea",
+    "ru": "кафе, кофейня"
+   },
+   {
+    "ro": "a comanda (comandă)",
+    "ru": "заказывать (заказывает)"
+   },
+   {
+    "ro": "prăjitură",
+    "ru": "пирожное"
+   },
+   {
+    "ro": "a râde (râdem)",
+    "ru": "смеяться (смеёмся)"
+   },
+   {
+    "ro": "avere",
+    "ru": "богатство"
+   },
+   {
+    "ro": "neprețuit, neprețuită",
+    "ru": "бесценный, бесценная"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Câți prieteni buni are autoarea?",
+    "a": "Trei",
+    "opts": [
+     "Trei",
+     "Doi",
+     "Patru"
+    ],
+    "ru": "Сколько хороших друзей у автора?"
+   },
+   {
+    "q": "Cum este părul Danei?",
+    "a": "Lung și drept",
+    "opts": [
+     "Lung și drept",
+     "Scurt și ondulat",
+     "Grizonat"
+    ],
+    "ru": "Какие волосы у Даны?"
+   },
+   {
+    "q": "Ce culoare au ochii Danei?",
+    "a": "Albaștri",
+    "opts": [
+     "Albaștri",
+     "Negri",
+     "Căprui"
+    ],
+    "ru": "Какого цвета глаза у Даны?"
+   },
+   {
+    "q": "Ce studiază Dana?",
+    "a": "Medicină",
+    "opts": [
+     "Medicină",
+     "Matematică",
+     "Litere"
+    ],
+    "ru": "Что изучает Дана?"
+   },
+   {
+    "q": "Cum este Andrei?",
+    "a": "Înalt și brunet",
+    "opts": [
+     "Înalt și brunet",
+     "Scund și blond",
+     "Slab și roșcat"
+    ],
+    "ru": "Какой Андрей?"
+   },
+   {
+    "q": "De ce este Andrei uneori obosit?",
+    "a": "Pentru că lucrează mult",
+    "opts": [
+     "Pentru că lucrează mult",
+     "Pentru că este bolnav",
+     "Pentru că învață noaptea"
+    ],
+    "ru": "Почему Андрей иногда устаёт?"
+   },
+   {
+    "q": "Ce profesie are Ștefan?",
+    "a": "Profesor de matematică",
+    "opts": [
+     "Profesor de matematică",
+     "Inginer",
+     "Medic"
+    ],
+    "ru": "Кем работает Штефан?"
+   },
+   {
+    "q": "Ce poartă Ștefan?",
+    "a": "Ochelari și cravată",
+    "opts": [
+     "Ochelari și cravată",
+     "Barbă și pălărie",
+     "Fular și căciulă"
+    ],
+    "ru": "Что носит Штефан?"
+   },
+   {
+    "q": "Ce bea Andrei?",
+    "a": "O cafea neagră",
+    "opts": [
+     "O cafea neagră",
+     "Un ceai verde",
+     "Un suc de portocale"
+    ],
+    "ru": "Что пьёт Андрей?"
+   },
+   {
+    "q": "Cum se simte autoarea cu prietenii ei?",
+    "a": "Fericită",
+    "opts": [
+     "Fericită",
+     "Tristă",
+     "Obosită"
+    ],
+    "ru": "Как автор чувствует себя с друзьями?"
+   }
+  ]
  }
 ]

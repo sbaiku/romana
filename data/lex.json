@@ -3110,5 +3110,797 @@
 "țări": {
 "ru": "страны",
 "base": "мн. ч. от țară"
+},
+"adresa": {
+"ru": "адрес",
+"base": "adresă (с артиклем)"
+},
+"adunare": {
+"ru": "сложение",
+"base": ""
+},
+"albastre": {
+"ru": "синие, голубые",
+"base": "albastru (ж./ср. мн.)"
+},
+"albastră": {
+"ru": "синяя, голубая",
+"base": "albastru (ж. ед.)"
+},
+"albaștri": {
+"ru": "синие, голубые",
+"base": "albastru (м. мн.)"
+},
+"amândouă": {
+"ru": "обе",
+"base": "amândoi (ж. р.)"
+},
+"anotimpurile": {
+"ru": "времена года",
+"base": "anotimp (мн. ч. с артиклем)"
+},
+"anotimp": {
+"ru": "время года",
+"base": ""
+},
+"apartamente": {
+"ru": "квартиры",
+"base": "apartament (мн. ч.)"
+},
+"atentă": {
+"ru": "внимательная",
+"base": "atent (ж. р.)"
+},
+"autoarea": {
+"ru": "автор (ж.)",
+"base": "autoare (с артиклем)"
+},
+"așa": {
+"ru": "так",
+"base": "așa că — поэтому"
+},
+"banca": {
+"ru": "парта; скамейка; банк",
+"base": "bancă (с артиклем)"
+},
+"bate": {
+"ru": "дует (о ветре); бьёт",
+"base": "a bate"
+},
+"bea": {
+"ru": "пьёт",
+"base": "a bea"
+},
+"blană": {
+"ru": "мех, шуба",
+"base": ""
+},
+"blănuri": {
+"ru": "меха, шубы",
+"base": "blană (мн. ч.)"
+},
+"bleu": {
+"ru": "голубой",
+"base": "не изменяется"
+},
+"blonzi": {
+"ru": "светловолосые",
+"base": "blond (м. мн.)"
+},
+"bucătării": {
+"ru": "кухни",
+"base": "bucătărie (мн. ч.)"
+},
+"bune": {
+"ru": "хорошие",
+"base": "bun (ж./ср. мн.)"
+},
+"buni": {
+"ru": "хорошие",
+"base": "bun (м. мн.)"
+},
+"băi": {
+"ru": "ванные",
+"base": "baie (мн. ч.)"
+},
+"băieții": {
+"ru": "мальчики (эти)",
+"base": "băiat (мн. ч. с артиклем)"
+},
+"cabinet": {
+"ru": "кабинет (врача)",
+"base": ""
+},
+"caietele": {
+"ru": "тетради (эти)",
+"base": "caiet (мн. ч. с артиклем)"
+},
+"calm": {
+"ru": "спокойный",
+"base": ""
+},
+"canapeaua": {
+"ru": "диван (этот)",
+"base": "canapea (с артиклем)"
+},
+"cantina": {
+"ru": "столовая",
+"base": "cantină (с артиклем)"
+},
+"capete": {
+"ru": "головы",
+"base": "cap (мн. ч.)"
+},
+"chei": {
+"ru": "ключи",
+"base": "cheie (мн. ч.)"
+},
+"cheile": {
+"ru": "ключи (эти)",
+"base": "cheie (мн. ч. с артиклем)"
+},
+"cincisprezece": {
+"ru": "пятнадцать",
+"base": ""
+},
+"cincizeci": {
+"ru": "пятьдесят",
+"base": ""
+},
+"colega": {
+"ru": "однокурсница",
+"base": "colegă (с артиклем)"
+},
+"crem": {
+"ru": "кремовый",
+"base": "не изменяется"
+},
+"culoare": {
+"ru": "цвет",
+"base": ""
+},
+"cumpără": {
+"ru": "покупает",
+"base": "a cumpăra"
+},
+"cutii": {
+"ru": "коробки",
+"base": "cutie (мн. ч.)"
+},
+"câteva": {
+"ru": "несколько (ж./ср. р.)",
+"base": "câțiva"
+},
+"cărțile": {
+"ru": "книги (эти)",
+"base": "carte (мн. ч. с артиклем)"
+},
+"danei": {
+"ru": "Даны (чьи?)",
+"base": "Dana (родительный падеж)"
+},
+"dansatoare": {
+"ru": "танцовщица; танцовщицы",
+"base": ""
+},
+"dejun": {
+"ru": "завтрак",
+"base": "mic dejun"
+},
+"diferiți": {
+"ru": "разные",
+"base": "diferit (м. мн.)"
+},
+"dimineți": {
+"ru": "утра",
+"base": "dimineață (мн. ч.)"
+},
+"diseară": {
+"ru": "сегодня вечером",
+"base": ""
+},
+"doctorii": {
+"ru": "врачи (эти)",
+"base": "doctor (мн. ч. с артиклем)"
+},
+"dulapuri": {
+"ru": "шкафы",
+"base": "dulap (мн. ч.)"
+},
+"dulci": {
+"ru": "сладкие",
+"base": "dulce (мн. ч.)"
+},
+"după-amiază": {
+"ru": "вторая половина дня, после обеда",
+"base": ""
+},
+"dă": {
+"ru": "даёт",
+"base": "a da"
+},
+"egal": {
+"ru": "равно",
+"base": ""
+},
+"elegantă": {
+"ru": "элегантная",
+"base": "elegant (ж. р.)"
+},
+"elevii": {
+"ru": "ученики (эти)",
+"base": "elev (мн. ч. с артиклем)"
+},
+"euro": {
+"ru": "евро",
+"base": ""
+},
+"examenul": {
+"ru": "экзамен (этот)",
+"base": "examen (с артиклем)"
+},
+"exerciții": {
+"ru": "упражнения",
+"base": "exercițiu (мн. ч.)"
+},
+"exercițiu": {
+"ru": "упражнение",
+"base": ""
+},
+"facultății": {
+"ru": "факультета (чьего?)",
+"base": "facultate (родительный падеж)"
+},
+"farmacii": {
+"ru": "аптеки",
+"base": "farmacie (мн. ч.)"
+},
+"femei": {
+"ru": "женщины",
+"base": "femeie (мн. ч.)"
+},
+"fetele": {
+"ru": "девочки, девушки (эти)",
+"base": "fată (мн. ч. с артиклем)"
+},
+"fii": {
+"ru": "сыновья",
+"base": "fiu (мн. ч.)"
+},
+"florile": {
+"ru": "цветы (эти)",
+"base": "floare (мн. ч. с артиклем)"
+},
+"fotolii": {
+"ru": "кресла",
+"base": "fotoliu (мн. ч.)"
+},
+"grupă": {
+"ru": "группа (учебная)",
+"base": ""
+},
+"hainele": {
+"ru": "одежда (эта)",
+"base": "haine (с артиклем)"
+},
+"haine": {
+"ru": "одежда",
+"base": ""
+},
+"ia": {
+"ru": "берёт; ia masa — ест",
+"base": "a lua"
+},
+"iar": {
+"ru": "а; снова",
+"base": ""
+},
+"iubește": {
+"ru": "любит",
+"base": "a iubi"
+},
+"kaki": {
+"ru": "цвета хаки",
+"base": "не изменяется"
+},
+"kilograme": {
+"ru": "килограммы",
+"base": "kilogram (мн. ч.)"
+},
+"laptele": {
+"ru": "молоко",
+"base": "lapte (с артиклем)"
+},
+"larg": {
+"ru": "широкий",
+"base": ""
+},
+"largi": {
+"ru": "широкие",
+"base": "larg (мн. ч.)"
+},
+"largă": {
+"ru": "широкая",
+"base": "larg (ж. р.)"
+},
+"lei": {
+"ru": "леи (деньги); львы",
+"base": "leu (мн. ч.)"
+},
+"licee": {
+"ru": "лицеи",
+"base": "liceu (мн. ч.)"
+},
+"limite": {
+"ru": "границы, пределы",
+"base": "limită (мн. ч.)"
+},
+"literatură": {
+"ru": "литература",
+"base": ""
+},
+"lunea": {
+"ru": "по понедельникам",
+"base": "luni"
+},
+"lunile": {
+"ru": "месяцы (эти)",
+"base": "lună (мн. ч. с артиклем)"
+},
+"marfă": {
+"ru": "товар",
+"base": ""
+},
+"matematică": {
+"ru": "математика",
+"base": ""
+},
+"mașini": {
+"ru": "машины",
+"base": "mașină (мн. ч.)"
+},
+"membri": {
+"ru": "члены",
+"base": "membru (мн. ч.)"
+},
+"membru": {
+"ru": "член (группы)",
+"base": ""
+},
+"metri": {
+"ru": "метры",
+"base": "metru (мн. ч.)"
+},
+"metru": {
+"ru": "метр",
+"base": ""
+},
+"mici": {
+"ru": "маленькие",
+"base": "mic (мн. ч.)"
+},
+"micul": {
+"ru": "маленький (этот)",
+"base": "mic dejun — завтрак"
+},
+"miliard": {
+"ru": "миллиард",
+"base": ""
+},
+"miliarde": {
+"ru": "миллиарды",
+"base": "miliard (мн. ч.)"
+},
+"mingea": {
+"ru": "мяч (этот)",
+"base": "minge (с артиклем)"
+},
+"minus": {
+"ru": "минус",
+"base": ""
+},
+"multă": {
+"ru": "много (ж. р.)",
+"base": "mult"
+},
+"mulțumiți": {
+"ru": "довольные",
+"base": "mulțumit (м. мн.)"
+},
+"muncim": {
+"ru": "работаем",
+"base": "a munci"
+},
+"munți": {
+"ru": "горы",
+"base": "munte (мн. ч.)"
+},
+"mâini": {
+"ru": "руки",
+"base": "mână (мн. ч.)"
+},
+"mărfuri": {
+"ru": "товары",
+"base": "marfă (мн. ч.)"
+},
+"naționalitatea": {
+"ru": "национальность",
+"base": "naționalitate (с артиклем)"
+},
+"negre": {
+"ru": "чёрные",
+"base": "negru (ж./ср. мн.)"
+},
+"negri": {
+"ru": "чёрные",
+"base": "negru (м. мн.)"
+},
+"ninge": {
+"ru": "идёт снег",
+"base": "a ninge"
+},
+"noptiera": {
+"ru": "тумбочка",
+"base": "noptieră (с артиклем)"
+},
+"nopți": {
+"ru": "ночи",
+"base": "noapte (мн. ч.)"
+},
+"nouăsprezece": {
+"ru": "девятнадцать",
+"base": ""
+},
+"nouăzeci": {
+"ru": "девяносто",
+"base": ""
+},
+"numărul": {
+"ru": "номер",
+"base": "număr (с артиклем)"
+},
+"ochii": {
+"ru": "глаза",
+"base": "ochi (мн. ч. с артиклем)"
+},
+"optimist": {
+"ru": "оптимистичный; оптимист",
+"base": ""
+},
+"optimistă": {
+"ru": "оптимистичная",
+"base": "optimist (ж. р.)"
+},
+"optsprezece": {
+"ru": "восемнадцать",
+"base": ""
+},
+"optzeci": {
+"ru": "восемьдесят",
+"base": ""
+},
+"orașul": {
+"ru": "город (этот)",
+"base": "oraș (с артиклем)"
+},
+"paisprezece": {
+"ru": "четырнадцать",
+"base": ""
+},
+"patrusprezece": {
+"ru": "четырнадцать (так не говорят — правильно paisprezece)",
+"base": "paisprezece"
+},
+"pantofii": {
+"ru": "туфли, ботинки (эти)",
+"base": "pantof (мн. ч. с артиклем)"
+},
+"patruzeci": {
+"ru": "сорок",
+"base": ""
+},
+"paturi": {
+"ru": "кровати",
+"base": "pat (мн. ч.)"
+},
+"perdele": {
+"ru": "занавески",
+"base": "perdea (мн. ч.)"
+},
+"pijama": {
+"ru": "пижама",
+"base": ""
+},
+"pijamale": {
+"ru": "пижамы",
+"base": "pijama (мн. ч.)"
+},
+"plouă": {
+"ru": "идёт дождь",
+"base": "a ploua"
+},
+"prietenul": {
+"ru": "друг (этот)",
+"base": "prieten (с артиклем)"
+},
+"primăvara": {
+"ru": "весна; весной",
+"base": "primăvară (с артиклем)"
+},
+"profesie": {
+"ru": "профессия",
+"base": ""
+},
+"programul": {
+"ru": "расписание, программа",
+"base": "program (с артиклем)"
+},
+"proverb": {
+"ru": "пословица",
+"base": ""
+},
+"puține": {
+"ru": "мало (ж./ср. мн.)",
+"base": "puțin"
+},
+"puțini": {
+"ru": "мало (м. мн.)",
+"base": "puțin"
+},
+"puțină": {
+"ru": "мало (ж. ед.)",
+"base": "puțin"
+},
+"pâini": {
+"ru": "буханки хлеба",
+"base": "pâine (мн. ч.)"
+},
+"reci": {
+"ru": "холодные",
+"base": "rece (мн. ч.)"
+},
+"românești": {
+"ru": "румынские",
+"base": "românesc (мн. ч.)"
+},
+"scădere": {
+"ru": "вычитание",
+"base": ""
+},
+"secretara": {
+"ru": "секретарь (ж.)",
+"base": "secretară (с артиклем)"
+},
+"sertar": {
+"ru": "ящик (стола)",
+"base": ""
+},
+"sfârșit": {
+"ru": "конец",
+"base": ""
+},
+"sfârșitul": {
+"ru": "конец",
+"base": "sfârșit (с артиклем)"
+},
+"simte": {
+"ru": "чувствует",
+"base": "a se simți"
+},
+"sofa": {
+"ru": "софа, диван",
+"base": ""
+},
+"sofale": {
+"ru": "софы",
+"base": "sofa (мн. ч.)"
+},
+"studentul": {
+"ru": "студент (этот)",
+"base": "student (с артиклем)"
+},
+"studiază": {
+"ru": "изучает, учится",
+"base": "a studia"
+},
+"sub": {
+"ru": "под",
+"base": ""
+},
+"săptămâna": {
+"ru": "неделя",
+"base": "săptămână (с артиклем)"
+},
+"săptămânii": {
+"ru": "недели (чьей?)",
+"base": "săptămână (родительный падеж)"
+},
+"tabloul": {
+"ru": "картина (эта)",
+"base": "tablou (с артиклем)"
+},
+"taxiuri": {
+"ru": "такси (мн. ч.)",
+"base": "taxi (мн. ч.)"
+},
+"tramvaie": {
+"ru": "трамваи",
+"base": "tramvai (мн. ч.)"
+},
+"treisprezece": {
+"ru": "тринадцать",
+"base": ""
+},
+"triști": {
+"ru": "грустные",
+"base": "trist (м. мн.)"
+},
+"tău": {
+"ru": "твой",
+"base": ""
+},
+"umbrelă": {
+"ru": "зонт",
+"base": ""
+},
+"una": {
+"ru": "одна",
+"base": "unu (ж. р.)"
+},
+"uși": {
+"ru": "двери",
+"base": "ușă (мн. ч.)"
+},
+"ușoară": {
+"ru": "лёгкая",
+"base": "ușor (ж. р.)"
+},
+"vine": {
+"ru": "приходит, идёт",
+"base": "a veni"
+},
+"vântul": {
+"ru": "ветер",
+"base": "vânt (с артиклем)"
+},
+"zeci": {
+"ru": "десятки",
+"base": "-zeci в числах: douăzeci, treizeci"
+},
+"sprezece": {
+"ru": "«-надцать» в числах 11–19",
+"base": "unsprezece, doisprezece…"
+},
+"zero": {
+"ru": "ноль",
+"base": ""
+},
+"zilei": {
+"ru": "дня (чьего?)",
+"base": "zi (родительный падеж)"
+},
+"zilele": {
+"ru": "дни (эти)",
+"base": "zi (мн. ч. с артиклем)"
+},
+"îi": {
+"ru": "ему, ей",
+"base": ""
+},
+"împărțire": {
+"ru": "деление",
+"base": ""
+},
+"împărțit": {
+"ru": "разделённый; împărțit la — делённое на",
+"base": "a împărți"
+},
+"înalte": {
+"ru": "высокие",
+"base": "înalt (ж./ср. мн.)"
+},
+"înaltă": {
+"ru": "высокая",
+"base": "înalt (ж. р.)"
+},
+"înalți": {
+"ru": "высокие",
+"base": "înalt (м. мн.)"
+},
+"încântat": {
+"ru": "очарованный; încântat de cunoștință — очень приятно",
+"base": ""
+},
+"înmulțire": {
+"ru": "умножение",
+"base": ""
+},
+"înmulțit": {
+"ru": "умноженный; înmulțit cu — умноженное на",
+"base": "a înmulți"
+},
+"într-o": {
+"ru": "в (одной)",
+"base": "în + o"
+},
+"între": {
+"ru": "между",
+"base": ""
+},
+"șaisprezece": {
+"ru": "шестнадцать",
+"base": ""
+},
+"șaizeci": {
+"ru": "шестьдесят",
+"base": ""
+},
+"șaptesprezece": {
+"ru": "семнадцать",
+"base": ""
+},
+"șaptezeci": {
+"ru": "семьдесят",
+"base": ""
+},
+"școli": {
+"ru": "школы",
+"base": "școală (мн. ч.)"
+},
+"n-am": {
+"ru": "у меня нет",
+"base": "nu am"
+},
+"n-ai": {
+"ru": "у тебя нет",
+"base": "nu ai"
+},
+"luminoși": {
+"ru": "светлые",
+"base": "luminos (м. мн.)"
+},
+"maroc": {
+"ru": "Марокко",
+"base": ""
+},
+"spania": {
+"ru": "Испания",
+"base": ""
+},
+"madrid": {
+"ru": "Мадрид",
+"base": ""
+},
+"rabat": {
+"ru": "Рабат (город в Марокко)",
+"base": ""
+},
+"timișoara": {
+"ru": "Тимишоара (город)",
+"base": ""
+},
+"amina": {
+"ru": "Амина (имя)",
+"base": ""
+},
+"karim": {
+"ru": "Карим (имя)",
+"base": ""
+},
+"omar": {
+"ru": "Омар (имя)",
+"base": ""
+},
+"kristina": {
+"ru": "Кристина (имя)",
+"base": ""
+},
+"isidora": {
+"ru": "Исидора (имя)",
+"base": ""
+},
+"ștefan": {
+"ru": "Штефан (имя)",
+"base": ""
 }
 }

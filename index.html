@@ -245,8 +245,9 @@ const isLearned = w => modesFor(w).every(m => cnt(w, m.id) >= GOAL);
 const canWrite = w => cnt(w, 'write') >= GOAL;
 const knowsTr = w => modesFor(w).filter(m => m.id !== 'write').every(m => cnt(w, m.id) >= GOAL);
 const anyLearned = w => canWrite(w) || knowsTr(w);
-const lessons = () => [...new Set(S.words.map(w => w.lesson || 'Без урока'))];
-const sorted = ws => ws.slice().sort((a,b) => (a.lesson||'').localeCompare(b.lesson||'', 'ru', {numeric:true}) || (a.n||0)-(b.n||0) || a.ro.localeCompare(b.ro,'ro'));
+const lessonPage = l => +(((l || '').match(/стр\. (\d+)/) || [])[1] || 999);
+const lessons = () => [...new Set(S.words.map(w => w.lesson || 'Без урока'))].sort((a, b) => lessonPage(a) - lessonPage(b));
+const sorted = ws => ws.slice().sort((a,b) => lessonPage(a.lesson) - lessonPage(b.lesson) || (a.lesson||'').localeCompare(b.lesson||'', 'ru') || (a.n||0)-(b.n||0) || a.ro.localeCompare(b.ro,'ro'));
 const inLesson = w => S.lesson === 'all' || (w.lesson || 'Без урока') === S.lesson;
 const answersOf = w => [w.ro, ...(w.alt||[])];
 
