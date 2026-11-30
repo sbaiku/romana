@@ -115,6 +115,12 @@ label.inline{display:flex;align-items:center;gap:8px;color:var(--muted);font-siz
 .word:first-child{border-top:0}
 .word .ro{font-family:var(--display);font-weight:500;font-size:16px;overflow-wrap:anywhere}
 .word .ru{color:var(--muted);font-size:14px}
+.search input{width:100%;box-sizing:border-box;font:inherit;font-size:16px;padding:11px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink)}
+.search input:focus{outline:2px solid var(--accent);outline-offset:1px}
+.tag.hard{background:var(--bad-soft);color:var(--bad);text-transform:none;letter-spacing:0}
+.mode.review{border-color:var(--accent)}
+.row.listen{gap:10px;margin-top:6px}
+.row.listen .btn{display:inline-flex;align-items:center;gap:8px}
 .word .known{grid-column:1/-1;justify-self:start;font-size:13px}
 .word .ex{grid-column:1/-1;font-size:13.5px;color:var(--muted);font-style:italic;overflow-wrap:anywhere}
 .meters{display:grid;grid-template-columns:repeat(4,38px);gap:6px;grid-row:span 2;align-self:center}
@@ -217,6 +223,8 @@ nav button{white-space:nowrap}
 const GOAL = 5;
 const SESSION_SIZE = 10;
 const ICONS = {
+  listen:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1v-6h3zM3 19a2 2 0 0 0 2 2h1v-6H3z"/></svg>',
+  review:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></svg>',
   write:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg>',
   speak:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 10a7 7 0 0 0 14 0"/><path d="M12 17v5"/></svg>',
   choose:'<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="m3 12 1.5 1.5L7 11"/></svg>',
@@ -227,8 +235,11 @@ const ICONS = {
 const MODES = [
   {id:'write',  title:'Написать',        short:'пис', hint:'Видишь перевод — пишешь слово по-румынски.'},
   {id:'choose', title:'Выбрать перевод', short:'выб', hint:'Видишь румынское слово — выбираешь один из 3 переводов.'},
-  {id:'fill',   title:'Вставить слово',  short:'вст', hint:'Предложение с пропуском — выбираешь одно из 3 слов.'}
+  {id:'fill',   title:'Вставить слово',  short:'вст', hint:'Предложение с пропуском — выбираешь одно из 3 слов.'},
+  {id:'listen', title:'На слух',         short:'слух', hint:'Слушаешь слово — пишешь его по-румынски. Тренирует произношение и диакритику.', extra:true}
 ];
+const REVIEW = {id:'review', title:'Повторение'};
+const modeInfo = id => MODES.find(x => x.id === id) || REVIEW;
 
 const S = { phrases:[], phraseProg:{}, ptopic:null, psess:null, pdir:(() => { try { return localStorage.getItem('pdir') || 'ru'; } catch { return 'ru'; } })(), lex:{}, sample:null, texts:[], textProg:{}, text:null, tsess:null, words:[], progress:{}, rules:[], ruleProg:{}, rule:null, rsess:null, loaded:false, view:'train', lesson:'all', session:null,
   db:null, dict:null, tts:null, dictBroken:false, notice:null };
@@ -241,7 +252,7 @@ const exact = s => String(s||'').normalize('NFC').replace(/ş/g,'ș').replace(/�
   .toLowerCase().replace(/[.,!?;:«»"“”„()]/g,'').replace(/\s+/g,' ').trim();
 const loose = s => exact(s).normalize('NFD').replace(/[̀-ͯ]/g,'');
 const cnt = (w,m) => Math.min(GOAL, (S.progress[w.id]||{})[m] || 0);
-const modesFor = w => MODES.filter(m => m.id !== 'fill' || (w.ex && w.ex.includes('___')));
+const modesFor = w => MODES.filter(m => !m.extra && (m.id !== 'fill' || (w.ex && w.ex.includes('___'))));
 const isLearned = w => modesFor(w).every(m => cnt(w, m.id) >= GOAL);
 const canWrite = w => cnt(w, 'write') >= GOAL;
 const knowsTr = w => modesFor(w).filter(m => m.id !== 'write').every(m => cnt(w, m.id) >= GOAL);
@@ -266,17 +277,34 @@ function persist(){
   catch { S.notice = 'Браузер не даёт сохранить прогресс (возможно, приватный режим).'; renderNotice(); }
 }
 function saveProgress(id, data){ S.progress[id] = data; persist(); }
+const DAY = 864e5, INTERVALS = [2, 5, 12, 30, 60];
+const missOf = w => (S.progress[w.id] || {}).miss || 0;
+const revDue = w => ((S.progress[w.id] || {}).rev || {}).due || 0;
+const isDue = w => isLearned(w) && revDue(w) <= Date.now();
+function setRev(cur, step){ cur.rev = { step, due: Date.now() + INTERVALS[Math.min(step, INTERVALS.length - 1)] * DAY }; }
+function inDays(ts){ const d = Math.ceil((ts - Date.now()) / DAY); return d <= 0 ? 'сегодня' : d === 1 ? 'завтра' : `через ${d} ${plural(d, 'день', 'дня', 'дней')}`; }
+function revLabel(w){ if (!isLearned(w)) return ''; return isDue(w) ? 'пора повторить' : 'повторение ' + inDays(revDue(w)); }
+function noteMiss(w, ok){
+  const cur = {...(S.progress[w.id] || {})};
+  cur.miss = ok ? Math.max(0, (cur.miss || 0) - 1) : (cur.miss || 0) + 2;
+  if (!cur.miss) delete cur.miss;
+  saveProgress(w.id, cur);
+}
 function markKnown(w){
   const cur = {write:0, speak:0, choose:0, fill:0, ...(S.progress[w.id]||{})};
   modesFor(w).forEach(m => { cur[m.id] = GOAL; });
+  setRev(cur, 0);
   saveProgress(w.id, cur);
 }
 function bump(w, mode){
   const cur = {write:0, speak:0, choose:0, fill:0, ...(S.progress[w.id]||{})};
   const wasLearned = isLearned(w);
   cur[mode] = Math.min(GOAL, (cur[mode]||0) + 1);
+  S.progress[w.id] = cur;
+  const now = !wasLearned && isLearned(w);
+  if (now) setRev(cur, 0);
   saveProgress(w.id, cur);
-  return !wasLearned && isLearned(w);
+  return now;
 }
 
 /* ---------- render ---------- */
@@ -312,11 +340,12 @@ function homeHTML(){
   const lessonSel = ls.length > 1 ? `<label class="inline" for="lesson">Урок
       <select id="lesson"><option value="all">Все уроки</option>${ls.map(l => `<option ${l===S.lesson?'selected':''} value="${esc(l)}">${esc(l)}</option>`).join('')}</select></label>` : '';
   const cards = MODES.map(m => {
-    const left = active.filter(w => !isLearned(w) && modesFor(w).some(x => x.id === m.id) && cnt(w, m.id) < GOAL).length;
+    const elig = m.extra ? active : active.filter(w => modesFor(w).some(x => x.id === m.id));
+    const left = elig.filter(w => (m.extra || !isLearned(w)) && cnt(w, m.id) < GOAL).length;
     const needOpts = (m.id === 'choose' || m.id === 'fill') && S.words.length < 3;
-    const dis = !left || needOpts;
-    const note = needOpts ? 'Нужно хотя бы 3 слова' : left ? `${left} ${plural(left,'слово','слова','слов')} в работе` : 'Всё набрано';
-    const elig = active.filter(w => modesFor(w).some(x => x.id === m.id));
+    const noVoice = m.id === 'listen' && !S.tts;
+    const dis = !left || needOpts || noVoice;
+    const note = noVoice ? 'В этом браузере нет озвучки' : needOpts ? 'Нужно хотя бы 3 слова' : left ? `${left} ${plural(left,'слово','слова','слов')} в работе` : 'Всё набрано';
     const done = elig.filter(w => cnt(w, m.id) >= GOAL).length, tot = elig.length || 1;
     return `<button class="mode" data-mode="${m.id}" ${dis?'disabled':''}>
       <div class="top"><span class="ic">${ICONS[m.id]}</span><h3>${m.title}</h3></div>
@@ -328,35 +357,56 @@ function homeHTML(){
       <span><b>${active.length}</b> ${plural(active.length,'слово','слова','слов')}</span>
       <span><b>${active.length-learned}</b> учу</span>
       <span><b>${learned}</b> выучено</span></div>${lessonSel}</div>
-    <div class="modes">${cards}</div>
-    <p class="rule">В каждой тренировке слово считается выученным после ${GOAL} верных ответов. «Написать» на ${GOAL} — слово попадает в «Выученные → Могу написать»; «Выбрать перевод» и «Вставить слово» на ${GOAL} — в «Знаю перевод». За одну тренировку — до ${SESSION_SIZE} слов.</p>`;
+    <div class="modes">${reviewCardHTML(active)}${cards}</div>
+    <p class="rule">Слова, в которых ты чаще ошибаешься, попадаются первыми. «На слух» и «Повторение» не влияют на то, выучено ли слово, но ошибка в повторении возвращает его в обучение. В каждой тренировке слово считается выученным после ${GOAL} верных ответов. «Написать» на ${GOAL} — слово попадает в «Выученные → Могу написать»; «Выбрать перевод» и «Вставить слово» на ${GOAL} — в «Знаю перевод». За одну тренировку — до ${SESSION_SIZE} слов.</p>`;
+}
+function reviewCardHTML(active){
+  const lrn = active.filter(isLearned);
+  if (!lrn.length) return '';
+  const due = lrn.filter(isDue).length, next = Math.min(...lrn.map(revDue));
+  return `<button class="mode review" data-mode="review" ${due ? '' : 'disabled'}>
+      <div class="top"><span class="ic">${ICONS.review}</span><h3>Повторение</h3></div>
+      <p>Выученные слова возвращаются через 2, 5, 12, 30 и 60 дней. Ошибка — и слово снова в обучении.</p>
+      <span class="left">${due ? `${due} ${plural(due, 'слово ждёт', 'слова ждут', 'слов ждут')} повторения` : `Следующее повторение ${inDays(next)}`}</span></button>`;
 }
 function plural(n,a,b,c){ const m10=n%10, m100=n%100; return m10===1&&m100!==11?a : m10>=2&&m10<=4&&(m100<12||m100>14)?b : c; }
 
 function metersHTML(w){
-  return `<div class="meters">${MODES.map(m => {
+  return `<div class="meters">${MODES.filter(m => !m.extra).map(m => {
     if (!modesFor(w).some(x => x.id === m.id)) return `<div class="meter" title="${m.title}: нет примера"><div class="bar"></div><span>—</span></div>`;
     const c = cnt(w, m.id);
     return `<div class="meter ${c>=GOAL?'full':''}" title="${m.title}: ${c} из ${GOAL}"><div class="bar"><i style="width:${c/GOAL*100}%"></i></div><span>${m.short} ${c}</span></div>`;
   }).join('')}</div>`;
 }
 function wordRow(w, extra, after = ''){
-  return `<div class="word">
-      <div class="ro">${esc(w.ro)}</div>
+  return `<div class="word" data-s="${esc(loose(w.ro + ' ' + w.ru))}">
+      <div class="ro">${esc(w.ro)}${missOf(w) >= 3 ? '<span class="tag hard" title="Частые ошибки — слово будет попадаться чаще">трудное</span>' : ''}</div>
       ${extra}
       <div class="ru">${esc(w.ru)}</div>
       ${w.ex ? `<div class="ex">${esc(w.ex.replace('___', w.exForm || w.ro))}${w.exRu ? ' — ' + esc(w.exRu) : ''}</div>` : ''}
       ${after}
     </div>`;
 }
+function searchHTML(){
+  return `<div class="search"><input id="q" type="search" lang="ro" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Поиск — по-румынски или по-русски" value="${esc(S.q || '')}"></div>
+    <p class="trans" id="noq" hidden>Ничего не найдено</p>`;
+}
+function applySearch(){
+  if (!$('#q')) return;
+  const q = loose(S.q || ''), v = $('#view');
+  let any = false;
+  v.querySelectorAll('.word').forEach(el => { const ok = !q || el.dataset.s.includes(q); el.hidden = !ok; if (ok) any = true; });
+  v.querySelectorAll('section.lesson').forEach(sec => { sec.hidden = !!q && !sec.querySelector('.word:not([hidden])'); });
+  $('#noq').hidden = !q || any;
+}
 function listHTML(learnedOnly){
   if (!S.words.length) return emptyHTML();
-  if (learnedOnly) return learnedHTML();
+  if (learnedOnly) return searchHTML() + learnedHTML();
   const ws = sorted(S.words.filter(w => !isLearned(w)));
   if (!ws.length) return `<div class="empty"><h3>Все слова выучены</h3><p>Пришли следующую страницу учебника — добавлю новые слова.</p></div>`;
   const groups = {};
   ws.forEach(w => (groups[w.lesson || 'Без урока'] ||= []).push(w));
-  return Object.entries(groups).map(([l, list]) => `<section class="lesson"><h2>${esc(l)} · ${list.length}</h2><div class="words">
+  return searchHTML() + Object.entries(groups).map(([l, list]) => `<section class="lesson"><h2>${esc(l)} · ${list.length}</h2><div class="words">
     ${list.map(w => wordRow(w, metersHTML(w), `<button class="linkbtn known" data-known="${esc(w.id)}">Я знаю это слово</button>`)).join('')}</div></section>`).join('');
 }
 function learnedHTML(){
@@ -367,17 +417,24 @@ function learnedHTML(){
   return parts.map(p => {
     const ws = sorted(S.words.filter(p.test));
     return `<section class="lesson"><h2>${p.title} · ${ws.length} из ${S.words.length}</h2>
-      ${ws.length ? `<div class="words">${ws.map(w => wordRow(w, `<button class="linkbtn" data-reset="${esc(w.id)}" data-part="${p.key}">Повторить заново</button>`)).join('')}</div>`
+      ${ws.length ? `<div class="words">${ws.map(w => wordRow(w, `<button class="linkbtn" data-reset="${esc(w.id)}" data-part="${p.key}">Повторить заново</button>`, revLabel(w) ? `<div class="known trans">${revLabel(w)}</div>` : '')).join('')}</div>`
         : `<div class="empty"><p>${p.empty}</p></div>`}</section>`;
   }).join('');
 }
 
 /* ---------- session ---------- */
 function startSession(mode){
-  const pool = S.words.filter(w => inLesson(w) && !isLearned(w) && modesFor(w).some(m => m.id === mode) && cnt(w, mode) < GOAL);
-  const ids = shuffle(pool).slice(0, SESSION_SIZE).map(w => w.id);
+  let ids;
+  if (mode === 'review'){
+    ids = shuffle(S.words.filter(w => inLesson(w) && isDue(w)).sort((a, b) => revDue(a) - revDue(b)).slice(0, SESSION_SIZE)).map(w => w.id);
+  } else {
+    const pool = mode === 'listen' ? S.words.filter(w => inLesson(w) && cnt(w, 'listen') < GOAL)
+      : S.words.filter(w => inLesson(w) && !isLearned(w) && modesFor(w).some(m => m.id === mode) && cnt(w, mode) < GOAL);
+    // words with mistakes come first, the rest in random order
+    ids = pool.map(w => [w, missOf(w) + Math.random() * 1.5]).sort((a, b) => b[1] - a[1]).slice(0, SESSION_SIZE).map(x => x[0].id);
+  }
   if (!ids.length) return;
-  S.session = { mode, queue: ids, total: ids.length, done: 0, right: 0, wrong: 0, retried: new Set(), newlyLearned: [] };
+  S.session = { mode, queue: ids, total: ids.length, done: 0, right: 0, wrong: 0, retried: new Set(), newlyLearned: [], backToLearning: [] };
   nextQ();
 }
 function nextQ(){
@@ -387,9 +444,12 @@ function nextQ(){
   const w = S.words.find(x => x.id === id);
   if (!w){ nextQ(); return; }
   s.w = w; s.answered = false; s.result = null; s.heard = ''; s.partial = ''; s.revealed = false; s.listening = false;
-  if (s.mode === 'choose') s.opts = makeOpts(w.ru, S.words.map(x => x.ru));
-  if (s.mode === 'fill') s.opts = makeOpts(w.exForm || w.ro, S.words.filter(x => x.id !== w.id).map(x => x.exForm || x.ro));
+  if (s.mode === 'review'){ const ms = modesFor(w).map(m => m.id); s.qm = ms[Math.floor(Math.random() * ms.length)]; }
+  else s.qm = s.mode;
+  if (s.qm === 'choose') s.opts = makeOpts(w.ru, S.words.map(x => x.ru));
+  if (s.qm === 'fill') s.opts = makeOpts(w.exForm || w.ro, S.words.filter(x => x.id !== w.id).map(x => x.exForm || x.ro));
   render();
+  if (s.qm === 'listen') setTimeout(() => say(w.ro), 250);
 }
 function makeOpts(correct, pool){
   const others = [...new Map(pool.filter(x => x && loose(x) !== loose(correct)).map(x => [loose(x), x])).values()];
@@ -398,12 +458,21 @@ function makeOpts(correct, pool){
 function answer(ok, extra){
   const s = S.session; if (!s || s.answered) return;
   s.answered = true; s.result = {ok, ...extra}; s.done++;
-  if (ok){ s.right++; if (bump(s.w, s.mode)) s.newlyLearned.push(s.w.ro); }
+  noteMiss(s.w, ok);
+  if (s.mode === 'review'){
+    const cur = {write:0, choose:0, fill:0, ...(S.progress[s.w.id]||{})};
+    if (ok){ s.right++; setRev(cur, ((cur.rev || {}).step || 0) + 1); s.result.note = [s.result.note, `Следующее повторение ${inDays(cur.rev.due)}.`].filter(Boolean).join(' '); }
+    else {
+      s.wrong++; cur[s.qm] = GOAL - 2; delete cur.rev; s.backToLearning.push(s.w.ro);
+      s.result.note = [s.result.note, `Слово вернулось в тренировку «${modeInfo(s.qm).title}».`].filter(Boolean).join(' ');
+    }
+    saveProgress(s.w.id, cur);
+  } else if (ok){ s.right++; if (bump(s.w, s.mode)) s.newlyLearned.push(s.w.ro); }
   else { s.wrong++; if (!s.retried.has(s.w.id)){ s.retried.add(s.w.id); s.queue.push(s.w.id); } }
   render();
 }
 function sessionHTML(){
-  const s = S.session, m = MODES.find(x => x.id === s.mode);
+  const s = S.session, m = modeInfo(s.mode);
   if (s.finished){
     return `<div class="card result">
       <span class="label">${m.title} · готово</span>
@@ -411,21 +480,25 @@ function sessionHTML(){
       <p class="trans">верных ответов${s.wrong ? `, ошибок: ${s.wrong}` : ''}</p>
       ${s.known ? `<p class="trans">Отмечено как знакомые: ${s.known}</p>` : ''}
       ${s.newlyLearned.length ? `<p><b>В «Выученные»:</b> ${s.newlyLearned.map(esc).join(', ')}</p>` : ''}
+      ${s.backToLearning.length ? `<p><b>Вернулись в обучение:</b> ${s.backToLearning.map(esc).join(', ')}</p>` : ''}
       <div class="row"><button class="btn" id="again">Ещё раз</button><button class="btn ghost" id="home">К тренировкам</button></div>
     </div>`;
   }
-  const w = s.w, c = cnt(w, s.mode);
+  const w = s.w, c = cnt(w, s.qm);
   const pct = Math.round((s.total + s.retried.size - s.queue.length - (s.answered ? 0 : 1)) / (s.total + s.retried.size) * 100);
   let body = '';
-  if (s.mode === 'write'){
-    body = `<div><div class="label">Как по-румынски</div><div class="prompt ru">${esc(w.ru)}</div></div>
+  if (s.qm === 'write' || s.qm === 'listen'){
+    const prompt = s.qm === 'write' ? `<div class="label">Как по-румынски</div><div class="prompt ru">${esc(w.ru)}</div>`
+      : `<div class="label">Послушай и напиши по-румынски</div>
+        <div class="row listen"><button class="btn" data-say="${esc(w.ro)}">${ICONS.speaker} Послушать</button><button class="btn ghost" data-sayslow="${esc(w.ro)}">Медленнее</button></div>`;
+    body = `<div>${prompt}</div>
       <form class="answer" id="wform" autocomplete="off">
-        <input id="ans" lang="ro" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Напиши слово" ${s.answered?'disabled':''} value="${esc(s.result?.given||'')}">
+        <input id="ans" lang="ro" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="${s.qm === 'listen' ? 'Напиши, что слышишь' : 'Напиши слово'}" ${s.answered?'disabled':''} value="${esc(s.result?.given||'')}">
         <button class="btn" ${s.answered?'disabled':''}>Проверить</button>
       </form>
       ${s.answered ? '' : `<div class="row"><div class="dia">${['ă','â','î','ș','ț'].map(ch => `<button type="button" data-ch="${ch}">${ch}</button>`).join('')}</div>
         <button class="linkbtn" id="dunno">Не помню</button></div>`}`;
-  } else if (s.mode === 'speak'){
+  } else if (s.qm === 'speak'){
     const canDict = S.dict && !S.dictBroken;
     body = `<div><div class="label">Скажи по-румынски</div><div class="prompt ru">${esc(w.ru)}</div></div>`;
     if (!s.answered){
@@ -444,7 +517,7 @@ function sessionHTML(){
           <div class="row"><button class="btn" id="selfok">Сказала верно</button><button class="btn ghost" id="selfno">Ошиблась</button></div>`;
       }
     }
-  } else if (s.mode === 'choose'){
+  } else if (s.qm === 'choose'){
     body = `<div><div class="label">Что значит</div><div class="prompt">${esc(w.ro)} ${speakerBtn(w.ro)}</div></div>
       <div class="opts">${optsHTML(s.opts, w.ru)}</div>`;
   } else {
@@ -459,7 +532,7 @@ function sessionHTML(){
     <div class="bar"><i style="width:${Math.max(0,pct)}%"></i></div>
     ${body}
     ${s.answered ? feedbackHTML() : ''}
-    <div class="sesshead"><span>Это слово в тренировке «${m.title}»: ${c} из ${GOAL}</span>${s.answered ? '' : '<button class="linkbtn" id="known">Я знаю это слово</button>'}</div>
+    <div class="sesshead"><span>${s.mode === 'review' ? `Повторение · ${esc(modeInfo(s.qm).title)}` : `Это слово в тренировке «${m.title}»: ${c} из ${GOAL}`}</span>${s.answered || s.mode === 'review' || s.mode === 'listen' ? '' : '<button class="linkbtn" id="known">Я знаю это слово</button>'}</div>
   </div>`;
 }
 function speakerBtn(text){ return S.tts ? `<button class="spk" data-say="${esc(text)}" aria-label="Послушать">${ICONS.speaker}</button>` : ''; }
@@ -810,12 +883,13 @@ document.addEventListener('toggle', e => { if (e.target.id === 'peek' && S.tsess
 
 /* ---------- events ---------- */
 function afterRender(){
+  applySearch();
   if (S.tsess && !S.tsess.finished && S.view === 'read' && S.tsess.answered) $('#tnext')?.focus();
   if (S.rsess && !S.rsess.finished && S.view === 'rules'){ if (S.rsess.answered) $('#rnext')?.focus(); else $('#rans')?.focus(); }
   const s = S.session;
   if (s && !s.finished){
     if (s.answered) $('#next')?.focus();
-    else if (s.mode === 'write') $('#ans')?.focus();
+    else if (s.qm === 'write' || s.qm === 'listen') $('#ans')?.focus();
   }
 }
 document.addEventListener('click', e => {
@@ -824,7 +898,7 @@ document.addEventListener('click', e => {
   if (!e.target.closest('#pop')) hidePop();
   const sn = e.target.closest('.sent'); if (sn){ sn.classList.toggle('open'); return; }
   const t = e.target.closest('button'); if (!t) return;
-  if (t.dataset.view){ stopTts(); S.session = null; S.rsess = null; S.rule = null; S.text = null; S.tsess = null; S.ptopic = null; S.psess = null; S.view = t.dataset.view; render(); return; }
+  if (t.dataset.view){ S.q = '';stopTts(); S.session = null; S.rsess = null; S.rule = null; S.text = null; S.tsess = null; S.ptopic = null; S.psess = null; S.view = t.dataset.view; render(); return; }
   if (t.dataset.ptopic){ S.ptopic = t.dataset.ptopic; render(); window.scrollTo(0, 0); return; }
   if (t.dataset.ptrain){ startPhr(t.dataset.ptrain); return; }
   switch (t.id){
@@ -865,6 +939,7 @@ document.addEventListener('click', e => {
   }
   if (t.dataset.mode){ startSession(t.dataset.mode); return; }
   if (t.dataset.say){ say(t.dataset.say); return; }
+  if (t.dataset.sayslow){ say(t.dataset.sayslow, 0.55); return; }
   if (t.dataset.known){ const w = S.words.find(x => x.id === t.dataset.known); if (w){ markKnown(w); const msg = S.notice = `«${w.ro}» — в «Выученных». Вернуть можно там кнопкой «Повторить заново».`; render(); setTimeout(() => { if (S.notice === msg){ S.notice = null; renderNotice(); } }, 5000); } return; }
   if (t.dataset.reset){ const w = S.words.find(x => x.id === t.dataset.reset); if (w){
     const cur = {write:0, speak:0, choose:0, fill:0, ...(S.progress[w.id]||{})};
@@ -888,7 +963,7 @@ document.addEventListener('click', e => {
   }
   if (t.dataset.opt !== undefined && s && !s.answered){
     const given = s.opts[+t.dataset.opt];
-    const correct = s.mode === 'choose' ? s.w.ru : (s.w.exForm || s.w.ro);
+    const correct = s.qm === 'choose' ? s.w.ru : (s.w.exForm || s.w.ro);
     answer(given === correct, {given});
   }
 });
@@ -915,6 +990,7 @@ document.addEventListener('submit', e => {
   else if (answersOf(s.w).some(a => loose(a) === loose(given))) answer(true, {given, note:'Почти: проверь диакритику (ă, â, î, ș, ț).'});
   else answer(false, {given, note: `Ты написала: «${given}»`});
 });
+document.addEventListener('input', e => { if (e.target.id === 'q'){ S.q = e.target.value; applySearch(); } });
 document.addEventListener('keydown', e => {
   if (e.key === 'Escape' && popFor){ hidePop(); return; }
   if ((e.key === 'Enter' || e.key === ' ') && document.activeElement?.classList.contains('w')){ e.preventDefault(); showWord(document.activeElement); return; }
@@ -940,13 +1016,13 @@ document.addEventListener('keydown', e => {
   }
   const s = S.session; if (!s || s.finished || S.view !== 'train') return;
   if (e.key === 'Enter' && s.answered && document.activeElement?.id !== 'next'){ e.preventDefault(); nextQ(); return; }
-  if (!s.answered && (s.mode === 'choose' || s.mode === 'fill') && ['1','2','3'].includes(e.key)){
+  if (!s.answered && (s.qm === 'choose' || s.qm === 'fill') && ['1','2','3'].includes(e.key)){
     document.querySelector(`[data-opt="${+e.key-1}"]`)?.click();
   }
 });
 
 /* ---------- voice ---------- */
-function say(text){ if (!S.tts) return; S.tts.speak(text, {language:'ro'}).catch(() => {}); }
+function say(text, rate){ if (!S.tts) return; S.tts.speak(text, {language:'ro', rate}).catch(() => {}); }
 function stopDict(){ if (S.dict && S.dict.active()) S.dict.stop().catch(() => {}); }
 function toggleMic(){
   const s = S.session; if (!S.dict) return;
