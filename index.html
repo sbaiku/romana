@@ -115,6 +115,7 @@ label.inline{display:flex;align-items:center;gap:8px;color:var(--muted);font-siz
 .word:first-child{border-top:0}
 .word .ro{font-family:var(--display);font-weight:500;font-size:16px;overflow-wrap:anywhere}
 .word .ru{color:var(--muted);font-size:14px}
+.word .known{grid-column:1/-1;justify-self:start;font-size:13px}
 .word .ex{grid-column:1/-1;font-size:13.5px;color:var(--muted);font-style:italic;overflow-wrap:anywhere}
 .meters{display:grid;grid-template-columns:repeat(4,38px);gap:6px;grid-row:span 2;align-self:center}
 .meter{display:flex;flex-direction:column;gap:3px;align-items:center}
@@ -265,6 +266,11 @@ function persist(){
   catch { S.notice = 'Браузер не даёт сохранить прогресс (возможно, приватный режим).'; renderNotice(); }
 }
 function saveProgress(id, data){ S.progress[id] = data; persist(); }
+function markKnown(w){
+  const cur = {write:0, speak:0, choose:0, fill:0, ...(S.progress[w.id]||{})};
+  modesFor(w).forEach(m => { cur[m.id] = GOAL; });
+  saveProgress(w.id, cur);
+}
 function bump(w, mode){
   const cur = {write:0, speak:0, choose:0, fill:0, ...(S.progress[w.id]||{})};
   const wasLearned = isLearned(w);
@@ -334,12 +340,13 @@ function metersHTML(w){
     return `<div class="meter ${c>=GOAL?'full':''}" title="${m.title}: ${c} из ${GOAL}"><div class="bar"><i style="width:${c/GOAL*100}%"></i></div><span>${m.short} ${c}</span></div>`;
   }).join('')}</div>`;
 }
-function wordRow(w, extra){
+function wordRow(w, extra, after = ''){
   return `<div class="word">
       <div class="ro">${esc(w.ro)}</div>
       ${extra}
       <div class="ru">${esc(w.ru)}</div>
       ${w.ex ? `<div class="ex">${esc(w.ex.replace('___', w.exForm || w.ro))}${w.exRu ? ' — ' + esc(w.exRu) : ''}</div>` : ''}
+      ${after}
     </div>`;
 }
 function listHTML(learnedOnly){
@@ -350,7 +357,7 @@ function listHTML(learnedOnly){
   const groups = {};
   ws.forEach(w => (groups[w.lesson || 'Без урока'] ||= []).push(w));
   return Object.entries(groups).map(([l, list]) => `<section class="lesson"><h2>${esc(l)} · ${list.length}</h2><div class="words">
-    ${list.map(w => wordRow(w, metersHTML(w))).join('')}</div></section>`).join('');
+    ${list.map(w => wordRow(w, metersHTML(w), `<button class="linkbtn known" data-known="${esc(w.id)}">Я знаю это слово</button>`)).join('')}</div></section>`).join('');
 }
 function learnedHTML(){
   const parts = [
@@ -402,12 +409,13 @@ function sessionHTML(){
       <span class="label">${m.title} · готово</span>
       <div class="big">${s.right} / ${s.done}</div>
       <p class="trans">верных ответов${s.wrong ? `, ошибок: ${s.wrong}` : ''}</p>
-      ${s.newlyLearned.length ? `<p><b>Выучено:</b> ${s.newlyLearned.map(esc).join(', ')}</p>` : ''}
+      ${s.known ? `<p class="trans">Отмечено как знакомые: ${s.known}</p>` : ''}
+      ${s.newlyLearned.length ? `<p><b>В «Выученные»:</b> ${s.newlyLearned.map(esc).join(', ')}</p>` : ''}
       <div class="row"><button class="btn" id="again">Ещё раз</button><button class="btn ghost" id="home">К тренировкам</button></div>
     </div>`;
   }
   const w = s.w, c = cnt(w, s.mode);
-  const pct = Math.round((s.total - s.queue.length - (s.answered ? 0 : 1)) / (s.total + s.retried.size) * 100);
+  const pct = Math.round((s.total + s.retried.size - s.queue.length - (s.answered ? 0 : 1)) / (s.total + s.retried.size) * 100);
   let body = '';
   if (s.mode === 'write'){
     body = `<div><div class="label">Как по-румынски</div><div class="prompt ru">${esc(w.ru)}</div></div>
@@ -447,11 +455,11 @@ function sessionHTML(){
       <div class="opts">${optsHTML(s.opts, w.exForm || w.ro)}</div>`;
   }
   return `<div class="card">
-    <div class="sesshead"><span>${m.title} · ${s.done + (s.answered?0:1)} из ${s.total + s.retried.size}</span><button class="linkbtn" id="quit">Закончить</button></div>
+    <div class="sesshead"><span>${m.title} · ${s.done + (s.known||0) + (s.answered?0:1)} из ${s.total + s.retried.size}</span><button class="linkbtn" id="quit">Закончить</button></div>
     <div class="bar"><i style="width:${Math.max(0,pct)}%"></i></div>
     ${body}
     ${s.answered ? feedbackHTML() : ''}
-    <div class="sesshead"><span>Это слово в тренировке «${m.title}»: ${c} из ${GOAL}</span></div>
+    <div class="sesshead"><span>Это слово в тренировке «${m.title}»: ${c} из ${GOAL}</span>${s.answered ? '' : '<button class="linkbtn" id="known">Я знаю это слово</button>'}</div>
   </div>`;
 }
 function speakerBtn(text){ return S.tts ? `<button class="spk" data-say="${esc(text)}" aria-label="Послушать">${ICONS.speaker}</button>` : ''; }
@@ -857,6 +865,7 @@ document.addEventListener('click', e => {
   }
   if (t.dataset.mode){ startSession(t.dataset.mode); return; }
   if (t.dataset.say){ say(t.dataset.say); return; }
+  if (t.dataset.known){ const w = S.words.find(x => x.id === t.dataset.known); if (w){ markKnown(w); const msg = S.notice = `«${w.ro}» — в «Выученных». Вернуть можно там кнопкой «Повторить заново».`; render(); setTimeout(() => { if (S.notice === msg){ S.notice = null; renderNotice(); } }, 5000); } return; }
   if (t.dataset.reset){ const w = S.words.find(x => x.id === t.dataset.reset); if (w){
     const cur = {write:0, speak:0, choose:0, fill:0, ...(S.progress[w.id]||{})};
     if (t.dataset.part === 'write') cur.write = 0; else { cur.choose = 0; cur.fill = 0; }
@@ -869,6 +878,7 @@ document.addEventListener('click', e => {
     case 'again': startSession(s.mode); return;
     case 'home': S.session = null; render(); return;
     case 'next': nextQ(); return;
+    case 'known': stopDict(); if (s.w && !s.answered){ markKnown(s.w); s.known = (s.known||0) + 1; s.newlyLearned.push(s.w.ro); s.queue = s.queue.filter(id => id !== s.w.id); nextQ(); } return;
     case 'dunno': stopDict(); answer(false, {given:'', note: s.mode === 'speak' && s.heard ? `Услышала: «${s.heard}»` : ''}); return;
     case 'mic': toggleMic(); return;
     case 'selfmode': stopDict(); s.revealed = false; S.dictBroken = true; render(); return;

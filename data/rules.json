@@ -3742,6 +3742,102 @@
     "q": "**pâine** → ___",
     "ru": "хлеб",
     "why": "женский род на -e: + a"
+   },
+   {
+    "q": "Am o carte. ___ este pe masă.",
+    "a": "Cartea",
+    "opts": [
+     "Cartea",
+     "Cărțile",
+     "Cărți"
+    ],
+    "why": "речь об уже известной книге — с артиклем",
+    "ru": "У меня есть книга. Книга на столе.",
+    "task": "Выбери правильный вариант"
+   },
+   {
+    "q": "Am doi băieți. ___ sunt acasă.",
+    "a": "Băieții",
+    "opts": [
+     "Băieții",
+     "Băieți",
+     "Niște băieți"
+    ],
+    "why": "известные мальчики, мн. ч.: băieți + **i**",
+    "task": "Выбери правильный вариант"
+   },
+   {
+    "q": "Acolo este un tramvai. ___ este albastru.",
+    "a": "Tramvaiul",
+    "opts": [
+     "Tramvaiul",
+     "Tramvaiele",
+     "Niște tramvaie"
+    ],
+    "task": "Выбери правильный вариант"
+   },
+   {
+    "q": "Ana are niște mere. ___ sunt pe masă.",
+    "a": "Merele",
+    "opts": [
+     "Mărul",
+     "Mere",
+     "Merele"
+    ],
+    "why": "мн. ч. ср. рода: mere + **le**",
+    "task": "Выбери правильный вариант"
+   },
+   {
+    "q": "Am doi fii și o fiică. ___ sunt la facultate.",
+    "a": "Fiii",
+    "opts": [
+     "Fiul",
+     "Fiii",
+     "Fii"
+    ],
+    "why": "fii + **i** = fiii",
+    "task": "Выбери правильный вариант"
+   },
+   {
+    "q": "Am în clasă opt elevi. ___ sunt din Serbia.",
+    "a": "Elevii",
+    "opts": [
+     "Elevii",
+     "Elevul",
+     "Elevi"
+    ],
+    "task": "Выбери правильный вариант"
+   },
+   {
+    "q": "Pe masă sunt două cafele. ___ sunt negre.",
+    "a": "Cafelele",
+    "opts": [
+     "Cafeaua",
+     "Cafele",
+     "Cafelele"
+    ],
+    "task": "Выбери правильный вариант"
+   },
+   {
+    "q": "Iarna ___ este scurtă, iar noaptea este lungă.",
+    "a": "ziua",
+    "opts": [
+     "ziua",
+     "zi",
+     "zilele"
+    ],
+    "why": "zi → **ziua**",
+    "task": "Выбери правильный вариант"
+   },
+   {
+    "q": "Am doi frați. ___ mei sunt înalți.",
+    "a": "Frații",
+    "opts": [
+     "Fratele",
+     "Frate",
+     "Frații"
+    ],
+    "task": "Выбери правильный вариант"
    }
   ],
   "level": "A1",
@@ -5903,8 +5999,8 @@
   "id": "cantitate",
   "n": 17,
   "level": "A1",
-  "title": "Câți? Câte? Mulți, puțini, câțiva, fiecare, nimeni, nimic",
-  "summary": "Сколько, много, мало, несколько, каждый, никто, ничего, оба.",
+  "title": "Câți? Câte? Mulți, puțini, câțiva, fiecare, tot, nimeni, nimic",
+  "summary": "Сколько, много, мало, несколько, достаточно, весь, каждый, никто, ничего, оба.",
   "task": "Выбери правильное слово",
   "body": [
    {
@@ -5996,6 +6092,36 @@
    },
    {
     "p": "Ставятся перед существительным с определённым артиклем: **amândoi** băieții (м.), **amândouă** fetele (ж.), **amândouă** caietele (ср. — как женский)."
+   },
+   {
+    "h": "Tot — весь, все"
+   },
+   {
+    "table": {
+     "head": [
+      "м. ед.",
+      "ж. ед.",
+      "м. мн.",
+      "ж./ср. мн."
+     ],
+     "rows": [
+      [
+       "tot",
+       "toată",
+       "toți",
+       "toate"
+      ]
+     ]
+    }
+   },
+   {
+    "p": "Ставится перед существительным с определённым артиклем: **tot** timpul (всё время), **toată** ziua (весь день), **toți** copiii (все дети), **toate** cărțile (все книги)."
+   },
+   {
+    "h": "Destul, suficient — достаточно"
+   },
+   {
+    "p": "Меняются по роду и числу, как mult: Avem **destul** zahăr. Este **destulă** apă? Avem **destui** bani. Ai timp **suficient**? Avem **suficiente** cărți."
    }
   ],
   "exercises": [
@@ -6270,6 +6396,128 @@
      "Amândoi",
      "Amândouă"
     ]
+   },
+   {
+    "q": "___ cărți vă trebuie pentru temă?",
+    "a": "Câte",
+    "opts": [
+     "Câți",
+     "Câte",
+     "Cât"
+    ],
+    "why": "cărți — ж. р., мн. ч."
+   },
+   {
+    "q": "Avem ___ zahăr pentru prăjitură.",
+    "a": "suficient",
+    "opts": [
+     "suficiente",
+     "suficienți",
+     "suficient"
+    ],
+    "why": "zahăr — м. р., ед. ч."
+   },
+   {
+    "q": "Vrea mai ___ dicționare de limba română.",
+    "a": "multe",
+    "opts": [
+     "multe",
+     "mulți",
+     "mult"
+    ],
+    "why": "dicționare — ср. р., мн. ч."
+   },
+   {
+    "q": "Sunt ___ studenți sârbi în grupă.",
+    "a": "puțini",
+    "opts": [
+     "puține",
+     "puțin",
+     "puțini"
+    ]
+   },
+   {
+    "q": "___ prieteni români ai deja?",
+    "a": "Câți",
+    "opts": [
+     "Câte",
+     "Cât",
+     "Câți"
+    ]
+   },
+   {
+    "q": "Este ___ apă în sticlă?",
+    "a": "destulă",
+    "opts": [
+     "destulă",
+     "destul",
+     "destui"
+    ],
+    "why": "apă — ж. р., ед. ч."
+   },
+   {
+    "q": "Toți dorim să avem ___ bani.",
+    "a": "mulți",
+    "opts": [
+     "mulți",
+     "multă",
+     "mult"
+    ],
+    "why": "bani — м. р., мн. ч."
+   },
+   {
+    "q": "Nu a fost ___ lume ieri la cinema.",
+    "a": "multă",
+    "opts": [
+     "mulți",
+     "multă",
+     "mult"
+    ],
+    "why": "lume — ж. р., ед. ч."
+   },
+   {
+    "q": "___ copiii au prăjituri.",
+    "a": "Toți",
+    "opts": [
+     "Tot",
+     "Toată",
+     "Toți",
+     "Toate"
+    ],
+    "why": "copiii — м. р., мн. ч."
+   },
+   {
+    "q": "___ timpul Ana are teme.",
+    "a": "Tot",
+    "opts": [
+     "Tot",
+     "Toată",
+     "Toți",
+     "Toate"
+    ],
+    "why": "timpul — м. р., ед. ч."
+   },
+   {
+    "q": "Lucrez ___ ziua.",
+    "a": "toată",
+    "opts": [
+     "tot",
+     "toată",
+     "toți",
+     "toate"
+    ],
+    "why": "ziua — ж. р., ед. ч."
+   },
+   {
+    "q": "___ cărțile sunt pe raft.",
+    "a": "Toate",
+    "opts": [
+     "Tot",
+     "Toată",
+     "Toți",
+     "Toate"
+    ],
+    "why": "cărțile — ж. р., мн. ч."
    }
   ]
  },
@@ -6578,6 +6826,85 @@
     ],
     "why": "pantofi — м. р., мн. ч.",
     "task": "Выбери форму"
+   },
+   {
+    "q": "Lângă o doamnă ___ sunt niște domni ___.",
+    "a": "înaltă, scunzi",
+    "opts": [
+     "înalt, scunzi",
+     "înaltă, scund",
+     "înaltă, scunzi",
+     "înalte, scunzi"
+    ],
+    "why": "doamnă — ж. ед.; domni — м. мн., d → **z**",
+    "task": "Выбери правильный вариант"
+   },
+   {
+    "q": "Amândoi ___ sunt la cursul de limba română.",
+    "a": "studenții",
+    "opts": [
+     "studentul",
+     "studenta",
+     "studenții",
+     "studentele"
+    ],
+    "task": "Выбери правильный вариант"
+   },
+   {
+    "q": "Amândouă ___ sunt simpatice.",
+    "a": "profesoarele",
+    "opts": [
+     "profesorul",
+     "profesoara",
+     "profesoarele",
+     "profesorii"
+    ],
+    "task": "Выбери правильный вариант"
+   },
+   {
+    "q": "Ana are ___ în bibliotecă.",
+    "a": "multe cărți",
+    "opts": [
+     "multă carte",
+     "mulți cărți",
+     "multe carte",
+     "multe cărți"
+    ],
+    "task": "Выбери правильный вариант"
+   },
+   {
+    "q": "Mihai are zece ___.",
+    "a": "flori albe",
+    "opts": [
+     "floare albă",
+     "flori albe",
+     "flori albi",
+     "floare alb"
+    ],
+    "task": "Выбери правильный вариант"
+   },
+   {
+    "q": "Ei sunt ___ din anul pregătitor.",
+    "a": "studenți străini",
+    "opts": [
+     "student străin",
+     "studentă străină",
+     "studente străine",
+     "studenți străini"
+    ],
+    "task": "Выбери правильный вариант"
+   },
+   {
+    "q": "Am un nivel ___ la limba engleză.",
+    "a": "bun",
+    "opts": [
+     "bun",
+     "bună",
+     "buni",
+     "bune"
+    ],
+    "why": "nivel — средний род, ед. ч. — как мужской",
+    "task": "Выбери правильный вариант"
    }
   ]
  }
